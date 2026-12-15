@@ -35,7 +35,7 @@ python scripts/validate.py  # schema + uniqueness checks, exits 1 on error
 ```
 
 The build also imports bank records from the sibling
-[awesome_companies](https://github.com/FindLyTen/awesome_companies) repository when it
+[awesome_companies](https://github.com/Van7Group/awesome-companies) repository when it
 is present next to this one; seeds always win over the import.
 
 ## Checking links

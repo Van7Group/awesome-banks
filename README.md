@@ -1,6 +1,9 @@
 # Awesome Banks
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey.svg)](LICENSE) [![Links](https://github.com/FindLyTen/awesome_banks/actions/workflows/links.yml/badge.svg?branch=main)](https://github.com/FindLyTen/awesome_banks/actions/workflows/links.yml)
+![banner](assets/banner.png)
+
+
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey.svg)](LICENSE) [![Links](https://github.com/Van7Group/awesome-banks/actions/workflows/links.yml/badge.svg?branch=main)](https://github.com/Van7Group/awesome-banks/actions/workflows/links.yml)
 
 A curated directory of banks and banking institutions worldwide: central banks, global commercial and investment banks, neobanks, and the banks of Moldova. Every entry is a primary link to the institution itself, described by what it actually does. The machine-readable version lives in [`data/banks.csv`](data/banks.csv), compiled from the YAML records in [`seeds/`](seeds).
 

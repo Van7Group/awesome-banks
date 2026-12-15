@@ -4,7 +4,7 @@
 Журнал: `logs/session-journal.md`.
 
 ## Проект
-awesome_banks — awesome-список банков на GitHub (FindLyTen/awesome_banks, public).
+awesome_banks — awesome-список банков на GitHub (Van7Group/awesome-banks, public).
 
 ## Закрыто
 - 2026-12-15 — создан репозиторий: README (awesome-формат, 6 секций, ~90 записей),

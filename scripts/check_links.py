@@ -17,7 +17,7 @@ import urllib.request
 ENTRY = re.compile(r"^- \[(?P<name>[^\]]+)\]\((?P<url>https?://[^)\s]+)\) — ", re.M)
 USER_AGENT = (
     "Mozilla/5.0 (compatible; awesome-banks-link-checker; "
-    "+https://github.com/FindLyTen/awesome_banks)"
+    "+https://github.com/Van7Group/awesome-banks)"
 )
 BLOCKED = {401, 403, 418, 429, 451}
 DEAD = {404, 410}
