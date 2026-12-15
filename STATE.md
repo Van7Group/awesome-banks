@@ -14,7 +14,7 @@ awesome_banks — awesome-список банков на GitHub (FindLyTen/aweso
   ../awesome_companies + 61 из seeds). Валидация проходит.
 
 ## Активно
-- Прогнать `scripts/check_links.py` по README и починить мёртвые ссылки.
+- Осталось 6 ошибок "no response" в check_links (bankcomm, bmo, ccb, energobank, houlihanlokey, woorifg) — вероятно региональные блоки, проверить с другого IP.
 - Verify молдавских сайтов (часть доменов не проверялась).
 
 ## Чего не делать
