@@ -150,3 +150,81 @@
   country: CH
   city: Basel
   website: https://www.bis.org
+- id: national-bank-of-romania
+  name: Banca Nationala a Romaniei
+  type: central-bank
+  country: RO
+  city: Bucharest
+  website: https://www.bnr.ro/en
+- id: hungarian-national-bank
+  name: Hungarian National Bank (MNB)
+  type: central-bank
+  country: HU
+  city: Budapest
+  website: https://www.mnb.hu/en
+- id: national-bank-of-ukraine
+  name: National Bank of Ukraine
+  type: central-bank
+  country: UA
+  city: Kyiv
+  website: https://bank.gov.ua/en
+- id: national-bank-of-belarus
+  name: National Bank of the Republic of Belarus
+  type: central-bank
+  country: BY
+  city: Minsk
+  website: https://www.nbrb.by/en
+- id: national-bank-of-georgia
+  name: National Bank of Georgia
+  type: central-bank
+  country: GE
+  city: Tbilisi
+  website: https://www.nbg.gov.ge/en
+- id: central-bank-of-armenia
+  name: Central Bank of Armenia
+  type: central-bank
+  country: AM
+  city: Yerevan
+  website: https://www.cba.am/en
+- id: central-bank-of-azerbaijan
+  name: Central Bank of Azerbaijan
+  type: central-bank
+  country: AZ
+  city: Baku
+  website: https://www.cbar.az/
+- id: national-bank-of-kazakhstan
+  name: National Bank of Kazakhstan
+  type: central-bank
+  country: KZ
+  city: Almaty
+  website: https://www.nationalbank.kz/en
+- id: monetary-authority-of-singapore
+  name: Monetary Authority of Singapore
+  type: central-bank
+  country: SG
+  city: Singapore
+  website: https://www.mas.gov.sg/
+- id: central-bank-of-nigeria
+  name: Central Bank of Nigeria
+  type: central-bank
+  country: NG
+  city: Abuja
+  website: https://www.cbn.gov.ng/
+- id: bank-of-israel
+  name: Bank of Israel
+  type: central-bank
+  country: IL
+  city: Jerusalem
+  website: https://www.boi.org.il/en/
+- id: sama
+  name: Saudi Central Bank (SAMA)
+  type: central-bank
+  country: SA
+  city: Riyadh
+  website: https://www.sama.gov.sa/en-us/Pages/default.aspx
+- id: international-monetary-fund
+  name: International Monetary Fund
+  type: supranational
+  country: global
+  city: Washington, D.C.
+  website: https://www.imf.org/en/Home

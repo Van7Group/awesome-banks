@@ -5,7 +5,7 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey.svg)](LICENSE) [![Links](https://github.com/Van7Group/awesome-banks/actions/workflows/links.yml/badge.svg?branch=main)](https://github.com/Van7Group/awesome-banks/actions/workflows/links.yml)
 
-A curated directory of banks and banking institutions worldwide: central banks, global commercial and investment banks, neobanks, and the banks of Moldova. Every entry is a primary link to the institution itself, described by what it actually does. The machine-readable version lives in [`data/banks.csv`](data/banks.csv), compiled from the YAML records in [`seeds/`](seeds).
+A curated directory of banks and banking institutions worldwide: central banks, global commercial and investment banks, neobanks, and the banks of Moldova. Every entry is a primary link to the institution itself, described by what it actually does. The machine-readable version lives in [`data/banks.csv`](data/banks.csv), and the full generated table grouped by country in [`docs/index.md`](docs/index.md) — both compiled from the YAML records in [`seeds/`](seeds) plus the finance records of [awesome_companies](https://github.com/FindLyTen/awesome_companies).
 
 Most "list of banks" resources are either paywalled databases or dead affiliate pages. This is a plain, link-checked, version-controlled directory you can grep, fork, and contribute to.
 
@@ -23,6 +23,7 @@ Most "list of banks" resources are either paywalled databases or dead affiliate 
 - [Bank of Canada](https://www.bankofcanada.ca/) — central bank of Canada; monetary policy, bank notes, and financial-system data.
 - [Bank of England](https://www.bankofengland.co.uk/) — United Kingdom's central bank; Bank Rate decisions, Monetary Policy Committee minutes, financial stability reports.
 - [Bank of Greece](https://www.bankofgreece.gr/) — Greece's central bank, part of the Eurosystem; statistics and monetary-policy publications.
+- [Bank of Israel](https://www.boi.org.il/en/) — Israel's central bank; monetary policy, banking supervision, and the payments system.
 - [Bank of Japan](https://www.boj.or.jp/en/) — Japan's central bank; policy statements, Outlook Reports and time-series data.
 - [Bank of Lithuania](https://www.lb.lt/en) — Lithuania's central bank, part of the Eurosystem; euro introduction and payments statistics.
 - [Bank of Russia](https://www.cbr.ru/eng/) — Russia's central bank; key-rate decisions, financial stability review, official statistics.
@@ -32,14 +33,26 @@ Most "list of banks" resources are either paywalled databases or dead affiliate 
 - [Bank Negara Malaysia](https://www.bnm.gov.my/) — Malaysia's central bank; monetary policy statements and financial stability reviews.
 - [Banco de México](https://www.banxico.org.mx/) — Mexico's central bank; open API for exchange rates and interest-rate data.
 - [Banco Central do Brasil](https://www.bcb.gov.br/en) — Brazil's central bank; the Pix instant-payments system, Selic rate, inflation targeting.
+- [Central Bank of Armenia](https://www.cba.am/en) — Armenia's central bank; dram policy and financial-stability reports.
+- [Central Bank of Azerbaijan](https://www.cbar.az/) — Azerbaijan's central bank; manat policy and banking regulation.
+- [Central Bank of Nigeria](https://www.cbn.gov.ng/) — Nigeria's central bank; naira issuance and banking supervision.
 - [Czech National Bank](https://www.cnb.cz/en/) — Czechia's central bank; policy rate, supervisory reporting, macroeconometric models.
 - [European Central Bank](https://www.ecb.europa.eu/) — the euro area's central bank; monetary policy, euro banknotes, EU bank supervision (SDW).
 - [Federal Reserve](https://www.federalreserve.gov/) — the United States' central bank; FOMC statements, projections, and the FRED data ecosystem.
+- [Hungarian National Bank](https://www.mnb.hu/en) — Hungary's central bank; base-rate decisions and prudential supervision.
+- [International Monetary Fund](https://www.imf.org/en/Home) — global lender of last resort and policy coordinator; surveillance, lending, and technical assistance.
+- [Monetary Authority of Singapore](https://www.mas.gov.sg/) — Singapore's central bank and integrated financial regulator.
+- [National Bank of Belarus](https://www.nbrb.by/en) — Belarus's central bank; ruble policy and banking regulation.
+- [National Bank of Georgia](https://www.nbg.gov.ge/en) — Georgia's central bank; lari policy and banking supervision.
+- [National Bank of Kazakhstan](https://www.nationalbank.kz/en) — Kazakhstan's central bank; tenge policy and financial-market regulation.
 - [National Bank of Moldova](https://www.bnm.md/en) — Moldova's central bank; leu policy, payment-system oversight, official exchange rates.
 - [National Bank of Poland](https://www.nbp.pl/en.html) — Poland's central bank; reference rates and gold/FX statistics.
+- [National Bank of Romania](https://www.bnr.ro/en) — Romania's central bank; leu policy and prudential supervision.
+- [National Bank of Ukraine](https://bank.gov.ua/en) — Ukraine's central bank; hryvnia policy and wartime financial-stability measures.
 - [People's Bank of China](http://www.pbc.gov.cn/) — China's central bank; reserve requirement ratios, LPR fixings, financial stability reports.
 - [Reserve Bank of Australia](https://www.rba.gov.au/) — Australia's central bank; cash-rate decisions and statistical tables.
 - [Reserve Bank of India](https://www.rbi.org.in/) — India's central bank; repo-rate decisions and the data warehouse.
+- [Saudi Central Bank (SAMA)](https://www.sama.gov.sa/en-us/Pages/default.aspx) — Saudi Arabia's central bank; riyal policy, banking supervision, and payments oversight.
 - [Sveriges Riksbank](https://www.riksbank.se/en-gb/) — Sweden's central bank, the world's oldest (1668); policy rate and payments reports.
 - [Swiss National Bank](https://www.snb.ch/en) — Switzerland's central bank; policy-rate assessment and banknote statistics.
 

@@ -16,6 +16,7 @@ import yaml
 ROOT = Path(__file__).resolve().parent.parent
 SEEDS = ROOT / "seeds"
 OUT = ROOT / "data" / "banks.csv"
+INDEX = ROOT / "docs" / "index.md"
 COMPANIES = ROOT.parent / "awesome_companies" / "companies" / "finance"
 
 COLUMNS = [
@@ -115,10 +116,51 @@ def main():
         types[r["type"]] = types.get(r["type"], 0) + 1
         if r["country"]:
             countries.add(r["country"])
+
+    write_index(ordered)
+
     print(f"wrote {OUT.relative_to(ROOT)}: {len(ordered)} banks")
     for t, n in sorted(types.items()):
         print(f"  {t}: {n}")
     print(f"  countries/regions: {len(countries)}")
+
+
+def write_index(rows):
+    """Generated table of every bank, grouped by country."""
+    TYPE_ORDER = {
+        "central-bank": 0,
+        "supranational": 1,
+        "commercial": 2,
+        "investment-bank": 3,
+        "neobank": 4,
+    }
+    lines = [
+        "# Banks by country",
+        "",
+        "Generated from `seeds/` and the sibling `awesome_companies` finance records.",
+        "Do not edit by hand — change the sources and run `python scripts/build.py`.",
+        "",
+    ]
+    by_country = {}
+    for row in rows:
+        by_country.setdefault(row["country"] or "(unknown)", []).append(row)
+    for country in sorted(by_country, key=str.lower):
+        entries = sorted(
+            by_country[country],
+            key=lambda r: (TYPE_ORDER.get(r["type"], 9), r["name"].lower()),
+        )
+        lines.append(f"## {country} ({len(entries)})")
+        lines.append("")
+        lines.append("| Bank | Type | City | Website |")
+        lines.append("|---|---|---|---|")
+        for row in entries:
+            site = f"[link]({row['website']})" if row["website"] else "—"
+            city = row["city"] or "—"
+            lines.append(f"| {row['name']} | {row['type']} | {city} | {site} |")
+        lines.append("")
+    INDEX.parent.mkdir(parents=True, exist_ok=True)
+    INDEX.write_text("\n".join(lines), encoding="utf-8")
+    print(f"wrote {INDEX.relative_to(ROOT)}")
 
 
 if __name__ == "__main__":
