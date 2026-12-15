@@ -53,3 +53,15 @@
   country: SE
   city: Stockholm
   website: https://tink.com
+- id: allica
+  name: Allica Bank
+  type: neobank
+  country: GB
+  city: London
+  website: https://www.allica.bank
+- id: oaknorth
+  name: OakNorth Bank
+  type: neobank
+  country: GB
+  city: London
+  website: https://oaknorth.com

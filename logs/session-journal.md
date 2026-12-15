@@ -7,3 +7,5 @@
 - 2026-12-15 12:46 — центробанки раунд 2 — +9 (Chile, Argentina, Philippines, Egypt, UAE, HKMA, Qatar, NZ, South Africa), итого 45 центральных в CSV; G20 закрыт полностью
 - 2026-12-15 12:46 — региональные банки — новая секция Eastern Europe and the Caucasus (16 банков RO/UA/GE/AM/AZ/KZ), seeds/regional_banks.yaml; Ukrsibbank отложен (домены не резолвятся из MD)
 - 2026-12-15 12:46 — РЕШЕНИЕ: добавлен scripts/lint.py из awesome_papers (адаптирован: проза под заголовками разрешена, utf-8 stdout), включён в CI; README переотсортирован по его ключу, 130 записей, 0 dead links
+- 2026-12-15 12:51 — центробанки раунд 3 + ресурсы — +7 центробанков (Banca d'Italia, Banco de Espana, Banque de France, Bundesbank, Danmarks, Norges, Suomen Pankki), итого 52; Resources +BIS Statistics/ECB Data Portal/FRED/FSB; необанки +Allica/OakNorth (11); РЕШЕНИЕ: Qonto исключён (платёжное учреждение, не банковская лицензия); РЕШЕНИЕ: FRED включён несмотря на no-response из MD — канонический домен, в CI из US должен отвечать
+- 2026-12-15 12:51 — багфикс build — country: NO парсился YAML как boolean False: NO в кавычки + str()-коэрция полей seeds в loader

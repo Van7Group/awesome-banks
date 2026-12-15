@@ -41,12 +41,12 @@ def load_seeds():
         for rec in data:
             if isinstance(rec, dict) and "id" in rec:
                 rows.append({
-                    "id": rec["id"],
-                    "name": rec.get("name", ""),
-                    "type": TYPE_MAP.get(rec.get("type"), rec.get("type", "")),
-                    "country": rec.get("country", ""),
-                    "city": rec.get("city", ""),
-                    "website": rec.get("website", ""),
+                    "id": str(rec["id"]),
+                    "name": str(rec.get("name") or ""),
+                    "type": TYPE_MAP.get(rec.get("type"), str(rec.get("type") or "")),
+                    "country": str(rec.get("country") or ""),
+                    "city": str(rec.get("city") or ""),
+                    "website": str(rec.get("website") or ""),
                     "tickers": "",
                     "wikipedia": "",
                     "founded": "",

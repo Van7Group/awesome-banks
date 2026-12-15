@@ -282,3 +282,45 @@
   country: ZA
   city: Pretoria
   website: https://www.resbank.co.za
+- id: banca-ditalia
+  name: Banca d'Italia
+  type: central-bank
+  country: IT
+  city: Rome
+  website: https://www.bancaditalia.it
+- id: banco-de-espana
+  name: Banco de Espana
+  type: central-bank
+  country: ES
+  city: Madrid
+  website: https://www.bde.es/en
+- id: banque-de-france
+  name: Banque de France
+  type: central-bank
+  country: FR
+  city: Paris
+  website: https://www.banque-france.fr/en
+- id: bundesbank
+  name: Bundesbank
+  type: central-bank
+  country: DE
+  city: Frankfurt
+  website: https://www.bundesbank.de/en
+- id: danmarks-nationalbank
+  name: Danmarks Nationalbank
+  type: central-bank
+  country: DK
+  city: Copenhagen
+  website: https://www.nationalbanken.dk
+- id: norges-bank
+  name: Norges Bank
+  type: central-bank
+  country: "NO"
+  city: Oslo
+  website: https://www.norges-bank.no/en
+- id: suomen-pankki
+  name: Suomen Pankki
+  type: central-bank
+  country: FI
+  city: Helsinki
+  website: https://www.suomenpankki.fi/en

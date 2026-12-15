@@ -55,17 +55,23 @@ shanghai-pudong-development-bank,Shanghai Pudong Development Bank,commercial,CN,
 shenwan-hongyuan,Shenwan Hongyuan,investment-bank,CN,Unknown,http://www.swhygh.com/,SZSE:000166,https://en.wikipedia.org/wiki/Shenwan_Hongyuan,1996,11440,active,awesome_companies
 zhongtai-securities,Zhongtai Securities,investment-bank,CN,Unknown,http://www.zts.com.cn/,SSE:600918,https://en.wikipedia.org/wiki/Zhongtai_Securities,2001,8771,active,awesome_companies
 czech-national-bank,Czech National Bank,central-bank,CZ,Prague,https://www.cnb.cz,,,,,active,seeds/central_banks.yaml
+bundesbank,Bundesbank,central-bank,DE,Frankfurt,https://www.bundesbank.de/en,,,,,active,seeds/central_banks.yaml
 commerzbank,Commerzbank,commercial,DE,Frankfurt,https://www.commerzbank.de,,,,,active,seeds/global_banks.yaml
 deutsche-bank,Deutsche Bank,commercial,DE,Frankfurt,https://www.db.com,,,,,active,seeds/global_banks.yaml
 n26,N26,neobank,DE,Berlin,https://n26.com,,,,,active,seeds/neobanks.yaml
+danmarks-nationalbank,Danmarks Nationalbank,central-bank,DK,Copenhagen,https://www.nationalbanken.dk,,,,,active,seeds/central_banks.yaml
 central-bank-of-egypt,Central Bank of Egypt,central-bank,EG,Cairo,https://www.cbe.org.eg,,,,,active,seeds/central_banks.yaml
+banco-de-espana,Banco de Espana,central-bank,ES,Madrid,https://www.bde.es/en,,,,,active,seeds/central_banks.yaml
 bbva,BBVA,commercial,ES,Bilbao,https://www.bbva.com,,,,,active,seeds/global_banks.yaml
 santander,Santander,commercial,ES,Santander,https://www.santander.com/en/home,,https://en.wikipedia.org/wiki/Santander_Group,1857,206753,active,awesome_companies
+suomen-pankki,Suomen Pankki,central-bank,FI,Helsinki,https://www.suomenpankki.fi/en,,,,,active,seeds/central_banks.yaml
+banque-de-france,Banque de France,central-bank,FR,Paris,https://www.banque-france.fr/en,,,,,active,seeds/central_banks.yaml
 bnp-paribas,BNP Paribas,commercial,FR,Paris,https://mabanque.bnpparibas/,,https://en.wikipedia.org/wiki/BNP_Paribas,1848,180000,active,awesome_companies
 credit-agricole,Credit Agricole,commercial,FR,Paris,https://www.credit-agricole.com,,,,,active,seeds/global_banks.yaml
 societe-generale,Societe Generale,commercial,FR,Paris,https://www.societegenerale.com,,,,,active,seeds/global_banks.yaml
 3i,3i,investment-bank,GB,London,https://www.3i.com/,LSE:III,https://en.wikipedia.org/wiki/3i,1945,250,active,awesome_companies
 aberdeen-group,Aberdeen Group,investment-bank,GB,Edinburgh,https://aberdeenplc.com,LSE:ABDN,https://en.wikipedia.org/wiki/Aberdeen_Group,2017,4000,active,awesome_companies
+allica,Allica Bank,neobank,GB,London,https://www.allica.bank,,,,,active,seeds/neobanks.yaml
 bank-of-england,Bank of England,central-bank,GB,London,https://www.bankofengland.co.uk,,,,,active,seeds/central_banks.yaml
 barclays,Barclays,commercial,GB,One Churchill Place,https://home.barclays/,NYSE:BARC,https://en.wikipedia.org/wiki/Barclays,1690,100000,active,awesome_companies
 hsbc,HSBC Holdings,commercial,GB,London,https://www.hsbc.com,,,,,active,seeds/global_banks.yaml
@@ -76,6 +82,7 @@ lloyds-banking-group,Lloyds Banking Group,commercial,GB,London,https://lloydsban
 m-and-g,M&G,investment-bank,GB,London,http://www.mandg.co.uk/GlobalHome/,LSE:MNG,https://en.wikipedia.org/wiki/M&G,1901,8282,active,awesome_companies
 monzo,Monzo,neobank,GB,London,https://monzo.com,,,,,active,seeds/neobanks.yaml
 natwest-group,NatWest Group,commercial,GB,Edinburgh,https://www.natwestgroup.com/,LSE:NWG,https://en.wikipedia.org/wiki/NatWest_Group,1727,59300,active,awesome_companies
+oaknorth,OakNorth Bank,neobank,GB,London,https://oaknorth.com,,,,,active,seeds/neobanks.yaml
 revolut,Revolut,neobank,GB,London,https://www.revolut.com,,,,,active,seeds/neobanks.yaml
 st-jamess-place,St. James's Place,investment-bank,GB,Cirencester,http://www1.sjp.co.uk,LSE:STJ,https://en.wikipedia.org/wiki/St._James's_Place_plc,1991,,active,awesome_companies
 standard-chartered,Standard Chartered,commercial,GB,London,https://www.sc.com,LSE:STAN,https://en.wikipedia.org/wiki/Standard_Chartered,1853,83000,active,awesome_companies
@@ -95,6 +102,7 @@ icici-bank,ICICI Bank,commercial,IN,Mumbai City district,https://www.icici.bank.
 kotak-mahindra-bank,Kotak Mahindra Bank,commercial,IN,Mumbai,https://www.kotak.bank.in/,NSE:KOTAKBANK,https://en.wikipedia.org/wiki/Kotak_Mahindra_Bank,1985,,active,awesome_companies
 reserve-bank-of-india,Reserve Bank of India,central-bank,IN,Mumbai,https://www.rbi.org.in,,,,,active,seeds/central_banks.yaml
 state-bank-of-india,State Bank of India,commercial,IN,Mumbai,https://sbi.bank.in,NSE:SBIN,https://en.wikipedia.org/wiki/State_Bank_of_India,1806,209567,active,awesome_companies
+banca-ditalia,Banca d'Italia,central-bank,IT,Rome,https://www.bancaditalia.it,,,,,active,seeds/central_banks.yaml
 intesa-sanpaolo,Intesa Sanpaolo,commercial,IT,Turin,https://www.intesasanpaolo.com,,,,,active,seeds/global_banks.yaml
 unicredit,UniCredit,commercial,IT,Milan,https://www.unicredit.it,,,,,active,seeds/global_banks.yaml
 aozora-bank,Aozora Bank,commercial,JP,Chiyoda,https://www.aozorabank.co.jp/,TSE:8304,https://en.wikipedia.org/wiki/Aozora_Bank,1957,1359,active,awesome_companies
@@ -134,6 +142,7 @@ bank-negara-malaysia,Bank Negara Malaysia,central-bank,MY,Kuala Lumpur,https://w
 central-bank-of-nigeria,Central Bank of Nigeria,central-bank,NG,Abuja,https://www.cbn.gov.ng/,,,,,active,seeds/central_banks.yaml
 bunq,bunq,neobank,NL,Amsterdam,https://www.bunq.com,,,,,active,seeds/neobanks.yaml
 ing,ING Group,commercial,NL,Amsterdam,https://www.ing.com,,,,,active,seeds/global_banks.yaml
+norges-bank,Norges Bank,central-bank,NO,Oslo,https://www.norges-bank.no/en,,,,,active,seeds/central_banks.yaml
 reserve-bank-of-new-zealand,Reserve Bank of New Zealand,central-bank,NZ,Wellington,https://www.rbnz.govt.nz,,,,,active,seeds/central_banks.yaml
 bangko-sentral,Bangko Sentral ng Pilipinas,central-bank,PH,Manila,https://www.bsp.gov.ph,,,,,active,seeds/central_banks.yaml
 national-bank-of-poland,National Bank of Poland,central-bank,PL,Warsaw,https://www.nbp.pl,,,,,active,seeds/central_banks.yaml

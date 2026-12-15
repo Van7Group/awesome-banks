@@ -21,9 +21,11 @@ Most "list of banks" resources are either paywalled databases or dead affiliate 
 
 ## Central banks
 
+- [Banca d'Italia](https://www.bancaditalia.it/) — Italy's central bank; Eurosystem monetary policy, banking supervision, and payment systems.
 - [Banco Central de Chile](https://www.bcentral.cl/) — Chile's central bank; monetary policy, financial stability, and the payments system.
 - [Banco Central de la República Argentina](https://www.bcra.gob.ar/) — Argentina's central bank; peso monetary policy and foreign-exchange regulation.
 - [Banco Central do Brasil](https://www.bcb.gov.br/en) — Brazil's central bank; the Pix instant-payments system, Selic rate, inflation targeting.
+- [Banco de España](https://www.bde.es/en/) — Spain's central bank; Eurosystem monetary policy and banking supervision.
 - [Banco de México](https://www.banxico.org.mx/) — Mexico's central bank; open API for exchange rates and interest-rate data.
 - [Bangko Sentral ng Pilipinas](https://www.bsp.gov.ph/) — the Philippines' central bank; inflation targeting and banking supervision.
 - [Bank for International Settlements](https://www.bis.org/) — the "central bank for central banks"; banking statistics, annual report, and the Basel Accords.
@@ -37,12 +39,15 @@ Most "list of banks" resources are either paywalled databases or dead affiliate 
 - [Bank of Lithuania](https://www.lb.lt/en) — Lithuania's central bank, part of the Eurosystem; euro introduction and payments statistics.
 - [Bank of Russia](https://www.cbr.ru/eng/) — Russia's central bank; key-rate decisions, financial stability review, official statistics.
 - [Bank of Thailand](https://www.bot.or.th/) — Thailand's central bank; monetary policy and payment-systems oversight.
+- [Banque de France](https://www.banque-france.fr/en) — France's central bank; Eurosystem monetary policy and prudential supervision.
+- [Bundesbank](https://www.bundesbank.de/en) — Germany's central bank within the Eurosystem; banking supervision with BaFin and banknote issuance.
 - [Central Bank of Armenia](https://www.cba.am/en) — Armenia's central bank; dram policy and financial-stability reports.
 - [Central Bank of Azerbaijan](https://www.cbar.az/) — Azerbaijan's central bank; manat policy and banking regulation.
 - [Central Bank of Egypt](https://www.cbe.org.eg/) — Egypt's central bank; pound policy and banking supervision.
 - [Central Bank of Nigeria](https://www.cbn.gov.ng/) — Nigeria's central bank; naira issuance and banking supervision.
 - [Central Bank of the United Arab Emirates](https://www.centralbank.ae/) — the United Arab Emirates' central bank; the dirham's US-dollar peg and banking supervision.
 - [Czech National Bank](https://www.cnb.cz/en/) — Czechia's central bank; policy rate, supervisory reporting, macroeconometric models.
+- [Danmarks Nationalbank](https://www.nationalbanken.dk/) — Denmark's central bank; the krone's ERM II peg to the euro and payment systems.
 - [European Central Bank](https://www.ecb.europa.eu/) — the euro area's central bank; monetary policy, euro banknotes, EU bank supervision (SDW).
 - [Federal Reserve](https://www.federalreserve.gov/) — the United States' central bank; FOMC statements, projections, and the FRED data ecosystem.
 - [Hong Kong Monetary Authority](https://www.hkma.gov.hk/) — Hong Kong's central bank and banking regulator; the linked exchange-rate system.
@@ -56,6 +61,7 @@ Most "list of banks" resources are either paywalled databases or dead affiliate 
 - [National Bank of Poland](https://www.nbp.pl/en.html) — Poland's central bank; reference rates and gold/FX statistics.
 - [National Bank of Romania](https://www.bnr.ro/en) — Romania's central bank; leu policy and prudential supervision.
 - [National Bank of Ukraine](https://bank.gov.ua/en) — Ukraine's central bank; hryvnia policy and wartime financial-stability measures.
+- [Norges Bank](https://www.norges-bank.no/en/) — Norway's central bank; the policy rate and, through NBIM, the sovereign wealth fund.
 - [People's Bank of China](http://www.pbc.gov.cn/) — China's central bank; reserve requirement ratios, LPR fixings, financial stability reports.
 - [Qatar Central Bank](https://www.qcb.gov.qa/) — Qatar's central bank; the riyal's US-dollar peg and banking supervision.
 - [Reserve Bank of Australia](https://www.rba.gov.au/) — Australia's central bank; cash-rate decisions and statistical tables.
@@ -63,6 +69,7 @@ Most "list of banks" resources are either paywalled databases or dead affiliate 
 - [Reserve Bank of New Zealand](https://www.rbnz.govt.nz/) — New Zealand's central bank; the Official Cash Rate and macroprudential policy.
 - [Saudi Central Bank (SAMA)](https://www.sama.gov.sa/en-us/Pages/default.aspx) — Saudi Arabia's central bank; riyal policy, banking supervision, and payments oversight.
 - [South African Reserve Bank](https://www.resbank.co.za/) — South Africa's central bank; inflation targeting and payment-system oversight.
+- [Suomen Pankki](https://www.suomenpankki.fi/en/) — Finland's central bank (Bank of Finland); Eurosystem monetary policy and financial-stability analysis.
 - [Sveriges Riksbank](https://www.riksbank.se/en-gb/) — Sweden's central bank, the world's oldest (1668); policy rate and payments reports.
 - [Swiss National Bank](https://www.snb.ch/en) — Switzerland's central bank; policy-rate assessment and banknote statistics.
 
@@ -135,12 +142,14 @@ Advisory-focused institutions, boutique and bulge-bracket.
 
 ## Neobanks and digital banks
 
+- [Allica Bank](https://www.allica.bank/) — UK challenger bank for established small and medium-sized businesses; deposits and lending.
 - [bunq](https://www.bunq.com/) — Dutch mobile-only bank; multi-currency accounts and business sub-accounts.
 - [Chime](https://www.chime.com/) — US financial-services company; fee-free checking through partner banks with early-pay features.
 - [KakaoBank](https://www.kakaobank.com/) — South Korean internet bank owned by Kakao; app-only onboarding at national scale.
 - [Monzo](https://monzo.com/) — UK digital bank with a full banking licence; pots-based savings and spending analytics.
 - [N26](https://n26.com/en) — German mobile bank with a full EU banking licence; accounts across the euro area.
 - [Nubank](https://nubank.com.br/en/) — Latin America's largest digital bank by customers; Brazil, Mexico, and Colombia.
+- [OakNorth Bank](https://oaknorth.com/) — UK business bank lending to the "missing middle" of companies; also licenses its lending platform.
 - [Revolut](https://www.revolut.com/) — UK-headquartered digital bank; multi-currency accounts, cards, and EEA banking via its Lithuanian licence.
 - [Starling Bank](https://www.starlingbank.com/) — UK digital bank; business accounts and invoicing for small firms.
 - [Tink](https://tink.com/) — Swedish open-banking platform owned by Visa; account-information APIs across Europe.
@@ -183,8 +192,12 @@ The largest retail and universal banks of Romania, Ukraine, Georgia, Armenia, Az
 
 - [American Banker](https://www.americanbanker.com/) — US banking trade press; M&A, regulation, and technology coverage.
 - [The Banker Top 1000 World Banks](https://www.thebanker.com/Top-1000-World-Banks) — annual ranking of the world's largest banks by tier-1 capital.
+- [BIS Statistics](https://www.bis.org/statistics/) — BIS banking, monetary, and cross-border exposure statistics by banking system.
 - [EBA risk and analysis](https://www.eba.europa.eu/) — European Banking Authority bank-risk data and transparency exercises.
+- [ECB Data Portal](https://data.ecb.europa.eu/) — European Central Bank data portal; monetary, banking, and euro-area statistics.
 - [FDIC BankFind](https://banks.data.fdic.gov/bankfind-suite/bankfind) — official US bank locator and institution database, including failed-bank history.
+- [Financial Stability Board](https://www.fsb.org/) — global financial-regulation coordination; G-SIFI lists and resolution standards.
+- [FRED](https://fred.stlouisfed.org/) — Federal Reserve Bank of St. Louis economic data; more than 800,000 time series.
 
 ## Contributing
 

@@ -119,13 +119,20 @@ Do not edit by hand — change the sources and run `python scripts/build.py`.
 |---|---|---|---|
 | Czech National Bank | central-bank | Prague | [link](https://www.cnb.cz) |
 
-## DE (3)
+## DE (4)
 
 | Bank | Type | City | Website |
 |---|---|---|---|
+| Bundesbank | central-bank | Frankfurt | [link](https://www.bundesbank.de/en) |
 | Commerzbank | commercial | Frankfurt | [link](https://www.commerzbank.de) |
 | Deutsche Bank | commercial | Frankfurt | [link](https://www.db.com) |
 | N26 | neobank | Berlin | [link](https://n26.com) |
+
+## DK (1)
+
+| Bank | Type | City | Website |
+|---|---|---|---|
+| Danmarks Nationalbank | central-bank | Copenhagen | [link](https://www.nationalbanken.dk) |
 
 ## EG (1)
 
@@ -133,10 +140,11 @@ Do not edit by hand — change the sources and run `python scripts/build.py`.
 |---|---|---|---|
 | Central Bank of Egypt | central-bank | Cairo | [link](https://www.cbe.org.eg) |
 
-## ES (2)
+## ES (3)
 
 | Bank | Type | City | Website |
 |---|---|---|---|
+| Banco de Espana | central-bank | Madrid | [link](https://www.bde.es/en) |
 | BBVA | commercial | Bilbao | [link](https://www.bbva.com) |
 | Santander | commercial | Santander | [link](https://www.santander.com/en/home) |
 
@@ -146,15 +154,22 @@ Do not edit by hand — change the sources and run `python scripts/build.py`.
 |---|---|---|---|
 | European Central Bank | central-bank | Frankfurt | [link](https://www.ecb.europa.eu) |
 
-## FR (3)
+## FI (1)
 
 | Bank | Type | City | Website |
 |---|---|---|---|
+| Suomen Pankki | central-bank | Helsinki | [link](https://www.suomenpankki.fi/en) |
+
+## FR (4)
+
+| Bank | Type | City | Website |
+|---|---|---|---|
+| Banque de France | central-bank | Paris | [link](https://www.banque-france.fr/en) |
 | BNP Paribas | commercial | Paris | [link](https://mabanque.bnpparibas/) |
 | Credit Agricole | commercial | Paris | [link](https://www.credit-agricole.com) |
 | Societe Generale | commercial | Paris | [link](https://www.societegenerale.com) |
 
-## GB (16)
+## GB (18)
 
 | Bank | Type | City | Website |
 |---|---|---|---|
@@ -171,7 +186,9 @@ Do not edit by hand — change the sources and run `python scripts/build.py`.
 | IG Group | investment-bank | London | [link](https://www.ig.com) |
 | M&G | investment-bank | London | [link](http://www.mandg.co.uk/GlobalHome/) |
 | St. James's Place | investment-bank | Cirencester | [link](http://www1.sjp.co.uk) |
+| Allica Bank | neobank | London | [link](https://www.allica.bank) |
 | Monzo | neobank | London | [link](https://monzo.com) |
+| OakNorth Bank | neobank | London | [link](https://oaknorth.com) |
 | Revolut | neobank | London | [link](https://www.revolut.com) |
 | Starling Bank | neobank | London | [link](https://www.starlingbank.com) |
 
@@ -231,10 +248,11 @@ Do not edit by hand — change the sources and run `python scripts/build.py`.
 | Kotak Mahindra Bank | commercial | Mumbai | [link](https://www.kotak.bank.in/) |
 | State Bank of India | commercial | Mumbai | [link](https://sbi.bank.in) |
 
-## IT (2)
+## IT (3)
 
 | Bank | Type | City | Website |
 |---|---|---|---|
+| Banca d'Italia | central-bank | Rome | [link](https://www.bancaditalia.it) |
 | Intesa Sanpaolo | commercial | Turin | [link](https://www.intesasanpaolo.com) |
 | UniCredit | commercial | Milan | [link](https://www.unicredit.it) |
 
@@ -319,6 +337,12 @@ Do not edit by hand — change the sources and run `python scripts/build.py`.
 |---|---|---|---|
 | ING Group | commercial | Amsterdam | [link](https://www.ing.com) |
 | bunq | neobank | Amsterdam | [link](https://www.bunq.com) |
+
+## NO (1)
+
+| Bank | Type | City | Website |
+|---|---|---|---|
+| Norges Bank | central-bank | Oslo | [link](https://www.norges-bank.no/en) |
 
 ## NZ (1)
 
