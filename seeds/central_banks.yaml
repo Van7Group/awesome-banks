@@ -324,3 +324,93 @@
   country: FI
   city: Helsinki
   website: https://www.suomenpankki.fi/en
+- id: oenb
+  name: Oesterreichische Nationalbank
+  type: central-bank
+  country: AT
+  city: Vienna
+  website: https://www.oenb.at/en
+- id: nbb
+  name: National Bank of Belgium
+  type: central-bank
+  country: BE
+  city: Brussels
+  website: https://www.nbb.be/en
+- id: central-bank-of-cyprus
+  name: Central Bank of Cyprus
+  type: central-bank
+  country: CY
+  city: Nicosia
+  website: https://www.cbc.gov.cy
+- id: eesti-pank
+  name: Eesti Pank
+  type: central-bank
+  country: EE
+  city: Tallinn
+  website: https://www.eestipank.ee/en
+- id: hnb
+  name: Croatian National Bank
+  type: central-bank
+  country: HR
+  city: Zagreb
+  website: https://www.hnb.hr
+- id: central-bank-of-ireland
+  name: Central Bank of Ireland
+  type: central-bank
+  country: IE
+  city: Dublin
+  website: https://www.centralbank.ie
+- id: latvijas-banka
+  name: Latvijas Banka
+  type: central-bank
+  country: LV
+  city: Riga
+  website: https://www.bank.lv/en
+- id: bcl
+  name: Banque centrale du Luxembourg
+  type: central-bank
+  country: LU
+  city: Luxembourg City
+  website: https://www.bcl.lu/en
+- id: central-bank-of-malta
+  name: Central Bank of Malta
+  type: central-bank
+  country: MT
+  city: Valletta
+  website: https://centralbankmalta.org
+- id: dnb-nl
+  name: De Nederlandsche Bank
+  type: central-bank
+  country: NL
+  city: Amsterdam
+  website: https://www.dnb.nl/en
+- id: banco-de-portugal
+  name: Banco de Portugal
+  type: central-bank
+  country: PT
+  city: Lisbon
+  website: https://www.bportugal.pt/en
+- id: banka-slovenije
+  name: Banka Slovenije
+  type: central-bank
+  country: SI
+  city: Ljubljana
+  website: https://www.bsi.si/en
+- id: nbs-sk
+  name: Narodna banka Slovenska
+  type: central-bank
+  country: SK
+  city: Bratislava
+  website: https://nbs.sk/en
+- id: ebrd
+  name: European Bank for Reconstruction and Development
+  type: supranational
+  country: GB
+  city: London
+  website: https://www.ebrd.com/home
+- id: eib
+  name: European Investment Bank
+  type: supranational
+  country: LU
+  city: Luxembourg City
+  website: https://www.eib.org/en/index.htm

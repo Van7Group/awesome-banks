@@ -1,0 +1,43 @@
+# Pure-play private banks and wealth managers.
+- id: coutts
+  name: Coutts
+  type: private-bank
+  country: GB
+  city: London
+  website: https://www.coutts.com
+- id: edmond-de-rothschild
+  name: Edmond de Rothschild
+  type: private-bank
+  country: CH
+  city: Geneva
+  website: https://www.edmond-de-rothschild.com
+- id: julius-baer
+  name: Julius Baer
+  type: private-bank
+  country: CH
+  city: Zurich
+  website: https://www.juliusbaer.com
+- id: lgt
+  name: LGT
+  type: private-bank
+  country: LI
+  city: Vaduz
+  website: https://www.lgt.com
+- id: lombard-odier
+  name: Lombard Odier
+  type: private-bank
+  country: CH
+  city: Geneva
+  website: https://www.lombardodier.com
+- id: pictet
+  name: Pictet
+  type: private-bank
+  country: CH
+  city: Geneva
+  website: https://www.pictet.com
+- id: quintet
+  name: Quintet Private Bank
+  type: private-bank
+  country: LU
+  city: Luxembourg City
+  website: https://www.quintet.com

@@ -23,6 +23,12 @@ Do not edit by hand — change the sources and run `python scripts/build.py`.
 |---|---|---|---|
 | Banco Central de la Republica Argentina | central-bank | Buenos Aires | [link](https://www.bcra.gob.ar) |
 
+## AT (1)
+
+| Bank | Type | City | Website |
+|---|---|---|---|
+| Oesterreichische Nationalbank | central-bank | Vienna | [link](https://www.oenb.at/en) |
+
 ## AU (3)
 
 | Bank | Type | City | Website |
@@ -38,6 +44,12 @@ Do not edit by hand — change the sources and run `python scripts/build.py`.
 | Central Bank of Azerbaijan | central-bank | Baku | [link](https://www.cbar.az/) |
 | Kapital Bank | commercial | Baku | [link](https://kapitalbank.az) |
 | PASHA Bank | commercial | Baku | [link](https://www.pashabank.az) |
+
+## BE (1)
+
+| Bank | Type | City | Website |
+|---|---|---|---|
+| National Bank of Belgium | central-bank | Brussels | [link](https://www.nbb.be/en) |
 
 ## BR (4)
 
@@ -64,12 +76,16 @@ Do not edit by hand — change the sources and run `python scripts/build.py`.
 | Scotiabank | commercial | Toronto | [link](https://www.scotiabank.com) |
 | Toronto-Dominion Bank | commercial | Toronto | [link](https://www.td.com) |
 
-## CH (3)
+## CH (7)
 
 | Bank | Type | City | Website |
 |---|---|---|---|
 | Swiss National Bank | central-bank | Zurich | [link](https://www.snb.ch) |
 | Bank for International Settlements | supranational | Basel | [link](https://www.bis.org) |
+| Edmond de Rothschild | private-bank | Geneva | [link](https://www.edmond-de-rothschild.com) |
+| Julius Baer | private-bank | Zurich | [link](https://www.juliusbaer.com) |
+| Lombard Odier | private-bank | Geneva | [link](https://www.lombardodier.com) |
+| Pictet | private-bank | Geneva | [link](https://www.pictet.com) |
 | UBS | investment-bank | Zurich | [link](https://www.ubs.com/) |
 
 ## CL (1)
@@ -113,6 +129,12 @@ Do not edit by hand — change the sources and run `python scripts/build.py`.
 | Shenwan Hongyuan | investment-bank | Unknown | [link](http://www.swhygh.com/) |
 | Zhongtai Securities | investment-bank | Unknown | [link](http://www.zts.com.cn/) |
 
+## CY (1)
+
+| Bank | Type | City | Website |
+|---|---|---|---|
+| Central Bank of Cyprus | central-bank | Nicosia | [link](https://www.cbc.gov.cy) |
+
 ## CZ (1)
 
 | Bank | Type | City | Website |
@@ -133,6 +155,12 @@ Do not edit by hand — change the sources and run `python scripts/build.py`.
 | Bank | Type | City | Website |
 |---|---|---|---|
 | Danmarks Nationalbank | central-bank | Copenhagen | [link](https://www.nationalbanken.dk) |
+
+## EE (1)
+
+| Bank | Type | City | Website |
+|---|---|---|---|
+| Eesti Pank | central-bank | Tallinn | [link](https://www.eestipank.ee/en) |
 
 ## EG (1)
 
@@ -169,17 +197,19 @@ Do not edit by hand — change the sources and run `python scripts/build.py`.
 | Credit Agricole | commercial | Paris | [link](https://www.credit-agricole.com) |
 | Societe Generale | commercial | Paris | [link](https://www.societegenerale.com) |
 
-## GB (18)
+## GB (20)
 
 | Bank | Type | City | Website |
 |---|---|---|---|
 | Bank of England | central-bank | London | [link](https://www.bankofengland.co.uk) |
+| European Bank for Reconstruction and Development | supranational | London | [link](https://www.ebrd.com/home) |
 | Barclays | commercial | One Churchill Place | [link](https://home.barclays/) |
 | HSBC Holdings | commercial | London | [link](https://www.hsbc.com) |
 | Investec | commercial | London | [link](https://www.investec.com) |
 | Lloyds Banking Group | commercial | London | [link](https://lloydsbankinggroup.com/) |
 | NatWest Group | commercial | Edinburgh | [link](https://www.natwestgroup.com/) |
 | Standard Chartered | commercial | London | [link](https://www.sc.com) |
+| Coutts | private-bank | London | [link](https://www.coutts.com) |
 | 3i | investment-bank | London | [link](https://www.3i.com/) |
 | Aberdeen Group | investment-bank | Edinburgh | [link](https://aberdeenplc.com) |
 | ICG | investment-bank | London | [link](https://www.icgam.com/) |
@@ -220,6 +250,12 @@ Do not edit by hand — change the sources and run `python scripts/build.py`.
 | Hong Kong Monetary Authority | central-bank | Hong Kong | [link](https://www.hkma.gov.hk) |
 | BOC Hong Kong (Holdings) Ltd | commercial | Hong Kong | [link](https://www.bochk.com) |
 
+## HR (1)
+
+| Bank | Type | City | Website |
+|---|---|---|---|
+| Croatian National Bank | central-bank | Zagreb | [link](https://www.hnb.hr) |
+
 ## HU (1)
 
 | Bank | Type | City | Website |
@@ -231,6 +267,12 @@ Do not edit by hand — change the sources and run `python scripts/build.py`.
 | Bank | Type | City | Website |
 |---|---|---|---|
 | Bank Indonesia | central-bank | Jakarta | [link](https://www.bi.go.id) |
+
+## IE (1)
+
+| Bank | Type | City | Website |
+|---|---|---|---|
+| Central Bank of Ireland | central-bank | Dublin | [link](https://www.centralbank.ie) |
 
 ## IL (1)
 
@@ -292,11 +334,31 @@ Do not edit by hand — change the sources and run `python scripts/build.py`.
 | Halyk Bank | commercial | Almaty | [link](https://halykbank.kz) |
 | Kaspi Bank | commercial | Almaty | [link](https://kaspi.kz) |
 
+## LI (1)
+
+| Bank | Type | City | Website |
+|---|---|---|---|
+| LGT | private-bank | Vaduz | [link](https://www.lgt.com) |
+
 ## LT (1)
 
 | Bank | Type | City | Website |
 |---|---|---|---|
 | Bank of Lithuania | central-bank | Vilnius | [link](https://www.lb.lt) |
+
+## LU (3)
+
+| Bank | Type | City | Website |
+|---|---|---|---|
+| Banque centrale du Luxembourg | central-bank | Luxembourg City | [link](https://www.bcl.lu/en) |
+| European Investment Bank | supranational | Luxembourg City | [link](https://www.eib.org/en/index.htm) |
+| Quintet Private Bank | private-bank | Luxembourg City | [link](https://www.quintet.com) |
+
+## LV (1)
+
+| Bank | Type | City | Website |
+|---|---|---|---|
+| Latvijas Banka | central-bank | Riga | [link](https://www.bank.lv/en) |
 
 ## MD (10)
 
@@ -312,6 +374,12 @@ Do not edit by hand — change the sources and run `python scripts/build.py`.
 | OTP Bank Moldova | commercial | Chisinau | [link](https://otpbank.md) |
 | ProCredit Bank Moldova | commercial | Chisinau | [link](https://procreditbank.md) |
 | Victoriabank | commercial | Chisinau | [link](https://www.victoriabank.md) |
+
+## MT (1)
+
+| Bank | Type | City | Website |
+|---|---|---|---|
+| Central Bank of Malta | central-bank | Valletta | [link](https://centralbankmalta.org) |
 
 ## MX (1)
 
@@ -331,10 +399,11 @@ Do not edit by hand — change the sources and run `python scripts/build.py`.
 |---|---|---|---|
 | Central Bank of Nigeria | central-bank | Abuja | [link](https://www.cbn.gov.ng/) |
 
-## NL (2)
+## NL (3)
 
 | Bank | Type | City | Website |
 |---|---|---|---|
+| De Nederlandsche Bank | central-bank | Amsterdam | [link](https://www.dnb.nl/en) |
 | ING Group | commercial | Amsterdam | [link](https://www.ing.com) |
 | bunq | neobank | Amsterdam | [link](https://www.bunq.com) |
 
@@ -361,6 +430,12 @@ Do not edit by hand — change the sources and run `python scripts/build.py`.
 | Bank | Type | City | Website |
 |---|---|---|---|
 | National Bank of Poland | central-bank | Warsaw | [link](https://www.nbp.pl) |
+
+## PT (1)
+
+| Bank | Type | City | Website |
+|---|---|---|---|
+| Banco de Portugal | central-bank | Lisbon | [link](https://www.bportugal.pt/en) |
 
 ## QA (1)
 
@@ -405,6 +480,18 @@ Do not edit by hand — change the sources and run `python scripts/build.py`.
 |---|---|---|---|
 | Monetary Authority of Singapore | central-bank | Singapore | [link](https://www.mas.gov.sg/) |
 | DBS Bank | commercial | Singapore | [link](https://www.dbs.com) |
+
+## SI (1)
+
+| Bank | Type | City | Website |
+|---|---|---|---|
+| Banka Slovenije | central-bank | Ljubljana | [link](https://www.bsi.si/en) |
+
+## SK (1)
+
+| Bank | Type | City | Website |
+|---|---|---|---|
+| Narodna banka Slovenska | central-bank | Bratislava | [link](https://nbs.sk/en) |
 
 ## TH (1)
 

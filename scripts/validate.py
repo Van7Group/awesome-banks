@@ -12,7 +12,7 @@ from pathlib import Path
 import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
-TYPES = {"commercial", "investment-bank", "central-bank", "supranational", "neobank"}
+TYPES = {"commercial", "investment-bank", "central-bank", "supranational", "neobank", "private-bank"}
 REQUIRED_SEED = ("id", "name", "type", "country", "city", "website")
 COLUMNS = [
     "id", "name", "type", "country", "city", "website",

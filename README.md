@@ -15,6 +15,7 @@ Most "list of banks" resources are either paywalled databases or dead affiliate 
 - [Global banks](#global-banks)
 - [Investment banks](#investment-banks)
 - [Neobanks and digital banks](#neobanks-and-digital-banks)
+- [Private banks](#private-banks)
 - [Banks of Moldova](#banks-of-moldova)
 - [Eastern Europe and the Caucasus](#eastern-europe-and-the-caucasus)
 - [Resources](#resources)
@@ -27,6 +28,7 @@ Most "list of banks" resources are either paywalled databases or dead affiliate 
 - [Banco Central do Brasil](https://www.bcb.gov.br/en) — Brazil's central bank; the Pix instant-payments system, Selic rate, inflation targeting.
 - [Banco de España](https://www.bde.es/en/) — Spain's central bank; Eurosystem monetary policy and banking supervision.
 - [Banco de México](https://www.banxico.org.mx/) — Mexico's central bank; open API for exchange rates and interest-rate data.
+- [Banco de Portugal](https://www.bportugal.pt/en) — Portugal's central bank; Eurosystem monetary policy and banking supervision.
 - [Bangko Sentral ng Pilipinas](https://www.bsp.gov.ph/) — the Philippines' central bank; inflation targeting and banking supervision.
 - [Bank for International Settlements](https://www.bis.org/) — the "central bank for central banks"; banking statistics, annual report, and the Basel Accords.
 - [Bank Indonesia](https://www.bi.go.id/en) — Indonesia's central bank; rupiah policy and payment-system statistics.
@@ -39,22 +41,35 @@ Most "list of banks" resources are either paywalled databases or dead affiliate 
 - [Bank of Lithuania](https://www.lb.lt/en) — Lithuania's central bank, part of the Eurosystem; euro introduction and payments statistics.
 - [Bank of Russia](https://www.cbr.ru/eng/) — Russia's central bank; key-rate decisions, financial stability review, official statistics.
 - [Bank of Thailand](https://www.bot.or.th/) — Thailand's central bank; monetary policy and payment-systems oversight.
+- [Banka Slovenije](https://www.bsi.si/en) — Slovenia's central bank within the Eurosystem.
+- [Banque centrale du Luxembourg](https://www.bcl.lu/en) — Luxembourg's central bank within the Eurosystem.
 - [Banque de France](https://www.banque-france.fr/en) — France's central bank; Eurosystem monetary policy and prudential supervision.
 - [Bundesbank](https://www.bundesbank.de/en) — Germany's central bank within the Eurosystem; banking supervision with BaFin and banknote issuance.
 - [Central Bank of Armenia](https://www.cba.am/en) — Armenia's central bank; dram policy and financial-stability reports.
 - [Central Bank of Azerbaijan](https://www.cbar.az/) — Azerbaijan's central bank; manat policy and banking regulation.
+- [Central Bank of Cyprus](https://www.cbc.gov.cy/) — Cyprus's central bank within the Eurosystem.
 - [Central Bank of Egypt](https://www.cbe.org.eg/) — Egypt's central bank; pound policy and banking supervision.
+- [Central Bank of Ireland](https://www.centralbank.ie/) — Ireland's central bank within the Eurosystem; financial regulation.
+- [Central Bank of Malta](https://centralbankmalta.org/) — Malta's central bank within the Eurosystem.
 - [Central Bank of Nigeria](https://www.cbn.gov.ng/) — Nigeria's central bank; naira issuance and banking supervision.
 - [Central Bank of the United Arab Emirates](https://www.centralbank.ae/) — the United Arab Emirates' central bank; the dirham's US-dollar peg and banking supervision.
+- [Croatian National Bank](https://www.hnb.hr/) — Croatia's central bank; euro-area member since 2023, kuna legacy statistics.
 - [Czech National Bank](https://www.cnb.cz/en/) — Czechia's central bank; policy rate, supervisory reporting, macroeconometric models.
 - [Danmarks Nationalbank](https://www.nationalbanken.dk/) — Denmark's central bank; the krone's ERM II peg to the euro and payment systems.
+- [De Nederlandsche Bank](https://www.dnb.nl/en/) — the Netherlands' central bank within the Eurosystem; prudential supervision.
+- [Eesti Pank](https://www.eestipank.ee/en) — Estonia's central bank within the Eurosystem.
+- [European Bank for Reconstruction and Development](https://www.ebrd.com/home) — multilateral development bank investing in transition economies across Europe, the Caucasus, and Central Asia.
 - [European Central Bank](https://www.ecb.europa.eu/) — the euro area's central bank; monetary policy, euro banknotes, EU bank supervision (SDW).
+- [European Investment Bank](https://www.eib.org/en/index.htm) — the European Union's lending arm; infrastructure, climate, and SME finance.
 - [Federal Reserve](https://www.federalreserve.gov/) — the United States' central bank; FOMC statements, projections, and the FRED data ecosystem.
 - [Hong Kong Monetary Authority](https://www.hkma.gov.hk/) — Hong Kong's central bank and banking regulator; the linked exchange-rate system.
 - [Hungarian National Bank](https://www.mnb.hu/en) — Hungary's central bank; base-rate decisions and prudential supervision.
 - [International Monetary Fund](https://www.imf.org/en/Home) — global lender of last resort and policy coordinator; surveillance, lending, and technical assistance.
+- [Latvijas Banka](https://www.bank.lv/en/) — Latvia's central bank within the Eurosystem.
 - [Monetary Authority of Singapore](https://www.mas.gov.sg/) — Singapore's central bank and integrated financial regulator.
+- [Národná banka Slovenska](https://nbs.sk/en/) — Slovakia's central bank within the Eurosystem.
 - [National Bank of Belarus](https://www.nbrb.by/en) — Belarus's central bank; ruble policy and banking regulation.
+- [National Bank of Belgium](https://www.nbb.be/en) — Belgium's central bank within the Eurosystem.
 - [National Bank of Georgia](https://www.nbg.gov.ge/en) — Georgia's central bank; lari policy and banking supervision.
 - [National Bank of Kazakhstan](https://www.nationalbank.kz/en) — Kazakhstan's central bank; tenge policy and financial-market regulation.
 - [National Bank of Moldova](https://www.bnm.md/en) — Moldova's central bank; leu policy, payment-system oversight, official exchange rates.
@@ -62,6 +77,7 @@ Most "list of banks" resources are either paywalled databases or dead affiliate 
 - [National Bank of Romania](https://www.bnr.ro/en) — Romania's central bank; leu policy and prudential supervision.
 - [National Bank of Ukraine](https://bank.gov.ua/en) — Ukraine's central bank; hryvnia policy and wartime financial-stability measures.
 - [Norges Bank](https://www.norges-bank.no/en/) — Norway's central bank; the policy rate and, through NBIM, the sovereign wealth fund.
+- [Oesterreichische Nationalbank](https://www.oenb.at/en) — Austria's central bank within the Eurosystem.
 - [People's Bank of China](http://www.pbc.gov.cn/) — China's central bank; reserve requirement ratios, LPR fixings, financial stability reports.
 - [Qatar Central Bank](https://www.qcb.gov.qa/) — Qatar's central bank; the riyal's US-dollar peg and banking supervision.
 - [Reserve Bank of Australia](https://www.rba.gov.au/) — Australia's central bank; cash-rate decisions and statistical tables.
@@ -153,6 +169,18 @@ Advisory-focused institutions, boutique and bulge-bracket.
 - [Revolut](https://www.revolut.com/) — UK-headquartered digital bank; multi-currency accounts, cards, and EEA banking via its Lithuanian licence.
 - [Starling Bank](https://www.starlingbank.com/) — UK digital bank; business accounts and invoicing for small firms.
 - [Tink](https://tink.com/) — Swedish open-banking platform owned by Visa; account-information APIs across Europe.
+
+## Private banks
+
+Pure-play private banks and wealth managers, mostly Swiss or Luxembourg-domiciled.
+
+- [Coutts](https://www.coutts.com/) — UK private bank in the NatWest group; wealth management for high-net-worth clients.
+- [Edmond de Rothschild](https://www.edmond-de-rothschild.com/) — Franco-Swiss private bank of the Rothschild family; wealth and asset management.
+- [Julius Baer](https://www.juliusbaer.com/) — Swiss pure-play private bank; wealth management and advisory.
+- [LGT](https://www.lgt.com/) — the princely family's private bank of Liechtenstein; wealth and asset management.
+- [Lombard Odier](https://www.lombardodier.com/) — Swiss private bank founded in 1796; wealth management and asset management.
+- [Pictet](https://www.pictet.com/) — Swiss private bank and asset manager; wealth management, trading, and custody.
+- [Quintet Private Bank](https://www.quintet.com/) — Luxembourg-domiciled private banking group operating across Europe.
 
 ## Banks of Moldova
 

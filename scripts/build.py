@@ -31,6 +31,7 @@ TYPE_MAP = {
     "central-bank": "central-bank",
     "supranational": "supranational",
     "neobank": "neobank",
+    "private-bank": "private-bank",
 }
 
 
@@ -131,8 +132,9 @@ def write_index(rows):
         "central-bank": 0,
         "supranational": 1,
         "commercial": 2,
-        "investment-bank": 3,
-        "neobank": 4,
+        "private-bank": 3,
+        "investment-bank": 4,
+        "neobank": 5,
     }
     lines = [
         "# Banks by country",
