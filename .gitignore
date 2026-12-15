@@ -1,0 +1,4 @@
+# Temp and local artifacts
+__pycache__/
+*.pyc
+logs/*.tmp

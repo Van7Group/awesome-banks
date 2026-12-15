@@ -1,0 +1,174 @@
+id,name,type,country,city,website,tickers,wikipedia,founded,employees_approx,status,source
+commonwealth-bank,Commonwealth Bank of Australia,commercial,AU,Sydney,https://www.commbank.com.au,,,,,active,seeds/global_banks.yaml
+reserve-bank-of-australia,Reserve Bank of Australia,central-bank,AU,Sydney,https://www.rba.gov.au,,,,,active,seeds/central_banks.yaml
+westpac,Westpac,commercial,AU,Sydney,https://www.westpac.com.au,,,,,active,seeds/global_banks.yaml
+banco-central-do-brasil,Banco Central do Brasil,central-bank,BR,Brasilia,https://www.bcb.gov.br,,,,,active,seeds/central_banks.yaml
+banco-do-brasil,Banco do Brasil,commercial,BR,Brasilia,https://www.bb.com.br,,,,,active,seeds/global_banks.yaml
+itau-unibanco,Itau Unibanco,commercial,BR,Sao Paulo,https://www.itau.com.br,,,,,active,seeds/global_banks.yaml
+nubank,Nubank,neobank,BR,Sao Paulo,https://nubank.com.br,,,,,active,seeds/neobanks.yaml
+bank-of-canada,Bank of Canada,central-bank,CA,Ottawa,https://www.bankofcanada.ca,,,,,active,seeds/central_banks.yaml
+bmo,Bank of Montreal,commercial,CA,Montreal,https://www.bmo.com,,,,,active,seeds/global_banks.yaml
+rbc,Royal Bank of Canada,commercial,CA,Toronto,https://www.rbc.com,,,,,active,seeds/global_banks.yaml
+scotiabank,Scotiabank,commercial,CA,Toronto,https://www.scotiabank.com,,,,,active,seeds/global_banks.yaml
+toronto-dominion,Toronto-Dominion Bank,commercial,CA,Toronto,https://www.td.com,,,,,active,seeds/global_banks.yaml
+bis,Bank for International Settlements,supranational,CH,Basel,https://www.bis.org,,,,,active,seeds/central_banks.yaml
+swiss-national-bank,Swiss National Bank,central-bank,CH,Zurich,https://www.snb.ch,,,,,active,seeds/central_banks.yaml
+ubs,UBS,investment-bank,CH,Zurich,https://www.ubs.com/,SIX:UBSG,https://en.wikipedia.org/wiki/UBS,1998,105236,active,awesome_companies
+agricultural-bank-of-china,Agricultural Bank of China,commercial,CN,Beijing,https://www.abchina.com,SSE:601288,https://en.wikipedia.org/wiki/Agricultural_Bank_of_China,1951,454176,active,awesome_companies
+bank-of-beijing,Bank of Beijing,commercial,CN,Beijing,http://www.bankofbeijing.com.cn/,SSE:601169,https://en.wikipedia.org/wiki/Bank_of_Beijing,1996,,active,awesome_companies
+bank-of-china-ltd,Bank of China Ltd,commercial,CN,Xicheng District,https://www.boc.cn,HKEX:3988;SSE:601988,https://en.wikipedia.org/wiki/Bank_of_China,1912,313746,active,awesome_companies
+bank-of-communications,Bank of Communications,commercial,CN,Bocom Financial Towers,https://www.bankcomm.com/,SSE:601328,https://en.wikipedia.org/wiki/Bank_of_Communications,1908,87828,active,awesome_companies
+bank-of-hangzhou,Bank of Hangzhou,commercial,CN,Unknown,http://www.hzbank.com.cn,SSE:600926,https://en.wikipedia.org/wiki/Bank_of_Hangzhou,1996,13756,active,awesome_companies
+bank-of-jiangsu,Bank of Jiangsu,commercial,CN,Unknown,http://www.jsbchina.cn,SSE:600919,https://en.wikipedia.org/wiki/Bank_of_Jiangsu,2007,19597,active,awesome_companies
+bank-of-nanjing,Bank of Nanjing,commercial,CN,Nanjing,https://www.njcb.com.cn/,SSE:601009,https://en.wikipedia.org/wiki/Bank_of_Nanjing,1996,16342,active,awesome_companies
+bank-of-ningbo,Bank of Ningbo,commercial,CN,Ningbo,http://www.nbcb.cn,SZSE:002142,https://en.wikipedia.org/wiki/Bank_of_Ningbo,1997,,active,awesome_companies
+bank-of-shanghai,Bank of Shanghai,commercial,CN,Shanghai,http://www.bankofshanghai.com,SSE:601229,https://en.wikipedia.org/wiki/Bank_of_Shanghai,1996,,active,awesome_companies
+china-citic-bank,China Citic Bank,commercial,CN,Beijing,https://www.citicbank.com,SSE:601998,https://en.wikipedia.org/wiki/China_Citic_Bank,1987,59258,active,awesome_companies
+china-construction-bank,China Construction Bank,commercial,CN,Beijing,https://ccb.com,SSE:601939,https://en.wikipedia.org/wiki/China_Construction_Bank,1954,369183,active,awesome_companies
+china-everbright-bank,China Everbright Bank,commercial,CN,Beijing,http://www.cebbank.com.cn/,SSE:601818,https://en.wikipedia.org/wiki/China_Everbright_Bank,1992,,active,awesome_companies
+china-merchants-bank,China Merchants Bank,commercial,CN,Shenzhen,https://www.cmbchina.com,SSE:600036,https://en.wikipedia.org/wiki/China_Merchants_Bank,1987,,active,awesome_companies
+china-minsheng-bank,China Minsheng Bank,commercial,CN,Beijing,https://www.cmbc.com.cn/,SSE:600016,https://en.wikipedia.org/wiki/China_Minsheng_Bank,1996,,active,awesome_companies
+china-zheshang-bank,China Zheshang Bank,commercial,CN,Hangzhou,http://www.czbank.com,SSE:601916,https://en.wikipedia.org/wiki/China_Zheshang_Bank,2004,,active,awesome_companies
+citic-securities,CITIC Securities,investment-bank,CN,Shenzhen,http://www.cs.ecitic.com/,SSE:600030,https://en.wikipedia.org/wiki/CITIC_Securities,1995,15842,active,awesome_companies
+everbright-securities,Everbright Securities,investment-bank,CN,Shanghai,http://www.ebscn.com/,SSE:601788,https://en.wikipedia.org/wiki/Everbright_Securities,1995,,active,awesome_companies
+gf-securities,GF Securities,investment-bank,CN,Guangfa Securities Headquarters,http://www.gf.com.cn,SZSE:000776,https://en.wikipedia.org/wiki/GF_Securities,1991,13174,active,awesome_companies
+guosen-securities,Guosen Securities,investment-bank,CN,Shenzhen,http://www.guosen.com.cn/,SZSE:002736,https://en.wikipedia.org/wiki/Guosen_Securities,1989,11500,active,awesome_companies
+guotai-junan-securities,Guotai Junan Securities,investment-bank,CN,Shanghai,https://www.gtht.com/,SSE:601211,https://en.wikipedia.org/wiki/Guotai_Junan_Securities,1992,,active,awesome_companies
+hua-xia-bank,Hua Xia Bank,commercial,CN,Beijing,https://www.hxb.com.cn,SSE:600015,https://en.wikipedia.org/wiki/Hua_Xia_Bank,1992,,active,awesome_companies
+huatai-securities,Huatai Securities,investment-bank,CN,Unknown,https://www.htsc.com.cn,SSE:601688,https://en.wikipedia.org/wiki/Huatai_Securities,1991,14372,active,awesome_companies
+industrial-and-commercial-bank-of-china,Industrial and Commercial Bank of China,commercial,CN,Beijing,https://www.icbc-ltd.com,SSE:601398,https://en.wikipedia.org/wiki/Industrial_and_Commercial_Bank_of_China,1984,453048,active,awesome_companies
+industrial-bank,Industrial Bank,commercial,CN,Fuzhou,https://www.cib.com.cn,SSE:601166,https://en.wikipedia.org/wiki/Industrial_Bank_(China),1988,52016,active,awesome_companies
+peoples-bank-of-china,People's Bank of China,central-bank,CN,Beijing,http://www.pbc.gov.cn,,,,,active,seeds/central_banks.yaml
+ping-an-bank,Ping An Bank,commercial,CN,Shenzhen,https://bank.pingan.com,SZSE:000001,https://en.wikipedia.org/wiki/Ping_An_Bank,1995,,active,awesome_companies
+postal-savings-bank-of-china,Postal Savings Bank of China,commercial,CN,Xicheng District,http://www.psbc.com/cn/index.html,SSE:601658,https://en.wikipedia.org/wiki/Postal_Savings_Bank_of_China,2007,196779,active,awesome_companies
+shanghai-pudong-development-bank,Shanghai Pudong Development Bank,commercial,CN,Shanghai,http://www.spdb.com.cn,SSE:600000,https://en.wikipedia.org/wiki/Shanghai_Pudong_Development_Bank,1993,,active,awesome_companies
+shenwan-hongyuan,Shenwan Hongyuan,investment-bank,CN,Unknown,http://www.swhygh.com/,SZSE:000166,https://en.wikipedia.org/wiki/Shenwan_Hongyuan,1996,11440,active,awesome_companies
+zhongtai-securities,Zhongtai Securities,investment-bank,CN,Unknown,http://www.zts.com.cn/,SSE:600918,https://en.wikipedia.org/wiki/Zhongtai_Securities,2001,8771,active,awesome_companies
+czech-national-bank,Czech National Bank,central-bank,CZ,Prague,https://www.cnb.cz,,,,,active,seeds/central_banks.yaml
+commerzbank,Commerzbank,commercial,DE,Frankfurt,https://www.commerzbank.de,,,,,active,seeds/global_banks.yaml
+deutsche-bank,Deutsche Bank,commercial,DE,Frankfurt,https://www.db.com,,,,,active,seeds/global_banks.yaml
+n26,N26,neobank,DE,Berlin,https://n26.com,,,,,active,seeds/neobanks.yaml
+bbva,BBVA,commercial,ES,Bilbao,https://www.bbva.com,,,,,active,seeds/global_banks.yaml
+santander,Santander,commercial,ES,Santander,https://www.santander.com/en/home,,https://en.wikipedia.org/wiki/Santander_Group,1857,206753,active,awesome_companies
+bnp-paribas,BNP Paribas,commercial,FR,Paris,https://mabanque.bnpparibas/,,https://en.wikipedia.org/wiki/BNP_Paribas,1848,180000,active,awesome_companies
+credit-agricole,Credit Agricole,commercial,FR,Paris,https://www.credit-agricole.com,,,,,active,seeds/global_banks.yaml
+societe-generale,Societe Generale,commercial,FR,Paris,https://www.societegenerale.com,,,,,active,seeds/global_banks.yaml
+3i,3i,investment-bank,GB,London,https://www.3i.com/,LSE:III,https://en.wikipedia.org/wiki/3i,1945,250,active,awesome_companies
+aberdeen-group,Aberdeen Group,investment-bank,GB,Edinburgh,https://aberdeenplc.com,LSE:ABDN,https://en.wikipedia.org/wiki/Aberdeen_Group,2017,4000,active,awesome_companies
+bank-of-england,Bank of England,central-bank,GB,London,https://www.bankofengland.co.uk,,,,,active,seeds/central_banks.yaml
+barclays,Barclays,commercial,GB,One Churchill Place,https://home.barclays/,NYSE:BARC,https://en.wikipedia.org/wiki/Barclays,1690,100000,active,awesome_companies
+hsbc,HSBC Holdings,commercial,GB,London,https://www.hsbc.com,,,,,active,seeds/global_banks.yaml
+icg,ICG,investment-bank,GB,London,https://www.icgam.com/,LSE:ICG,https://en.wikipedia.org/wiki/ICG_plc,1989,,active,awesome_companies
+ig-group,IG Group,investment-bank,GB,London,https://www.ig.com,LSE:IGG,https://en.wikipedia.org/wiki/IG_Group,1974,2354,active,awesome_companies
+investec,Investec,commercial,GB,London,https://www.investec.com,NYSE:INVP,https://en.wikipedia.org/wiki/Investec,1974,7400,active,awesome_companies
+lloyds-banking-group,Lloyds Banking Group,commercial,GB,London,https://lloydsbankinggroup.com/,LSE:LLOY,https://en.wikipedia.org/wiki/Lloyds_Banking_Group,2009,65000,active,awesome_companies
+m-and-g,M&G,investment-bank,GB,London,http://www.mandg.co.uk/GlobalHome/,LSE:MNG,https://en.wikipedia.org/wiki/M&G,1901,8282,active,awesome_companies
+monzo,Monzo,neobank,GB,London,https://monzo.com,,,,,active,seeds/neobanks.yaml
+natwest-group,NatWest Group,commercial,GB,Edinburgh,https://www.natwestgroup.com/,LSE:NWG,https://en.wikipedia.org/wiki/NatWest_Group,1727,59300,active,awesome_companies
+revolut,Revolut,neobank,GB,London,https://www.revolut.com,,,,,active,seeds/neobanks.yaml
+st-jamess-place,St. James's Place,investment-bank,GB,Cirencester,http://www1.sjp.co.uk,LSE:STJ,https://en.wikipedia.org/wiki/St._James's_Place_plc,1991,,active,awesome_companies
+standard-chartered,Standard Chartered,commercial,GB,London,https://www.sc.com,LSE:STAN,https://en.wikipedia.org/wiki/Standard_Chartered,1853,83000,active,awesome_companies
+starling,Starling Bank,neobank,GB,London,https://www.starlingbank.com,,,,,active,seeds/neobanks.yaml
+lion-finance-group,Lion Finance Group,commercial,GE,Tbilisi,https://lionfinancegroup.uk,LSE:BGEO,https://en.wikipedia.org/wiki/Lion_Finance_Group,,,active,awesome_companies
+bank-of-greece,Bank of Greece,central-bank,GR,Athens,https://www.bankofgreece.gr,,,,,active,seeds/central_banks.yaml
+boc-hong-kong-holdings-ltd,BOC Hong Kong (Holdings) Ltd,commercial,HK,Hong Kong,https://www.bochk.com,HKEX:2388,https://en.wikipedia.org/wiki/Bank_of_China_(Hong_Kong),2001,15585,active,awesome_companies
+bank-indonesia,Bank Indonesia,central-bank,ID,Jakarta,https://www.bi.go.id,,,,,active,seeds/central_banks.yaml
+hdfc-bank,HDFC Bank,commercial,IN,Mumbai,https://hdfc.bank.in/,NSE:HDFCBANK,https://en.wikipedia.org/wiki/HDFC_Bank,1994,177000,active,awesome_companies
+icici-bank,ICICI Bank,commercial,IN,Mumbai City district,https://www.icici.bank.in/,NSE:ICICIBANK,https://en.wikipedia.org/wiki/ICICI_Bank,1994,,active,awesome_companies
+kotak-mahindra-bank,Kotak Mahindra Bank,commercial,IN,Mumbai,https://www.kotak.bank.in/,NSE:KOTAKBANK,https://en.wikipedia.org/wiki/Kotak_Mahindra_Bank,1985,,active,awesome_companies
+reserve-bank-of-india,Reserve Bank of India,central-bank,IN,Mumbai,https://www.rbi.org.in,,,,,active,seeds/central_banks.yaml
+state-bank-of-india,State Bank of India,commercial,IN,Mumbai,https://sbi.bank.in,NSE:SBIN,https://en.wikipedia.org/wiki/State_Bank_of_India,1806,209567,active,awesome_companies
+intesa-sanpaolo,Intesa Sanpaolo,commercial,IT,Turin,https://www.intesasanpaolo.com,,,,,active,seeds/global_banks.yaml
+unicredit,UniCredit,commercial,IT,Milan,https://www.unicredit.it,,,,,active,seeds/global_banks.yaml
+aozora-bank,Aozora Bank,commercial,JP,Chiyoda,https://www.aozorabank.co.jp/,TSE:8304,https://en.wikipedia.org/wiki/Aozora_Bank,1957,1359,active,awesome_companies
+bank-of-japan,Bank of Japan,central-bank,JP,Tokyo,https://www.boj.or.jp,,,,,active,seeds/central_banks.yaml
+fukuoka-financial-group,Fukuoka Financial Group,commercial,JP,Fukuoka Prefecture,http://www.fukuoka-fg.com/,TSE:8354,https://en.wikipedia.org/wiki/Fukuoka_Financial_Group,2007,,active,awesome_companies
+mitsubishi-ufj-financial-group,Mitsubishi Ufj Financial Group,commercial,JP,Unknown,http://www.mufg.jp/,TSE:8306,https://en.wikipedia.org/wiki/MUFG,2005,150800,active,awesome_companies
+mizuho-financial-group,Mizuho Financial Group,commercial,JP,Otemachi Tower,http://www.mizuho-fg.co.jp/,TSE:8411,https://en.wikipedia.org/wiki/Mizuho_Financial_Group,2003,52400,active,awesome_companies
+resona,Resona,commercial,JP,Unknown,https://resonair.net/,TSE:8308,,,,active,awesome_companies
+shizuoka-financial-group,Shizuoka Financial Group,commercial,JP,Aoi-ku,https://www.shizuoka-fg.co.jp/,TSE:5831,,2022,,active,awesome_companies
+sumitomo-mitsui-financial-group,Sumitomo Mitsui Financial Group,commercial,JP,Sumitomo Mitsui Banking Corporation Head Office Building,http://www.smfg.co.jp/,TSE:8316,https://en.wikipedia.org/wiki/SMBC_Group,2002,112800,active,awesome_companies
+sumitomo-mitsui-trust-group,Sumitomo Mitsui Trust Group,commercial,JP,Tokyo,https://www.smth.jp/,TSE:8309,https://en.wikipedia.org/wiki/Sumitomo_Mitsui_Trust_Holdings,2002,21113,active,awesome_companies
+the-chiba-bank,The Chiba Bank,commercial,JP,Chiba,http://www.chibabank.co.jp,TSE:8331,https://en.wikipedia.org/wiki/Chiba_Bank,1943,4394,active,awesome_companies
+yokohama-financial-group,Yokohama Financial Group,commercial,JP,Tokyo Nihombashi Tower,http://www.concordia-fg.jp/,TSE:7186,,2016,,active,awesome_companies
+bank-of-korea,Bank of Korea,central-bank,KR,Seoul,https://www.bok.or.kr,,,,,active,seeds/central_banks.yaml
+bnk-financial,BNK Financial Group,commercial,KR,Busan,https://www.bnkfg.com,,,,,active,seeds/global_banks.yaml
+im-financial,IM Financial,commercial,KR,Daegu,https://www.imfngroup.com/,KRX:139130,https://en.wikipedia.org/wiki/IM_Financial_Group,2011,,active,awesome_companies
+industrial-bank-of-korea,Industrial Bank of Korea,commercial,KR,Seoul,https://www.ibk.co.kr/,KRX:024110,https://en.wikipedia.org/wiki/Industrial_Bank_of_Korea,1961,,active,awesome_companies
+kakaobank,KakaoBank,neobank,KR,Seongnam,https://www.kakaobank.com,,,,,active,seeds/neobanks.yaml
+samsung-securities,Samsung Securities,investment-bank,KR,Seoul,http://www.samsungpop.com,KRX:016360,https://en.wikipedia.org/wiki/Samsung_Securities,1982,,active,awesome_companies
+woori-financial,Woori Financial,commercial,KR,Seoul,https://www.woorifg.com/eng/main/index.do,KRX:316140,https://en.wikipedia.org/wiki/Woori_Financial_Group,2001,,active,awesome_companies
+bank-of-lithuania,Bank of Lithuania,central-bank,LT,Vilnius,https://www.lb.lt,,,,,active,seeds/central_banks.yaml
+agroindustriabank,Agroindustriabank,commercial,MD,Chisinau,https://www.aib.md,,,,,active,seeds/moldova_banks.yaml
+comertbank,Comertbank,commercial,MD,Chisinau,https://www.comertbank.md,,,,,active,seeds/moldova_banks.yaml
+energiabank,Energbank,commercial,MD,Chisinau,https://www.energbank.com,,,,,active,seeds/moldova_banks.yaml
+eximbank,Eximbank,commercial,MD,Chisinau,https://www.eximbank.md,,,,,active,seeds/moldova_banks.yaml
+maib,maib,commercial,MD,Chisinau,https://maib.md,,,,,active,seeds/moldova_banks.yaml
+micb,MICB,commercial,MD,Chisinau,https://micb.md,,,,,active,seeds/moldova_banks.yaml
+national-bank-of-moldova,National Bank of Moldova,central-bank,MD,Chisinau,https://www.bnm.md,,,,,active,seeds/central_banks.yaml
+otp-bank-moldova,OTP Bank Moldova,commercial,MD,Chisinau,https://otpbank.md,,,,,active,seeds/moldova_banks.yaml
+procredit-bank-moldova,ProCredit Bank Moldova,commercial,MD,Chisinau,https://procreditbank.md,,,,,active,seeds/moldova_banks.yaml
+victoriabank,Victoriabank,commercial,MD,Chisinau,https://www.victoriabank.md,,,,,active,seeds/moldova_banks.yaml
+banco-de-mexico,Banco de Mexico,central-bank,MX,Mexico City,https://www.banxico.org.mx,,,,,active,seeds/central_banks.yaml
+bank-negara-malaysia,Bank Negara Malaysia,central-bank,MY,Kuala Lumpur,https://www.bnm.gov.my,,,,,active,seeds/central_banks.yaml
+bunq,bunq,neobank,NL,Amsterdam,https://www.bunq.com,,,,,active,seeds/neobanks.yaml
+ing,ING Group,commercial,NL,Amsterdam,https://www.ing.com,,,,,active,seeds/global_banks.yaml
+national-bank-of-poland,National Bank of Poland,central-bank,PL,Warsaw,https://www.nbp.pl,,,,,active,seeds/central_banks.yaml
+bank-of-russia,Bank of Russia,central-bank,RU,Moscow,https://www.cbr.ru,,,,,active,seeds/central_banks.yaml
+sberbank,Sberbank of Russia,commercial,RU,Moscow,https://www.sberbank.com,,,,,active,seeds/global_banks.yaml
+sveriges-riksbank,Sveriges Riksbank,central-bank,SE,Stockholm,https://www.riksbank.se,,,,,active,seeds/central_banks.yaml
+tink,Tink,neobank,SE,Stockholm,https://tink.com,,,,,active,seeds/neobanks.yaml
+dbs,DBS Bank,commercial,SG,Singapore,https://www.dbs.com,,,,,active,seeds/global_banks.yaml
+bank-of-thailand,Bank of Thailand,central-bank,TH,Bangkok,https://www.bot.or.th,,,,,active,seeds/central_banks.yaml
+central-bank-of-turkiye,Central Bank of the Republic of Turkiye,central-bank,TR,Ankara,https://www.cbrt.gov.tr,,,,,active,seeds/central_banks.yaml
+associated-bank,Associated Bank,commercial,US,Green Bay,https://www.associatedbank.com/,NYSE:ASB,https://en.wikipedia.org/wiki/Associated_Bank,1861,4200,active,awesome_companies
+bank-of-america,Bank of America,commercial,US,Charlotte,https://www.bankofamerica.com/,NYSE:BAC,https://en.wikipedia.org/wiki/Bank_of_America,1998,213000,active,awesome_companies
+bank-ozk,Bank OZK,commercial,US,Little Rock,https://www.ozk.com,NASDAQ:OZK,https://en.wikipedia.org/wiki/Bank_OZK,1903,2744,active,awesome_companies
+charles-schwab-corporation,Charles Schwab Corporation,investment-bank,US,Westlake,https://www.schwab.com/,NYSE:SCHW,https://en.wikipedia.org/wiki/Charles_Schwab_Corporation,1971,33000,active,awesome_companies
+chime,Chime,neobank,US,San Francisco,https://www.chime.com,,,,,active,seeds/neobanks.yaml
+citigroup,Citigroup,investment-bank,US,New York,https://www.citi.com/,NYSE:C,https://en.wikipedia.org/wiki/Citigroup,1998,229000,active,awesome_companies
+citizens-financial-group,Citizens Financial Group,commercial,US,Providence,https://www.citizensbank.com/,NYSE:CFG,https://en.wikipedia.org/wiki/Citizens_Financial_Group,1828,17570,active,awesome_companies
+columbia-banking-system,Columbia Banking System,commercial,US,Tacoma,https://www.columbiabank.com,,,,,active,seeds/global_banks.yaml
+commerce-bancshares,Commerce Bancshares,commercial,US,Kansas City,https://www.commercebank.com/,NASDAQ:CBSH,https://en.wikipedia.org/wiki/Commerce_Bancshares,1865,4693,active,awesome_companies
+east-west-bancorp,East West Bancorp,commercial,US,Pasadena,https://www.eastwestbank.com,NASDAQ:EWBC,https://en.wikipedia.org/wiki/East_West_Bancorp,1998,,active,awesome_companies
+evercore,Evercore,investment-bank,US,New York City,https://www.evercore.com,NYSE:EVR,https://en.wikipedia.org/wiki/Evercore,1995,2570,active,awesome_companies
+federal-reserve,Federal Reserve,central-bank,US,"Washington, D.C.",https://www.federalreserve.gov,,,,,active,seeds/central_banks.yaml
+fifth-third-bancorp,Fifth Third Bancorp,commercial,US,Cincinnati,https://www.53.com/,NYSE:FITB,https://en.wikipedia.org/wiki/Fifth_Third_Bancorp,1858,18724,active,awesome_companies
+first-financial-bankshares,First Financial Bankshares,commercial,US,Abilene,https://www.ffbtexas.com,,,,,active,seeds/global_banks.yaml
+first-horizon,First Horizon,commercial,US,Memphis,http://www.firsttennessee.com,NYSE:FHN,https://en.wikipedia.org/wiki/First_Horizon_Corporation,1864,7600,active,awesome_companies
+flagstar-bank,Flagstar Bank,commercial,US,Hicksville,https://www.flagstar.com/,NYSE:FLG,https://en.wikipedia.org/wiki/Flagstar_Bank,1993,6993,active,awesome_companies
+fnb-corporation,FNB Corporation,commercial,US,Pittsburgh,http://www.fnbcorporation.com,NYSE:FNB,https://en.wikipedia.org/wiki/FNB_Corporation,1864,4600,active,awesome_companies
+frost-bank,Frost Bank,commercial,US,San Antonio,https://www.frostbank.com/,NYSE:CFR,https://en.wikipedia.org/wiki/Frost_Bank,1868,6008,active,awesome_companies
+glacier-bancorp,Glacier Bancorp,commercial,US,Kalispell,https://www.glacierbancorp.com/,NASDAQ:GBCI,https://en.wikipedia.org/wiki/Glacier_Bancorp,1990,4188,active,awesome_companies
+goldman-sachs,Goldman Sachs,investment-bank,US,New York,https://www.goldmansachs.com/,NYSE:GS,https://en.wikipedia.org/wiki/Goldman_Sachs,1869,47400,active,awesome_companies
+hancock-whitney,Hancock Whitney,commercial,US,Gulfport,https://www.hancockwhitney.com/,NASDAQ:HWC,https://en.wikipedia.org/wiki/Hancock_Whitney,1899,3627,active,awesome_companies
+home-bancshares,Home BancShares,commercial,US,Conway,https://www.homebancshares.com/,NASDAQ:HOMB,https://en.wikipedia.org/wiki/Home_BancShares,1999,1815,active,awesome_companies
+houlihan-lokey,Houlihan Lokey,investment-bank,US,Los Angeles,https://www.hl.com/,NYSE:HLI,https://en.wikipedia.org/wiki/Houlihan_Lokey,1972,2702,active,awesome_companies
+huntington-bancshares,Huntington Bancshares,commercial,US,Columbus,http://www.huntington.com/,NASDAQ:HBAN,https://en.wikipedia.org/wiki/Huntington_Bancshares,1866,25898,active,awesome_companies
+interactive-brokers,Interactive Brokers,investment-bank,US,Greenwich,https://www.interactivebrokers.com,NYSE:IBKR,https://en.wikipedia.org/wiki/Interactive_Brokers,1977,3182,active,awesome_companies
+intl-bancshares-corp,Intl Bancshares Corp,commercial,US,Laredo,http://www.ibc.com/,NASDAQ:IBOC,https://en.wikipedia.org/wiki/International_Bank_of_Commerce,1966,,active,awesome_companies
+jpmorgan-chase,JPMorgan Chase,investment-bank,US,New York,https://www.jpmorgan.com/,NYSE:JPM,https://en.wikipedia.org/wiki/JPMorgan_Chase,2000,318512,active,awesome_companies
+keycorp,KeyCorp,commercial,US,Cleveland,https://www.key.com/,NYSE:KEY,https://en.wikipedia.org/wiki/KeyCorp,1825,17226,active,awesome_companies
+m-and-t-bank,M&T Bank,commercial,US,Buffalo,https://www3.mtb.com/,NYSE:MTB,https://en.wikipedia.org/wiki/M&T_Bank,1856,21839,active,awesome_companies
+morgan-stanley,Morgan Stanley,investment-bank,US,New York,https://www.morganstanley.com/,NYSE:MS,https://en.wikipedia.org/wiki/Morgan_Stanley,1935,83000,active,awesome_companies
+old-national-bank,Old National Bank,commercial,US,Evansville,https://www.oldnational.com/,NASDAQ:ONB,https://en.wikipedia.org/wiki/Old_National_Bank,1834,2900,active,awesome_companies
+pinnacle-financial-partners,Pinnacle Financial Partners,commercial,US,Nashville,https://www.pnfp.com,NASDAQ:PNFP,https://en.wikipedia.org/wiki/Pinnacle_Financial_Partners,2000,8433,active,awesome_companies
+pnc-financial-services,PNC Financial Services,commercial,US,Pittsburgh,https://www.pnc.com/,NYSE:PNC,https://en.wikipedia.org/wiki/PNC_Financial_Services,1845,59426,active,awesome_companies
+prosperity-bancshares,Prosperity Bancshares,commercial,US,Houston,https://www.prosperitybankusa.com/Personal,NYSE:PB,https://en.wikipedia.org/wiki/Prosperity_Bancshares,1983,3850,active,awesome_companies
+raymond-james-financial,Raymond James Financial,investment-bank,US,St. Petersburg,https://www.raymondjames.com/,NYSE:RJF,https://en.wikipedia.org/wiki/Raymond_James_Financial,1962,19500,active,awesome_companies
+regions-financial-corporation,Regions Financial Corporation,commercial,US,Birmingham,https://www.regions.com/,NYSE:RF,https://en.wikipedia.org/wiki/Regions_Financial_Corporation,1971,19969,active,awesome_companies
+robinhood-markets,Robinhood Markets,investment-bank,US,Menlo Park,https://www.robinhood.com,NASDAQ:HOOD,https://en.wikipedia.org/wiki/Robinhood_(company),2013,2900,active,awesome_companies
+south-state-bank,South State Bank,commercial,US,Winter Haven,https://www.southstatebank.com/,NASDAQ:SSB,https://en.wikipedia.org/wiki/South_State_Bank,1934,5100,active,awesome_companies
+stifel,Stifel,investment-bank,US,St. Louis,http://www.stifel.com/,NYSE:SF,https://en.wikipedia.org/wiki/Stifel,1890,9000,active,awesome_companies
+texas-capital-bancshares,Texas Capital Bancshares,commercial,US,Dallas,https://www.texascapitalbank.com/,NASDAQ:TCBI,https://en.wikipedia.org/wiki/Texas_Capital_Bancshares,1998,2200,active,awesome_companies
+truist-financial,Truist Financial,commercial,US,Charlotte,https://www.truist.com/,NYSE:TFC,https://en.wikipedia.org/wiki/Truist_Financial,1872,38335,active,awesome_companies
+us-bancorp,U.S. Bancorp,commercial,US,Minneapolis,https://ir.usbank.com/,NYSE:USB,https://en.wikipedia.org/wiki/U.S._Bancorp,1968,70000,active,awesome_companies
+umb-financial-corp,UMB Financial Corp.,commercial,US,Kansas City,https://www.umb.com/,NASDAQ:UMBF,https://en.wikipedia.org/wiki/UMB_Financial_Corporation,1913,3804,active,awesome_companies
+united-bankshares,United Bankshares,commercial,US,Charleston,https://ubsi-inc.com/,NASDAQ:UBSI,https://en.wikipedia.org/wiki/United_Bankshares,1982,3000,active,awesome_companies
+valley-bank,Valley Bank,commercial,US,Morristown,https://www.valley.com/,NYSE:VLY,https://en.wikipedia.org/wiki/Valley_Bank,1927,3826,active,awesome_companies
+wells-fargo,Wells Fargo,commercial,US,San Francisco,https://www.wellsfargo.com/,NYSE:WFC,https://en.wikipedia.org/wiki/Wells_Fargo,1852,205000,active,awesome_companies
+western-alliance-bancorporation,Western Alliance Bancorporation,commercial,US,Phoenix,https://www.westernalliancebancorporation.com/,NYSE:WAL,https://en.wikipedia.org/wiki/Western_Alliance_Bancorporation,1994,3260,active,awesome_companies
+wintrust-financial,Wintrust Financial,commercial,US,Rosemont,http://www.wintrust.com,NASDAQ:WTFC,https://en.wikipedia.org/wiki/Wintrust_Financial,1991,5521,active,awesome_companies
+zions-bancorporation,Zions Bancorporation,commercial,US,Salt Lake City,http://www.zionsbancorporation.com/,NASDAQ:ZION,https://en.wikipedia.org/wiki/Zions_Bancorporation,1873,9989,active,awesome_companies
+state-bank-of-vietnam,State Bank of Vietnam,central-bank,VN,Hanoi,https://www.sbv.gov.vn,,,,,active,seeds/central_banks.yaml
+ecb,European Central Bank,central-bank,euro area,Frankfurt,https://www.ecb.europa.eu,,,,,active,seeds/central_banks.yaml

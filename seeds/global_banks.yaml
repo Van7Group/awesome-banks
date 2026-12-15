@@ -1,0 +1,134 @@
+# Major global banks missing from index-based imports
+# (e.g. banks whose home index is not part of the companies project).
+- id: hsbc
+  name: HSBC Holdings
+  type: commercial
+  country: GB
+  city: London
+  website: https://www.hsbc.com
+- id: deutsche-bank
+  name: Deutsche Bank
+  type: commercial
+  country: DE
+  city: Frankfurt
+  website: https://www.db.com
+- id: societe-generale
+  name: Societe Generale
+  type: commercial
+  country: FR
+  city: Paris
+  website: https://www.societegenerale.com
+- id: credit-agricole
+  name: Credit Agricole
+  type: commercial
+  country: FR
+  city: Paris
+  website: https://www.credit-agricole.com
+- id: unicredit
+  name: UniCredit
+  type: commercial
+  country: IT
+  city: Milan
+  website: https://www.unicredit.it
+- id: intesa-sanpaolo
+  name: Intesa Sanpaolo
+  type: commercial
+  country: IT
+  city: Turin
+  website: https://www.intesasanpaolo.com
+- id: commerzbank
+  name: Commerzbank
+  type: commercial
+  country: DE
+  city: Frankfurt
+  website: https://www.commerzbank.de
+- id: bbva
+  name: BBVA
+  type: commercial
+  country: ES
+  city: Bilbao
+  website: https://www.bbva.com
+- id: ing
+  name: ING Group
+  type: commercial
+  country: NL
+  city: Amsterdam
+  website: https://www.ing.com
+- id: rbc
+  name: Royal Bank of Canada
+  type: commercial
+  country: CA
+  city: Toronto
+  website: https://www.rbc.com
+- id: toronto-dominion
+  name: Toronto-Dominion Bank
+  type: commercial
+  country: CA
+  city: Toronto
+  website: https://www.td.com
+- id: scotiabank
+  name: Scotiabank
+  type: commercial
+  country: CA
+  city: Toronto
+  website: https://www.scotiabank.com
+- id: bmo
+  name: Bank of Montreal
+  type: commercial
+  country: CA
+  city: Montreal
+  website: https://www.bmo.com
+- id: dbs
+  name: DBS Bank
+  type: commercial
+  country: SG
+  city: Singapore
+  website: https://www.dbs.com
+- id: commonwealth-bank
+  name: Commonwealth Bank of Australia
+  type: commercial
+  country: AU
+  city: Sydney
+  website: https://www.commbank.com.au
+- id: westpac
+  name: Westpac
+  type: commercial
+  country: AU
+  city: Sydney
+  website: https://www.westpac.com.au
+- id: sberbank
+  name: Sberbank of Russia
+  type: commercial
+  country: RU
+  city: Moscow
+  website: https://www.sberbank.com
+- id: banco-do-brasil
+  name: Banco do Brasil
+  type: commercial
+  country: BR
+  city: Brasilia
+  website: https://www.bb.com.br
+- id: itau-unibanco
+  name: Itau Unibanco
+  type: commercial
+  country: BR
+  city: Sao Paulo
+  website: https://www.itau.com.br
+- id: bnk-financial
+  name: BNK Financial Group
+  type: commercial
+  country: KR
+  city: Busan
+  website: https://www.bnkfg.com
+- id: columbia-banking-system
+  name: Columbia Banking System
+  type: commercial
+  country: US
+  city: Tacoma
+  website: https://www.columbiabank.com
+- id: first-financial-bankshares
+  name: First Financial Bankshares
+  type: commercial
+  country: US
+  city: Abilene
+  website: https://www.ffbtexas.com

@@ -1,0 +1,152 @@
+# Central banks and international financial institutions.
+# type: central-bank | supranational
+- id: federal-reserve
+  name: Federal Reserve
+  type: central-bank
+  country: US
+  city: Washington, D.C.
+  website: https://www.federalreserve.gov
+- id: ecb
+  name: European Central Bank
+  type: central-bank
+  country: euro area
+  city: Frankfurt
+  website: https://www.ecb.europa.eu
+- id: bank-of-england
+  name: Bank of England
+  type: central-bank
+  country: GB
+  city: London
+  website: https://www.bankofengland.co.uk
+- id: bank-of-japan
+  name: Bank of Japan
+  type: central-bank
+  country: JP
+  city: Tokyo
+  website: https://www.boj.or.jp
+- id: peoples-bank-of-china
+  name: People's Bank of China
+  type: central-bank
+  country: CN
+  city: Beijing
+  website: http://www.pbc.gov.cn
+- id: national-bank-of-moldova
+  name: National Bank of Moldova
+  type: central-bank
+  country: MD
+  city: Chisinau
+  website: https://www.bnm.md
+- id: bank-of-russia
+  name: Bank of Russia
+  type: central-bank
+  country: RU
+  city: Moscow
+  website: https://www.cbr.ru
+- id: reserve-bank-of-india
+  name: Reserve Bank of India
+  type: central-bank
+  country: IN
+  city: Mumbai
+  website: https://www.rbi.org.in
+- id: bank-of-korea
+  name: Bank of Korea
+  type: central-bank
+  country: KR
+  city: Seoul
+  website: https://www.bok.or.kr
+- id: reserve-bank-of-australia
+  name: Reserve Bank of Australia
+  type: central-bank
+  country: AU
+  city: Sydney
+  website: https://www.rba.gov.au
+- id: bank-of-canada
+  name: Bank of Canada
+  type: central-bank
+  country: CA
+  city: Ottawa
+  website: https://www.bankofcanada.ca
+- id: swiss-national-bank
+  name: Swiss National Bank
+  type: central-bank
+  country: CH
+  city: Zurich
+  website: https://www.snb.ch
+- id: sveriges-riksbank
+  name: Sveriges Riksbank
+  type: central-bank
+  country: SE
+  city: Stockholm
+  website: https://www.riksbank.se
+- id: national-bank-of-poland
+  name: National Bank of Poland
+  type: central-bank
+  country: PL
+  city: Warsaw
+  website: https://www.nbp.pl
+- id: czech-national-bank
+  name: Czech National Bank
+  type: central-bank
+  country: CZ
+  city: Prague
+  website: https://www.cnb.cz
+- id: banco-de-mexico
+  name: Banco de Mexico
+  type: central-bank
+  country: MX
+  city: Mexico City
+  website: https://www.banxico.org.mx
+- id: banco-central-do-brasil
+  name: Banco Central do Brasil
+  type: central-bank
+  country: BR
+  city: Brasilia
+  website: https://www.bcb.gov.br
+- id: state-bank-of-vietnam
+  name: State Bank of Vietnam
+  type: central-bank
+  country: VN
+  city: Hanoi
+  website: https://www.sbv.gov.vn
+- id: bank-of-thailand
+  name: Bank of Thailand
+  type: central-bank
+  country: TH
+  city: Bangkok
+  website: https://www.bot.or.th
+- id: bank-negara-malaysia
+  name: Bank Negara Malaysia
+  type: central-bank
+  country: MY
+  city: Kuala Lumpur
+  website: https://www.bnm.gov.my
+- id: bank-indonesia
+  name: Bank Indonesia
+  type: central-bank
+  country: ID
+  city: Jakarta
+  website: https://www.bi.go.id
+- id: central-bank-of-turkiye
+  name: Central Bank of the Republic of Turkiye
+  type: central-bank
+  country: TR
+  city: Ankara
+  website: https://www.cbrt.gov.tr
+- id: bank-of-greece
+  name: Bank of Greece
+  type: central-bank
+  country: GR
+  city: Athens
+  website: https://www.bankofgreece.gr
+- id: bank-of-lithuania
+  name: Bank of Lithuania
+  type: central-bank
+  country: LT
+  city: Vilnius
+  website: https://www.lb.lt
+- id: bis
+  name: Bank for International Settlements
+  type: supranational
+  country: CH
+  city: Basel
+  website: https://www.bis.org

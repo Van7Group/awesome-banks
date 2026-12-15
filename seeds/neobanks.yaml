@@ -1,0 +1,55 @@
+# Digital-only banks and neobanks (banking licences or equivalents).
+- id: revolut
+  name: Revolut
+  type: neobank
+  country: GB
+  city: London
+  website: https://www.revolut.com
+- id: n26
+  name: N26
+  type: neobank
+  country: DE
+  city: Berlin
+  website: https://n26.com
+- id: monzo
+  name: Monzo
+  type: neobank
+  country: GB
+  city: London
+  website: https://monzo.com
+- id: starling
+  name: Starling Bank
+  type: neobank
+  country: GB
+  city: London
+  website: https://www.starlingbank.com
+- id: chime
+  name: Chime
+  type: neobank
+  country: US
+  city: San Francisco
+  website: https://www.chime.com
+- id: nubank
+  name: Nubank
+  type: neobank
+  country: BR
+  city: Sao Paulo
+  website: https://nubank.com.br
+- id: bunq
+  name: bunq
+  type: neobank
+  country: NL
+  city: Amsterdam
+  website: https://www.bunq.com
+- id: kakaobank
+  name: KakaoBank
+  type: neobank
+  country: KR
+  city: Seongnam
+  website: https://www.kakaobank.com
+- id: tink
+  name: Tink
+  type: neobank
+  country: SE
+  city: Stockholm
+  website: https://tink.com
