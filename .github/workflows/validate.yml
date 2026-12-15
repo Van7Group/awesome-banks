@@ -20,3 +20,5 @@ jobs:
         run: pip install pyyaml
       - name: Validate seeds and data
         run: python scripts/validate.py
+      - name: Lint README
+        run: python scripts/lint.py

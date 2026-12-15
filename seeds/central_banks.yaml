@@ -228,3 +228,57 @@
   country: global
   city: Washington, D.C.
   website: https://www.imf.org/en/Home
+- id: banco-central-de-chile
+  name: Banco Central de Chile
+  type: central-bank
+  country: CL
+  city: Santiago
+  website: https://www.bcentral.cl
+- id: bcra
+  name: Banco Central de la Republica Argentina
+  type: central-bank
+  country: AR
+  city: Buenos Aires
+  website: https://www.bcra.gob.ar
+- id: bangko-sentral
+  name: Bangko Sentral ng Pilipinas
+  type: central-bank
+  country: PH
+  city: Manila
+  website: https://www.bsp.gov.ph
+- id: central-bank-of-egypt
+  name: Central Bank of Egypt
+  type: central-bank
+  country: EG
+  city: Cairo
+  website: https://www.cbe.org.eg
+- id: central-bank-uae
+  name: Central Bank of the United Arab Emirates
+  type: central-bank
+  country: AE
+  city: Abu Dhabi
+  website: https://www.centralbank.ae
+- id: hkma
+  name: Hong Kong Monetary Authority
+  type: central-bank
+  country: HK
+  city: Hong Kong
+  website: https://www.hkma.gov.hk
+- id: qatar-central-bank
+  name: Qatar Central Bank
+  type: central-bank
+  country: QA
+  city: Doha
+  website: https://www.qcb.gov.qa
+- id: reserve-bank-of-new-zealand
+  name: Reserve Bank of New Zealand
+  type: central-bank
+  country: NZ
+  city: Wellington
+  website: https://www.rbnz.govt.nz
+- id: south-african-reserve-bank
+  name: South African Reserve Bank
+  type: central-bank
+  country: ZA
+  city: Pretoria
+  website: https://www.resbank.co.za

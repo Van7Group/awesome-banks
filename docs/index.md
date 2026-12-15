@@ -3,11 +3,25 @@
 Generated from `seeds/` and the sibling `awesome_companies` finance records.
 Do not edit by hand — change the sources and run `python scripts/build.py`.
 
-## AM (1)
+## AE (1)
+
+| Bank | Type | City | Website |
+|---|---|---|---|
+| Central Bank of the United Arab Emirates | central-bank | Abu Dhabi | [link](https://www.centralbank.ae) |
+
+## AM (3)
 
 | Bank | Type | City | Website |
 |---|---|---|---|
 | Central Bank of Armenia | central-bank | Yerevan | [link](https://www.cba.am/en) |
+| Ameriabank | commercial | Yerevan | [link](https://ameriabank.am) |
+| Inecobank | commercial | Yerevan | [link](https://www.inecobank.am) |
+
+## AR (1)
+
+| Bank | Type | City | Website |
+|---|---|---|---|
+| Banco Central de la Republica Argentina | central-bank | Buenos Aires | [link](https://www.bcra.gob.ar) |
 
 ## AU (3)
 
@@ -17,11 +31,13 @@ Do not edit by hand — change the sources and run `python scripts/build.py`.
 | Commonwealth Bank of Australia | commercial | Sydney | [link](https://www.commbank.com.au) |
 | Westpac | commercial | Sydney | [link](https://www.westpac.com.au) |
 
-## AZ (1)
+## AZ (3)
 
 | Bank | Type | City | Website |
 |---|---|---|---|
 | Central Bank of Azerbaijan | central-bank | Baku | [link](https://www.cbar.az/) |
+| Kapital Bank | commercial | Baku | [link](https://kapitalbank.az) |
+| PASHA Bank | commercial | Baku | [link](https://www.pashabank.az) |
 
 ## BR (4)
 
@@ -55,6 +71,12 @@ Do not edit by hand — change the sources and run `python scripts/build.py`.
 | Swiss National Bank | central-bank | Zurich | [link](https://www.snb.ch) |
 | Bank for International Settlements | supranational | Basel | [link](https://www.bis.org) |
 | UBS | investment-bank | Zurich | [link](https://www.ubs.com/) |
+
+## CL (1)
+
+| Bank | Type | City | Website |
+|---|---|---|---|
+| Banco Central de Chile | central-bank | Santiago | [link](https://www.bcentral.cl) |
 
 ## CN (30)
 
@@ -105,6 +127,12 @@ Do not edit by hand — change the sources and run `python scripts/build.py`.
 | Deutsche Bank | commercial | Frankfurt | [link](https://www.db.com) |
 | N26 | neobank | Berlin | [link](https://n26.com) |
 
+## EG (1)
+
+| Bank | Type | City | Website |
+|---|---|---|---|
+| Central Bank of Egypt | central-bank | Cairo | [link](https://www.cbe.org.eg) |
+
 ## ES (2)
 
 | Bank | Type | City | Website |
@@ -147,12 +175,14 @@ Do not edit by hand — change the sources and run `python scripts/build.py`.
 | Revolut | neobank | London | [link](https://www.revolut.com) |
 | Starling Bank | neobank | London | [link](https://www.starlingbank.com) |
 
-## GE (2)
+## GE (4)
 
 | Bank | Type | City | Website |
 |---|---|---|---|
 | National Bank of Georgia | central-bank | Tbilisi | [link](https://www.nbg.gov.ge/en) |
+| Bank of Georgia | commercial | Tbilisi | [link](https://bankofgeorgia.ge) |
 | Lion Finance Group | commercial | Tbilisi | [link](https://lionfinancegroup.uk) |
+| TBC Bank | commercial | Tbilisi | [link](https://www.tbcbank.ge) |
 
 ## global (1)
 
@@ -166,10 +196,11 @@ Do not edit by hand — change the sources and run `python scripts/build.py`.
 |---|---|---|---|
 | Bank of Greece | central-bank | Athens | [link](https://www.bankofgreece.gr) |
 
-## HK (1)
+## HK (2)
 
 | Bank | Type | City | Website |
 |---|---|---|---|
+| Hong Kong Monetary Authority | central-bank | Hong Kong | [link](https://www.hkma.gov.hk) |
 | BOC Hong Kong (Holdings) Ltd | commercial | Hong Kong | [link](https://www.bochk.com) |
 
 ## HU (1)
@@ -235,11 +266,13 @@ Do not edit by hand — change the sources and run `python scripts/build.py`.
 | Samsung Securities | investment-bank | Seoul | [link](http://www.samsungpop.com) |
 | KakaoBank | neobank | Seongnam | [link](https://www.kakaobank.com) |
 
-## KZ (1)
+## KZ (3)
 
 | Bank | Type | City | Website |
 |---|---|---|---|
 | National Bank of Kazakhstan | central-bank | Almaty | [link](https://www.nationalbank.kz/en) |
+| Halyk Bank | commercial | Almaty | [link](https://halykbank.kz) |
+| Kaspi Bank | commercial | Almaty | [link](https://kaspi.kz) |
 
 ## LT (1)
 
@@ -287,17 +320,40 @@ Do not edit by hand — change the sources and run `python scripts/build.py`.
 | ING Group | commercial | Amsterdam | [link](https://www.ing.com) |
 | bunq | neobank | Amsterdam | [link](https://www.bunq.com) |
 
+## NZ (1)
+
+| Bank | Type | City | Website |
+|---|---|---|---|
+| Reserve Bank of New Zealand | central-bank | Wellington | [link](https://www.rbnz.govt.nz) |
+
+## PH (1)
+
+| Bank | Type | City | Website |
+|---|---|---|---|
+| Bangko Sentral ng Pilipinas | central-bank | Manila | [link](https://www.bsp.gov.ph) |
+
 ## PL (1)
 
 | Bank | Type | City | Website |
 |---|---|---|---|
 | National Bank of Poland | central-bank | Warsaw | [link](https://www.nbp.pl) |
 
-## RO (1)
+## QA (1)
+
+| Bank | Type | City | Website |
+|---|---|---|---|
+| Qatar Central Bank | central-bank | Doha | [link](https://www.qcb.gov.qa) |
+
+## RO (6)
 
 | Bank | Type | City | Website |
 |---|---|---|---|
 | Banca Nationala a Romaniei | central-bank | Bucharest | [link](https://www.bnr.ro/en) |
+| Banca Comerciala Romana (BCR) | commercial | Bucharest | [link](https://www.bcr.ro) |
+| Banca Transilvania | commercial | Cluj-Napoca | [link](https://www.bancatransilvania.ro) |
+| BRD Groupe Societe Generale | commercial | Bucharest | [link](https://www.brd.ro) |
+| CEC Bank | commercial | Bucharest | [link](https://www.cec.ro) |
+| Raiffeisen Bank Romania | commercial | Bucharest | [link](https://www.raiffeisen.ro) |
 
 ## RU (2)
 
@@ -338,11 +394,14 @@ Do not edit by hand — change the sources and run `python scripts/build.py`.
 |---|---|---|---|
 | Central Bank of the Republic of Turkiye | central-bank | Ankara | [link](https://www.cbrt.gov.tr) |
 
-## UA (1)
+## UA (4)
 
 | Bank | Type | City | Website |
 |---|---|---|---|
 | National Bank of Ukraine | central-bank | Kyiv | [link](https://bank.gov.ua/en) |
+| Monobank | commercial | Kyiv | [link](https://www.monobank.ua) |
+| Oschadbank | commercial | Kyiv | [link](https://www.oschadbank.ua) |
+| PrivatBank | commercial | Kyiv | [link](https://privatbank.ua) |
 
 ## US (49)
 
@@ -403,3 +462,9 @@ Do not edit by hand — change the sources and run `python scripts/build.py`.
 | Bank | Type | City | Website |
 |---|---|---|---|
 | State Bank of Vietnam | central-bank | Hanoi | [link](https://www.sbv.gov.vn) |
+
+## ZA (1)
+
+| Bank | Type | City | Website |
+|---|---|---|---|
+| South African Reserve Bank | central-bank | Pretoria | [link](https://www.resbank.co.za) |

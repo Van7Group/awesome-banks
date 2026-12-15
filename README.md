@@ -5,7 +5,7 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey.svg)](LICENSE) [![Links](https://github.com/Van7Group/awesome-banks/actions/workflows/links.yml/badge.svg?branch=main)](https://github.com/Van7Group/awesome-banks/actions/workflows/links.yml)
 
-A curated directory of banks and banking institutions worldwide: central banks, global commercial and investment banks, neobanks, and the banks of Moldova. Every entry is a primary link to the institution itself, described by what it actually does. The machine-readable version lives in [`data/banks.csv`](data/banks.csv), and the full generated table grouped by country in [`docs/index.md`](docs/index.md) — both compiled from the YAML records in [`seeds/`](seeds) plus the finance records of [awesome_companies](https://github.com/FindLyTen/awesome_companies).
+A curated directory of banks and banking institutions worldwide: central banks, global commercial and investment banks, neobanks, and the banks of Moldova. Every entry is a primary link to the institution itself, described by what it actually does. The machine-readable version lives in [`data/banks.csv`](data/banks.csv), and the full generated table grouped by country in [`docs/index.md`](docs/index.md) — both compiled from the YAML records in [`seeds/`](seeds) plus the finance records of [awesome_companies](https://github.com/Van7Group/awesome-companies).
 
 Most "list of banks" resources are either paywalled databases or dead affiliate pages. This is a plain, link-checked, version-controlled directory you can grep, fork, and contribute to.
 
@@ -16,10 +16,19 @@ Most "list of banks" resources are either paywalled databases or dead affiliate 
 - [Investment banks](#investment-banks)
 - [Neobanks and digital banks](#neobanks-and-digital-banks)
 - [Banks of Moldova](#banks-of-moldova)
+- [Eastern Europe and the Caucasus](#eastern-europe-and-the-caucasus)
 - [Resources](#resources)
 
 ## Central banks
 
+- [Banco Central de Chile](https://www.bcentral.cl/) — Chile's central bank; monetary policy, financial stability, and the payments system.
+- [Banco Central de la República Argentina](https://www.bcra.gob.ar/) — Argentina's central bank; peso monetary policy and foreign-exchange regulation.
+- [Banco Central do Brasil](https://www.bcb.gov.br/en) — Brazil's central bank; the Pix instant-payments system, Selic rate, inflation targeting.
+- [Banco de México](https://www.banxico.org.mx/) — Mexico's central bank; open API for exchange rates and interest-rate data.
+- [Bangko Sentral ng Pilipinas](https://www.bsp.gov.ph/) — the Philippines' central bank; inflation targeting and banking supervision.
+- [Bank for International Settlements](https://www.bis.org/) — the "central bank for central banks"; banking statistics, annual report, and the Basel Accords.
+- [Bank Indonesia](https://www.bi.go.id/en) — Indonesia's central bank; rupiah policy and payment-system statistics.
+- [Bank Negara Malaysia](https://www.bnm.gov.my/) — Malaysia's central bank; monetary policy statements and financial stability reviews.
 - [Bank of Canada](https://www.bankofcanada.ca/) — central bank of Canada; monetary policy, bank notes, and financial-system data.
 - [Bank of England](https://www.bankofengland.co.uk/) — United Kingdom's central bank; Bank Rate decisions, Monetary Policy Committee minutes, financial stability reports.
 - [Bank of Greece](https://www.bankofgreece.gr/) — Greece's central bank, part of the Eurosystem; statistics and monetary-policy publications.
@@ -28,17 +37,15 @@ Most "list of banks" resources are either paywalled databases or dead affiliate 
 - [Bank of Lithuania](https://www.lb.lt/en) — Lithuania's central bank, part of the Eurosystem; euro introduction and payments statistics.
 - [Bank of Russia](https://www.cbr.ru/eng/) — Russia's central bank; key-rate decisions, financial stability review, official statistics.
 - [Bank of Thailand](https://www.bot.or.th/) — Thailand's central bank; monetary policy and payment-systems oversight.
-- [Bank for International Settlements](https://www.bis.org/) — the "central bank for central banks"; banking statistics, annual report, and the Basel Accords.
-- [Bank Indonesia](https://www.bi.go.id/en) — Indonesia's central bank; rupiah policy and payment-system statistics.
-- [Bank Negara Malaysia](https://www.bnm.gov.my/) — Malaysia's central bank; monetary policy statements and financial stability reviews.
-- [Banco de México](https://www.banxico.org.mx/) — Mexico's central bank; open API for exchange rates and interest-rate data.
-- [Banco Central do Brasil](https://www.bcb.gov.br/en) — Brazil's central bank; the Pix instant-payments system, Selic rate, inflation targeting.
 - [Central Bank of Armenia](https://www.cba.am/en) — Armenia's central bank; dram policy and financial-stability reports.
 - [Central Bank of Azerbaijan](https://www.cbar.az/) — Azerbaijan's central bank; manat policy and banking regulation.
+- [Central Bank of Egypt](https://www.cbe.org.eg/) — Egypt's central bank; pound policy and banking supervision.
 - [Central Bank of Nigeria](https://www.cbn.gov.ng/) — Nigeria's central bank; naira issuance and banking supervision.
+- [Central Bank of the United Arab Emirates](https://www.centralbank.ae/) — the United Arab Emirates' central bank; the dirham's US-dollar peg and banking supervision.
 - [Czech National Bank](https://www.cnb.cz/en/) — Czechia's central bank; policy rate, supervisory reporting, macroeconometric models.
 - [European Central Bank](https://www.ecb.europa.eu/) — the euro area's central bank; monetary policy, euro banknotes, EU bank supervision (SDW).
 - [Federal Reserve](https://www.federalreserve.gov/) — the United States' central bank; FOMC statements, projections, and the FRED data ecosystem.
+- [Hong Kong Monetary Authority](https://www.hkma.gov.hk/) — Hong Kong's central bank and banking regulator; the linked exchange-rate system.
 - [Hungarian National Bank](https://www.mnb.hu/en) — Hungary's central bank; base-rate decisions and prudential supervision.
 - [International Monetary Fund](https://www.imf.org/en/Home) — global lender of last resort and policy coordinator; surveillance, lending, and technical assistance.
 - [Monetary Authority of Singapore](https://www.mas.gov.sg/) — Singapore's central bank and integrated financial regulator.
@@ -50,9 +57,12 @@ Most "list of banks" resources are either paywalled databases or dead affiliate 
 - [National Bank of Romania](https://www.bnr.ro/en) — Romania's central bank; leu policy and prudential supervision.
 - [National Bank of Ukraine](https://bank.gov.ua/en) — Ukraine's central bank; hryvnia policy and wartime financial-stability measures.
 - [People's Bank of China](http://www.pbc.gov.cn/) — China's central bank; reserve requirement ratios, LPR fixings, financial stability reports.
+- [Qatar Central Bank](https://www.qcb.gov.qa/) — Qatar's central bank; the riyal's US-dollar peg and banking supervision.
 - [Reserve Bank of Australia](https://www.rba.gov.au/) — Australia's central bank; cash-rate decisions and statistical tables.
 - [Reserve Bank of India](https://www.rbi.org.in/) — India's central bank; repo-rate decisions and the data warehouse.
+- [Reserve Bank of New Zealand](https://www.rbnz.govt.nz/) — New Zealand's central bank; the Official Cash Rate and macroprudential policy.
 - [Saudi Central Bank (SAMA)](https://www.sama.gov.sa/en-us/Pages/default.aspx) — Saudi Arabia's central bank; riyal policy, banking supervision, and payments oversight.
+- [South African Reserve Bank](https://www.resbank.co.za/) — South Africa's central bank; inflation targeting and payment-system oversight.
 - [Sveriges Riksbank](https://www.riksbank.se/en-gb/) — Sweden's central bank, the world's oldest (1668); policy rate and payments reports.
 - [Swiss National Bank](https://www.snb.ch/en) — Switzerland's central bank; policy-rate assessment and banknote statistics.
 
@@ -62,9 +72,9 @@ Large universal banks by region; the data file carries tickers, founding years, 
 
 ### Americas
 
+- [Banco do Brasil](https://www.bb.com.br/) — Brazilian state-controlled bank; the country's largest agricultural and public-sector lender.
 - [Bank of America](https://about.bankofamerica.com/) — US universal bank; consumer banking, global markets, and treasury services.
 - [Bank of Montreal](https://www.bmo.com/) — Canada's oldest bank (1817); retail, wealth, and capital markets across the Americas.
-- [Banco do Brasil](https://www.bb.com.br/) — Brazilian state-controlled bank; the country's largest agricultural and public-sector lender.
 - [Citigroup](https://www.citigroup.com/global) — US universal bank; services, markets, banking, and wealth segments in 160+ markets.
 - [Goldman Sachs](https://www.goldmansachs.com/) — US investment bank and merchant bank; advisory, trading, and asset management.
 - [Itaú Unibanco](https://www.itau.com.br/) — Latin America's largest bank by market value; Brazilian retail and corporate banking.
@@ -102,8 +112,8 @@ Large universal banks by region; the data file carries tickers, founding years, 
 - [China Merchants Bank](https://www.cmbchina.com/cmbirc/en) — Chinese joint-stock bank and a retail-banking leader known for card services.
 - [DBS Bank](https://www.dbs.com/) — Singapore's largest bank; Southeast Asian retail, institutional, and treasury banking.
 - [HDFC Bank](https://www.hdfcbank.com/) — India's largest private-sector bank, merged with parent HDFC Ltd in 2023.
-- [ICICI Bank](https://www.icicibank.com/) — India's largest private-sector bank by market capitalisation; strong digital onboarding.
 - [ICBC](https://www.icbc-ltd.com/) — Industrial and Commercial Bank of China; the world's largest bank by total assets.
+- [ICICI Bank](https://www.icicibank.com/) — India's largest private-sector bank by market capitalisation; strong digital onboarding.
 - [Industrial Bank of Korea](https://www.ibk.co.kr/EBI/index.jsp) — Korea's largest commercial bank; retail and corporate banking nationwide.
 - [Kotak Mahindra Bank](https://www.kotak.com/en) — Indian private-sector bank known for early app-first banking.
 - [Mitsubishi UFJ Financial Group](https://www.mufg.jp/english/) — Japan's largest financial group; banking, securities, and trust arms.
@@ -148,13 +158,33 @@ Moldova's banking system is small and concentrated: maib and Victoriabank togeth
 - [ProCredit Bank Moldova](https://procreditbank.md/) — ProCredit group subsidiary; SME and development banking.
 - [Victoriabank](https://www.victoriabank.md/) — second-largest Moldovan bank; retail and corporate banking.
 
+## Eastern Europe and the Caucasus
+
+The largest retail and universal banks of Romania, Ukraine, Georgia, Armenia, Azerbaijan, and Kazakhstan — the neighbourhood most directories skip.
+
+- [Ameriabank](https://ameriabank.am/) — universal bank in Armenia; corporate, retail, and investment banking.
+- [Banca Comercială Română (BCR)](https://www.bcr.ro/) — Romanian universal bank in the Erste Group; retail, corporate, and savings products.
+- [Banca Transilvania](https://www.bancatransilvania.ro/) — Romania's largest bank by assets; universal retail and SME banking.
+- [Bank of Georgia](https://bankofgeorgia.ge/) — Georgian universal bank; retail, corporate, and wealth banking.
+- [BRD Groupe Societe Generale](https://www.brd.ro/) — Romanian universal bank in the Societe Generale group.
+- [CEC Bank](https://www.cec.ro/) — Romanian state-owned savings bank, operating since 1864.
+- [Halyk Bank](https://halykbank.kz/) — Kazakhstan's largest bank by assets; retail, SME, and corporate banking.
+- [Inecobank](https://www.inecobank.am/) — Armenian universal bank; retail, SME, and mortgage lending.
+- [Kapital Bank](https://kapitalbank.az/) — retail-focused bank in Azerbaijan; cards and consumer lending at national scale.
+- [Kaspi Bank](https://kaspi.kz/) — Kazakhstan's consumer-fintech bank; a super-app around payments, marketplace, and lending.
+- [Monobank](https://www.monobank.ua/) — Ukrainian digital-first retail bank operating on Universal Bank's licence; app-only onboarding.
+- [Oschadbank](https://www.oschadbank.ua/) — Ukrainian state savings bank with the country's largest retail deposit base.
+- [PASHA Bank](https://www.pashabank.az/) — Azerbaijani corporate bank in the PASHA Holding group; trade finance and SME lending.
+- [PrivatBank](https://privatbank.ua/) — Ukraine's largest bank by customers; majority state-owned since its 2016 nationalisation.
+- [Raiffeisen Bank Romania](https://www.raiffeisen.ro/) — Romanian universal bank in the Raiffeisen Bank International group.
+- [TBC Bank](https://www.tbcbank.ge/) — Georgian universal bank; retail, corporate, and premium Concept banking.
+
 ## Resources
 
 - [American Banker](https://www.americanbanker.com/) — US banking trade press; M&A, regulation, and technology coverage.
-- [BNM official website](https://www.bnm.md/en) — central bank of Moldova; licensing, supervision, and the register of financial institutions live on this site.
+- [The Banker Top 1000 World Banks](https://www.thebanker.com/Top-1000-World-Banks) — annual ranking of the world's largest banks by tier-1 capital.
 - [EBA risk and analysis](https://www.eba.europa.eu/) — European Banking Authority bank-risk data and transparency exercises.
 - [FDIC BankFind](https://banks.data.fdic.gov/bankfind-suite/bankfind) — official US bank locator and institution database, including failed-bank history.
-- [The Banker Top 1000 World Banks](https://www.thebanker.com/Top-1000-World-Banks) — annual ranking of the world's largest banks by tier-1 capital.
 
 ## Contributing
 

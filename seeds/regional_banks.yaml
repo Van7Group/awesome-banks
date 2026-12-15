@@ -1,0 +1,98 @@
+# Largest retail and universal banks of Romania, Ukraine,
+# Georgia, Armenia, Azerbaijan and Kazakhstan.
+- id: ameriabank
+  name: Ameriabank
+  type: commercial
+  country: AM
+  city: Yerevan
+  website: https://ameriabank.am
+- id: bcr
+  name: "Banca Comerciala Romana (BCR)"
+  type: commercial
+  country: RO
+  city: Bucharest
+  website: https://www.bcr.ro
+- id: banca-transilvania
+  name: Banca Transilvania
+  type: commercial
+  country: RO
+  city: Cluj-Napoca
+  website: https://www.bancatransilvania.ro
+- id: bank-of-georgia
+  name: Bank of Georgia
+  type: commercial
+  country: GE
+  city: Tbilisi
+  website: https://bankofgeorgia.ge
+- id: brd
+  name: BRD Groupe Societe Generale
+  type: commercial
+  country: RO
+  city: Bucharest
+  website: https://www.brd.ro
+- id: cec-bank
+  name: CEC Bank
+  type: commercial
+  country: RO
+  city: Bucharest
+  website: https://www.cec.ro
+- id: halyk-bank
+  name: Halyk Bank
+  type: commercial
+  country: KZ
+  city: Almaty
+  website: https://halykbank.kz
+- id: inecobank
+  name: Inecobank
+  type: commercial
+  country: AM
+  city: Yerevan
+  website: https://www.inecobank.am
+- id: kapital-bank-az
+  name: Kapital Bank
+  type: commercial
+  country: AZ
+  city: Baku
+  website: https://kapitalbank.az
+- id: kaspi-bank
+  name: Kaspi Bank
+  type: commercial
+  country: KZ
+  city: Almaty
+  website: https://kaspi.kz
+- id: monobank
+  name: Monobank
+  type: commercial
+  country: UA
+  city: Kyiv
+  website: https://www.monobank.ua
+- id: oschadbank
+  name: Oschadbank
+  type: commercial
+  country: UA
+  city: Kyiv
+  website: https://www.oschadbank.ua
+- id: pasha-bank
+  name: PASHA Bank
+  type: commercial
+  country: AZ
+  city: Baku
+  website: https://www.pashabank.az
+- id: privatbank
+  name: PrivatBank
+  type: commercial
+  country: UA
+  city: Kyiv
+  website: https://privatbank.ua
+- id: raiffeisen-romania
+  name: Raiffeisen Bank Romania
+  type: commercial
+  country: RO
+  city: Bucharest
+  website: https://www.raiffeisen.ro
+- id: tbc-bank
+  name: TBC Bank
+  type: commercial
+  country: GE
+  city: Tbilisi
+  website: https://www.tbcbank.ge

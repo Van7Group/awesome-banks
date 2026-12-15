@@ -1,9 +1,15 @@
 id,name,type,country,city,website,tickers,wikipedia,founded,employees_approx,status,source
+central-bank-uae,Central Bank of the United Arab Emirates,central-bank,AE,Abu Dhabi,https://www.centralbank.ae,,,,,active,seeds/central_banks.yaml
+ameriabank,Ameriabank,commercial,AM,Yerevan,https://ameriabank.am,,,,,active,seeds/regional_banks.yaml
 central-bank-of-armenia,Central Bank of Armenia,central-bank,AM,Yerevan,https://www.cba.am/en,,,,,active,seeds/central_banks.yaml
+inecobank,Inecobank,commercial,AM,Yerevan,https://www.inecobank.am,,,,,active,seeds/regional_banks.yaml
+bcra,Banco Central de la Republica Argentina,central-bank,AR,Buenos Aires,https://www.bcra.gob.ar,,,,,active,seeds/central_banks.yaml
 commonwealth-bank,Commonwealth Bank of Australia,commercial,AU,Sydney,https://www.commbank.com.au,,,,,active,seeds/global_banks.yaml
 reserve-bank-of-australia,Reserve Bank of Australia,central-bank,AU,Sydney,https://www.rba.gov.au,,,,,active,seeds/central_banks.yaml
 westpac,Westpac,commercial,AU,Sydney,https://www.westpac.com.au,,,,,active,seeds/global_banks.yaml
 central-bank-of-azerbaijan,Central Bank of Azerbaijan,central-bank,AZ,Baku,https://www.cbar.az/,,,,,active,seeds/central_banks.yaml
+kapital-bank-az,Kapital Bank,commercial,AZ,Baku,https://kapitalbank.az,,,,,active,seeds/regional_banks.yaml
+pasha-bank,PASHA Bank,commercial,AZ,Baku,https://www.pashabank.az,,,,,active,seeds/regional_banks.yaml
 banco-central-do-brasil,Banco Central do Brasil,central-bank,BR,Brasilia,https://www.bcb.gov.br,,,,,active,seeds/central_banks.yaml
 banco-do-brasil,Banco do Brasil,commercial,BR,Brasilia,https://www.bb.com.br,,,,,active,seeds/global_banks.yaml
 itau-unibanco,Itau Unibanco,commercial,BR,Sao Paulo,https://www.itau.com.br,,,,,active,seeds/global_banks.yaml
@@ -17,6 +23,7 @@ toronto-dominion,Toronto-Dominion Bank,commercial,CA,Toronto,https://www.td.com,
 bis,Bank for International Settlements,supranational,CH,Basel,https://www.bis.org,,,,,active,seeds/central_banks.yaml
 swiss-national-bank,Swiss National Bank,central-bank,CH,Zurich,https://www.snb.ch,,,,,active,seeds/central_banks.yaml
 ubs,UBS,investment-bank,CH,Zurich,https://www.ubs.com/,SIX:UBSG,https://en.wikipedia.org/wiki/UBS,1998,105236,active,awesome_companies
+banco-central-de-chile,Banco Central de Chile,central-bank,CL,Santiago,https://www.bcentral.cl,,,,,active,seeds/central_banks.yaml
 agricultural-bank-of-china,Agricultural Bank of China,commercial,CN,Beijing,https://www.abchina.com,SSE:601288,https://en.wikipedia.org/wiki/Agricultural_Bank_of_China,1951,454176,active,awesome_companies
 bank-of-beijing,Bank of Beijing,commercial,CN,Beijing,http://www.bankofbeijing.com.cn/,SSE:601169,https://en.wikipedia.org/wiki/Bank_of_Beijing,1996,,active,awesome_companies
 bank-of-china-ltd,Bank of China Ltd,commercial,CN,Xicheng District,https://www.boc.cn,HKEX:3988;SSE:601988,https://en.wikipedia.org/wiki/Bank_of_China,1912,313746,active,awesome_companies
@@ -51,6 +58,7 @@ czech-national-bank,Czech National Bank,central-bank,CZ,Prague,https://www.cnb.c
 commerzbank,Commerzbank,commercial,DE,Frankfurt,https://www.commerzbank.de,,,,,active,seeds/global_banks.yaml
 deutsche-bank,Deutsche Bank,commercial,DE,Frankfurt,https://www.db.com,,,,,active,seeds/global_banks.yaml
 n26,N26,neobank,DE,Berlin,https://n26.com,,,,,active,seeds/neobanks.yaml
+central-bank-of-egypt,Central Bank of Egypt,central-bank,EG,Cairo,https://www.cbe.org.eg,,,,,active,seeds/central_banks.yaml
 bbva,BBVA,commercial,ES,Bilbao,https://www.bbva.com,,,,,active,seeds/global_banks.yaml
 santander,Santander,commercial,ES,Santander,https://www.santander.com/en/home,,https://en.wikipedia.org/wiki/Santander_Group,1857,206753,active,awesome_companies
 bnp-paribas,BNP Paribas,commercial,FR,Paris,https://mabanque.bnpparibas/,,https://en.wikipedia.org/wiki/BNP_Paribas,1848,180000,active,awesome_companies
@@ -72,10 +80,13 @@ revolut,Revolut,neobank,GB,London,https://www.revolut.com,,,,,active,seeds/neoba
 st-jamess-place,St. James's Place,investment-bank,GB,Cirencester,http://www1.sjp.co.uk,LSE:STJ,https://en.wikipedia.org/wiki/St._James's_Place_plc,1991,,active,awesome_companies
 standard-chartered,Standard Chartered,commercial,GB,London,https://www.sc.com,LSE:STAN,https://en.wikipedia.org/wiki/Standard_Chartered,1853,83000,active,awesome_companies
 starling,Starling Bank,neobank,GB,London,https://www.starlingbank.com,,,,,active,seeds/neobanks.yaml
+bank-of-georgia,Bank of Georgia,commercial,GE,Tbilisi,https://bankofgeorgia.ge,,,,,active,seeds/regional_banks.yaml
 lion-finance-group,Lion Finance Group,commercial,GE,Tbilisi,https://lionfinancegroup.uk,LSE:BGEO,https://en.wikipedia.org/wiki/Lion_Finance_Group,,,active,awesome_companies
 national-bank-of-georgia,National Bank of Georgia,central-bank,GE,Tbilisi,https://www.nbg.gov.ge/en,,,,,active,seeds/central_banks.yaml
+tbc-bank,TBC Bank,commercial,GE,Tbilisi,https://www.tbcbank.ge,,,,,active,seeds/regional_banks.yaml
 bank-of-greece,Bank of Greece,central-bank,GR,Athens,https://www.bankofgreece.gr,,,,,active,seeds/central_banks.yaml
 boc-hong-kong-holdings-ltd,BOC Hong Kong (Holdings) Ltd,commercial,HK,Hong Kong,https://www.bochk.com,HKEX:2388,https://en.wikipedia.org/wiki/Bank_of_China_(Hong_Kong),2001,15585,active,awesome_companies
+hkma,Hong Kong Monetary Authority,central-bank,HK,Hong Kong,https://www.hkma.gov.hk,,,,,active,seeds/central_banks.yaml
 hungarian-national-bank,Hungarian National Bank (MNB),central-bank,HU,Budapest,https://www.mnb.hu/en,,,,,active,seeds/central_banks.yaml
 bank-indonesia,Bank Indonesia,central-bank,ID,Jakarta,https://www.bi.go.id,,,,,active,seeds/central_banks.yaml
 bank-of-israel,Bank of Israel,central-bank,IL,Jerusalem,https://www.boi.org.il/en/,,,,,active,seeds/central_banks.yaml
@@ -104,6 +115,8 @@ industrial-bank-of-korea,Industrial Bank of Korea,commercial,KR,Seoul,https://ww
 kakaobank,KakaoBank,neobank,KR,Seongnam,https://www.kakaobank.com,,,,,active,seeds/neobanks.yaml
 samsung-securities,Samsung Securities,investment-bank,KR,Seoul,http://www.samsungpop.com,KRX:016360,https://en.wikipedia.org/wiki/Samsung_Securities,1982,,active,awesome_companies
 woori-financial,Woori Financial,commercial,KR,Seoul,https://www.woorifg.com/eng/main/index.do,KRX:316140,https://en.wikipedia.org/wiki/Woori_Financial_Group,2001,,active,awesome_companies
+halyk-bank,Halyk Bank,commercial,KZ,Almaty,https://halykbank.kz,,,,,active,seeds/regional_banks.yaml
+kaspi-bank,Kaspi Bank,commercial,KZ,Almaty,https://kaspi.kz,,,,,active,seeds/regional_banks.yaml
 national-bank-of-kazakhstan,National Bank of Kazakhstan,central-bank,KZ,Almaty,https://www.nationalbank.kz/en,,,,,active,seeds/central_banks.yaml
 bank-of-lithuania,Bank of Lithuania,central-bank,LT,Vilnius,https://www.lb.lt,,,,,active,seeds/central_banks.yaml
 agroindustriabank,Agroindustriabank,commercial,MD,Chisinau,https://www.aib.md,,,,,active,seeds/moldova_banks.yaml
@@ -121,8 +134,16 @@ bank-negara-malaysia,Bank Negara Malaysia,central-bank,MY,Kuala Lumpur,https://w
 central-bank-of-nigeria,Central Bank of Nigeria,central-bank,NG,Abuja,https://www.cbn.gov.ng/,,,,,active,seeds/central_banks.yaml
 bunq,bunq,neobank,NL,Amsterdam,https://www.bunq.com,,,,,active,seeds/neobanks.yaml
 ing,ING Group,commercial,NL,Amsterdam,https://www.ing.com,,,,,active,seeds/global_banks.yaml
+reserve-bank-of-new-zealand,Reserve Bank of New Zealand,central-bank,NZ,Wellington,https://www.rbnz.govt.nz,,,,,active,seeds/central_banks.yaml
+bangko-sentral,Bangko Sentral ng Pilipinas,central-bank,PH,Manila,https://www.bsp.gov.ph,,,,,active,seeds/central_banks.yaml
 national-bank-of-poland,National Bank of Poland,central-bank,PL,Warsaw,https://www.nbp.pl,,,,,active,seeds/central_banks.yaml
+qatar-central-bank,Qatar Central Bank,central-bank,QA,Doha,https://www.qcb.gov.qa,,,,,active,seeds/central_banks.yaml
+bcr,Banca Comerciala Romana (BCR),commercial,RO,Bucharest,https://www.bcr.ro,,,,,active,seeds/regional_banks.yaml
 national-bank-of-romania,Banca Nationala a Romaniei,central-bank,RO,Bucharest,https://www.bnr.ro/en,,,,,active,seeds/central_banks.yaml
+banca-transilvania,Banca Transilvania,commercial,RO,Cluj-Napoca,https://www.bancatransilvania.ro,,,,,active,seeds/regional_banks.yaml
+brd,BRD Groupe Societe Generale,commercial,RO,Bucharest,https://www.brd.ro,,,,,active,seeds/regional_banks.yaml
+cec-bank,CEC Bank,commercial,RO,Bucharest,https://www.cec.ro,,,,,active,seeds/regional_banks.yaml
+raiffeisen-romania,Raiffeisen Bank Romania,commercial,RO,Bucharest,https://www.raiffeisen.ro,,,,,active,seeds/regional_banks.yaml
 bank-of-russia,Bank of Russia,central-bank,RU,Moscow,https://www.cbr.ru,,,,,active,seeds/central_banks.yaml
 sberbank,Sberbank of Russia,commercial,RU,Moscow,https://www.sberbank.com,,,,,active,seeds/global_banks.yaml
 sama,Saudi Central Bank (SAMA),central-bank,SA,Riyadh,https://www.sama.gov.sa/en-us/Pages/default.aspx,,,,,active,seeds/central_banks.yaml
@@ -132,7 +153,10 @@ dbs,DBS Bank,commercial,SG,Singapore,https://www.dbs.com,,,,,active,seeds/global
 monetary-authority-of-singapore,Monetary Authority of Singapore,central-bank,SG,Singapore,https://www.mas.gov.sg/,,,,,active,seeds/central_banks.yaml
 bank-of-thailand,Bank of Thailand,central-bank,TH,Bangkok,https://www.bot.or.th,,,,,active,seeds/central_banks.yaml
 central-bank-of-turkiye,Central Bank of the Republic of Turkiye,central-bank,TR,Ankara,https://www.cbrt.gov.tr,,,,,active,seeds/central_banks.yaml
+monobank,Monobank,commercial,UA,Kyiv,https://www.monobank.ua,,,,,active,seeds/regional_banks.yaml
 national-bank-of-ukraine,National Bank of Ukraine,central-bank,UA,Kyiv,https://bank.gov.ua/en,,,,,active,seeds/central_banks.yaml
+oschadbank,Oschadbank,commercial,UA,Kyiv,https://www.oschadbank.ua,,,,,active,seeds/regional_banks.yaml
+privatbank,PrivatBank,commercial,UA,Kyiv,https://privatbank.ua,,,,,active,seeds/regional_banks.yaml
 associated-bank,Associated Bank,commercial,US,Green Bay,https://www.associatedbank.com/,NYSE:ASB,https://en.wikipedia.org/wiki/Associated_Bank,1861,4200,active,awesome_companies
 bank-of-america,Bank of America,commercial,US,Charlotte,https://www.bankofamerica.com/,NYSE:BAC,https://en.wikipedia.org/wiki/Bank_of_America,1998,213000,active,awesome_companies
 bank-ozk,Bank OZK,commercial,US,Little Rock,https://www.ozk.com,NASDAQ:OZK,https://en.wikipedia.org/wiki/Bank_OZK,1903,2744,active,awesome_companies
@@ -183,5 +207,6 @@ western-alliance-bancorporation,Western Alliance Bancorporation,commercial,US,Ph
 wintrust-financial,Wintrust Financial,commercial,US,Rosemont,http://www.wintrust.com,NASDAQ:WTFC,https://en.wikipedia.org/wiki/Wintrust_Financial,1991,5521,active,awesome_companies
 zions-bancorporation,Zions Bancorporation,commercial,US,Salt Lake City,http://www.zionsbancorporation.com/,NASDAQ:ZION,https://en.wikipedia.org/wiki/Zions_Bancorporation,1873,9989,active,awesome_companies
 state-bank-of-vietnam,State Bank of Vietnam,central-bank,VN,Hanoi,https://www.sbv.gov.vn,,,,,active,seeds/central_banks.yaml
+south-african-reserve-bank,South African Reserve Bank,central-bank,ZA,Pretoria,https://www.resbank.co.za,,,,,active,seeds/central_banks.yaml
 ecb,European Central Bank,central-bank,euro area,Frankfurt,https://www.ecb.europa.eu,,,,,active,seeds/central_banks.yaml
 international-monetary-fund,International Monetary Fund,supranational,global,"Washington, D.C.",https://www.imf.org/en/Home,,,,,active,seeds/central_banks.yaml

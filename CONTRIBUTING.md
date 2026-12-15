@@ -30,8 +30,9 @@ Thanks for helping keep this list accurate. Changes arrive as pull requests, one
 Add banks to the YAML files in `seeds/` (one record per bank, grouped by theme), then rebuild:
 
 ```bash
-python scripts/build.py     # regenerates data/banks.csv
+python scripts/build.py     # regenerates data/banks.csv + docs/index.md
 python scripts/validate.py  # schema + uniqueness checks, exits 1 on error
+python scripts/lint.py      # README format, ordering, duplicates, contents table
 ```
 
 The build also imports bank records from the sibling
