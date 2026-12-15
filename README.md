@@ -33,6 +33,7 @@ Most "list of banks" resources are either paywalled databases or dead affiliate 
 - [Bank for International Settlements](https://www.bis.org/) — the "central bank for central banks"; banking statistics, annual report, and the Basel Accords.
 - [Bank Indonesia](https://www.bi.go.id/en) — Indonesia's central bank; rupiah policy and payment-system statistics.
 - [Bank Negara Malaysia](https://www.bnm.gov.my/) — Malaysia's central bank; monetary policy statements and financial stability reviews.
+- [Bank of Albania](https://www.bankofalbania.org/) — Albania's central bank; lek policy and banking supervision.
 - [Bank of Canada](https://www.bankofcanada.ca/) — central bank of Canada; monetary policy, bank notes, and financial-system data.
 - [Bank of England](https://www.bankofengland.co.uk/) — United Kingdom's central bank; Bank Rate decisions, Monetary Policy Committee minutes, financial stability reports.
 - [Bank of Greece](https://www.bankofgreece.gr/) — Greece's central bank, part of the Eurosystem; statistics and monetary-policy publications.
@@ -44,13 +45,17 @@ Most "list of banks" resources are either paywalled databases or dead affiliate 
 - [Banka Slovenije](https://www.bsi.si/en) — Slovenia's central bank within the Eurosystem.
 - [Banque centrale du Luxembourg](https://www.bcl.lu/en) — Luxembourg's central bank within the Eurosystem.
 - [Banque de France](https://www.banque-france.fr/en) — France's central bank; Eurosystem monetary policy and prudential supervision.
+- [Bulgarian National Bank](https://www.bnb.bg/) — Bulgaria's central bank; the lev's currency board pegged to the euro.
 - [Bundesbank](https://www.bundesbank.de/en) — Germany's central bank within the Eurosystem; banking supervision with BaFin and banknote issuance.
 - [Central Bank of Armenia](https://www.cba.am/en) — Armenia's central bank; dram policy and financial-stability reports.
 - [Central Bank of Azerbaijan](https://www.cbar.az/) — Azerbaijan's central bank; manat policy and banking regulation.
+- [Central Bank of Bosnia and Herzegovina](https://www.cbbh.ba/) — Bosnia and Herzegovina's central bank; the convertible mark pegged to the euro.
 - [Central Bank of Cyprus](https://www.cbc.gov.cy/) — Cyprus's central bank within the Eurosystem.
 - [Central Bank of Egypt](https://www.cbe.org.eg/) — Egypt's central bank; pound policy and banking supervision.
 - [Central Bank of Ireland](https://www.centralbank.ie/) — Ireland's central bank within the Eurosystem; financial regulation.
+- [Central Bank of Kosovo](https://bqk-kosova.org/) — Kosovo's central bank; monetary policy in a unilaterally euroised economy.
 - [Central Bank of Malta](https://centralbankmalta.org/) — Malta's central bank within the Eurosystem.
+- [Central Bank of Montenegro](https://www.cbcg.me/) — Montenegro's central bank; operates under unilateral euroisation.
 - [Central Bank of Nigeria](https://www.cbn.gov.ng/) — Nigeria's central bank; naira issuance and banking supervision.
 - [Central Bank of the United Arab Emirates](https://www.centralbank.ae/) — the United Arab Emirates' central bank; the dirham's US-dollar peg and banking supervision.
 - [Croatian National Bank](https://www.hnb.hr/) — Croatia's central bank; euro-area member since 2023, kuna legacy statistics.
@@ -75,6 +80,8 @@ Most "list of banks" resources are either paywalled databases or dead affiliate 
 - [National Bank of Moldova](https://www.bnm.md/en) — Moldova's central bank; leu policy, payment-system oversight, official exchange rates.
 - [National Bank of Poland](https://www.nbp.pl/en.html) — Poland's central bank; reference rates and gold/FX statistics.
 - [National Bank of Romania](https://www.bnr.ro/en) — Romania's central bank; leu policy and prudential supervision.
+- [National Bank of Serbia](https://www.nbs.rs/) — Serbia's central bank; dinar policy and banking supervision.
+- [National Bank of the Republic of North Macedonia](https://www.nbrm.mk/) — North Macedonia's central bank; the denar pegged to the euro.
 - [National Bank of Ukraine](https://bank.gov.ua/en) — Ukraine's central bank; hryvnia policy and wartime financial-stability measures.
 - [Norges Bank](https://www.norges-bank.no/en/) — Norway's central bank; the policy rate and, through NBIM, the sovereign wealth fund.
 - [Oesterreichische Nationalbank](https://www.oenb.at/en) — Austria's central bank within the Eurosystem.
@@ -88,6 +95,7 @@ Most "list of banks" resources are either paywalled databases or dead affiliate 
 - [Suomen Pankki](https://www.suomenpankki.fi/en/) — Finland's central bank (Bank of Finland); Eurosystem monetary policy and financial-stability analysis.
 - [Sveriges Riksbank](https://www.riksbank.se/en-gb/) — Sweden's central bank, the world's oldest (1668); policy rate and payments reports.
 - [Swiss National Bank](https://www.snb.ch/en) — Switzerland's central bank; policy-rate assessment and banknote statistics.
+- [World Bank](https://www.worldbank.org/en/home) — multilateral development lender; infrastructure and development finance worldwide.
 
 ## Global banks
 

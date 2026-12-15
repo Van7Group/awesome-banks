@@ -414,3 +414,51 @@
   country: LU
   city: Luxembourg City
   website: https://www.eib.org/en/index.htm
+- id: bnb
+  name: Bulgarian National Bank
+  type: central-bank
+  country: BG
+  city: Sofia
+  website: https://www.bnb.bg
+- id: bank-of-albania
+  name: Bank of Albania
+  type: central-bank
+  country: AL
+  city: Tirana
+  website: https://www.bankofalbania.org
+- id: cbbh
+  name: Central Bank of Bosnia and Herzegovina
+  type: central-bank
+  country: BA
+  city: Sarajevo
+  website: https://www.cbbh.ba
+- id: central-bank-of-kosovo
+  name: Central Bank of Kosovo
+  type: central-bank
+  country: XK
+  city: Pristina
+  website: https://bqk-kosova.org
+- id: central-bank-of-montenegro
+  name: Central Bank of Montenegro
+  type: central-bank
+  country: ME
+  city: Podgorica
+  website: https://www.cbcg.me
+- id: national-bank-of-north-macedonia
+  name: National Bank of the Republic of North Macedonia
+  type: central-bank
+  country: MK
+  city: Skopje
+  website: https://www.nbrm.mk
+- id: national-bank-of-serbia
+  name: National Bank of Serbia
+  type: central-bank
+  country: RS
+  city: Belgrade
+  website: https://www.nbs.rs
+- id: world-bank
+  name: World Bank
+  type: supranational
+  country: global
+  city: Washington, D.C.
+  website: https://www.worldbank.org/en/home

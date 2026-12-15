@@ -9,6 +9,12 @@ Do not edit by hand — change the sources and run `python scripts/build.py`.
 |---|---|---|---|
 | Central Bank of the United Arab Emirates | central-bank | Abu Dhabi | [link](https://www.centralbank.ae) |
 
+## AL (1)
+
+| Bank | Type | City | Website |
+|---|---|---|---|
+| Bank of Albania | central-bank | Tirana | [link](https://www.bankofalbania.org) |
+
 ## AM (3)
 
 | Bank | Type | City | Website |
@@ -45,11 +51,23 @@ Do not edit by hand — change the sources and run `python scripts/build.py`.
 | Kapital Bank | commercial | Baku | [link](https://kapitalbank.az) |
 | PASHA Bank | commercial | Baku | [link](https://www.pashabank.az) |
 
+## BA (1)
+
+| Bank | Type | City | Website |
+|---|---|---|---|
+| Central Bank of Bosnia and Herzegovina | central-bank | Sarajevo | [link](https://www.cbbh.ba) |
+
 ## BE (1)
 
 | Bank | Type | City | Website |
 |---|---|---|---|
 | National Bank of Belgium | central-bank | Brussels | [link](https://www.nbb.be/en) |
+
+## BG (1)
+
+| Bank | Type | City | Website |
+|---|---|---|---|
+| Bulgarian National Bank | central-bank | Sofia | [link](https://www.bnb.bg) |
 
 ## BR (4)
 
@@ -231,11 +249,12 @@ Do not edit by hand — change the sources and run `python scripts/build.py`.
 | Lion Finance Group | commercial | Tbilisi | [link](https://lionfinancegroup.uk) |
 | TBC Bank | commercial | Tbilisi | [link](https://www.tbcbank.ge) |
 
-## global (1)
+## global (2)
 
 | Bank | Type | City | Website |
 |---|---|---|---|
 | International Monetary Fund | supranational | Washington, D.C. | [link](https://www.imf.org/en/Home) |
+| World Bank | supranational | Washington, D.C. | [link](https://www.worldbank.org/en/home) |
 
 ## GR (1)
 
@@ -375,6 +394,18 @@ Do not edit by hand — change the sources and run `python scripts/build.py`.
 | ProCredit Bank Moldova | commercial | Chisinau | [link](https://procreditbank.md) |
 | Victoriabank | commercial | Chisinau | [link](https://www.victoriabank.md) |
 
+## ME (1)
+
+| Bank | Type | City | Website |
+|---|---|---|---|
+| Central Bank of Montenegro | central-bank | Podgorica | [link](https://www.cbcg.me) |
+
+## MK (1)
+
+| Bank | Type | City | Website |
+|---|---|---|---|
+| National Bank of the Republic of North Macedonia | central-bank | Skopje | [link](https://www.nbrm.mk) |
+
 ## MT (1)
 
 | Bank | Type | City | Website |
@@ -453,6 +484,12 @@ Do not edit by hand — change the sources and run `python scripts/build.py`.
 | BRD Groupe Societe Generale | commercial | Bucharest | [link](https://www.brd.ro) |
 | CEC Bank | commercial | Bucharest | [link](https://www.cec.ro) |
 | Raiffeisen Bank Romania | commercial | Bucharest | [link](https://www.raiffeisen.ro) |
+
+## RS (1)
+
+| Bank | Type | City | Website |
+|---|---|---|---|
+| National Bank of Serbia | central-bank | Belgrade | [link](https://www.nbs.rs) |
 
 ## RU (2)
 
@@ -573,6 +610,12 @@ Do not edit by hand — change the sources and run `python scripts/build.py`.
 | Bank | Type | City | Website |
 |---|---|---|---|
 | State Bank of Vietnam | central-bank | Hanoi | [link](https://www.sbv.gov.vn) |
+
+## XK (1)
+
+| Bank | Type | City | Website |
+|---|---|---|---|
+| Central Bank of Kosovo | central-bank | Pristina | [link](https://bqk-kosova.org) |
 
 ## ZA (1)
 
