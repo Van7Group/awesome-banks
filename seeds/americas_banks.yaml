@@ -143,3 +143,573 @@
   country: DO
   city: Santo Domingo
   website: https://www.bhd.com.do
+- id: ally-bank
+  name: Ally Financial
+  type: commercial
+  country: US
+  city: Detroit
+  website: https://www.ally.com
+- id: discover-bank
+  name: Discover Bank
+  type: commercial
+  country: US
+  city: Greenwood
+  website: https://www.discover.com
+- id: synchrony-financial
+  name: Synchrony Financial
+  type: commercial
+  country: US
+  city: Stamford
+  website: https://www.synchrony.com
+- id: american-express
+  name: American Express
+  type: commercial
+  country: US
+  city: New York
+  website: https://www.americanexpress.com
+- id: usaa
+  name: USAA
+  type: commercial
+  country: US
+  city: San Antonio
+  website: https://www.usaa.com
+- id: bny-mellon
+  name: BNY Mellon
+  type: commercial
+  country: US
+  city: New York
+  website: https://www.bnymellon.com
+- id: state-street
+  name: State Street
+  type: commercial
+  country: US
+  city: Boston
+  website: https://www.statestreet.com
+- id: northern-trust
+  name: Northern Trust
+  type: commercial
+  country: US
+  city: Chicago
+  website: https://www.northerntrust.com
+- id: equitable-bank
+  name: Equitable Bank
+  type: commercial
+  country: CA
+  city: Toronto
+  website: https://www.equitablebank.ca
+- id: laurentian-bank
+  name: Laurentian Bank
+  type: commercial
+  country: CA
+  city: Montreal
+  website: https://www.laurentianbank.ca
+- id: banorte
+  name: Banorte
+  type: commercial
+  country: MX
+  city: Monterrey
+  website: https://www.banorte.com
+- id: citibanamex
+  name: Citibanamex
+  type: commercial
+  country: MX
+  city: Mexico City
+  website: https://www.citibanamex.com
+- id: santander-mexico
+  name: Santander Mexico
+  type: commercial
+  country: MX
+  city: Mexico City
+  website: https://www.santander.com.mx
+- id: hsbc-mexico
+  name: HSBC Mexico
+  type: commercial
+  country: MX
+  city: Mexico City
+  website: https://www.hsbc.com.mx
+- id: banco-del-bajio
+  name: Banco del Bajio
+  type: commercial
+  country: MX
+  city: Leon
+  website: https://www.bajio.com
+- id: banco-azteca
+  name: Banco Azteca
+  type: commercial
+  country: MX
+  city: Mexico City
+  website: https://www.bancoazteca.com.mx
+- id: santander-brasil
+  name: Santander Brasil
+  type: commercial
+  country: BR
+  city: Sao Paulo
+  website: https://www.santander.com.br
+- id: banco-safra
+  name: Banco Safra
+  type: commercial
+  country: BR
+  city: Sao Paulo
+  website: https://www.safra.com.br
+- id: banrisul
+  name: Banrisul
+  type: commercial
+  country: BR
+  city: Porto Alegre
+  website: https://www.banrisul.com.br
+- id: banco-pan
+  name: Banco Pan
+  type: commercial
+  country: BR
+  city: Sao Paulo
+  website: https://www.bancopan.com.br
+- id: sicredi
+  name: Sicredi
+  type: commercial
+  country: BR
+  city: Porto Alegre
+  website: https://www.sicredi.com.br
+- id: davivienda
+  name: Banco Davivienda
+  type: commercial
+  country: CO
+  city: Bogota
+  website: https://www.davivienda.com
+- id: bbva-colombia
+  name: BBVA Colombia
+  type: commercial
+  country: CO
+  city: Bogota
+  website: https://www.bbva.com.co
+- id: banco-de-occidente
+  name: Banco de Occidente
+  type: commercial
+  country: CO
+  city: Bogota
+  website: https://www.bancodeoccidente.com.co
+- id: bbva-peru
+  name: BBVA Peru
+  type: commercial
+  country: PE
+  city: Lima
+  website: https://www.bbva.pe
+- id: interbank
+  name: Interbank
+  type: commercial
+  country: PE
+  city: Lima
+  website: https://interbank.pe
+- id: scotiabank-peru
+  name: Scotiabank Peru
+  type: commercial
+  country: PE
+  city: Lima
+  website: https://www.scotiabank.com.pe
+- id: produbanco
+  name: Produbanco
+  type: commercial
+  country: EC
+  city: Quito
+  website: https://www.produbanco.com
+- id: banco-del-pacifico
+  name: Banco del Pacifico
+  type: commercial
+  country: EC
+  city: Guayaquil
+  website: https://www.bancodelpacifico.com
+- id: santander-chile
+  name: Santander Chile
+  type: commercial
+  country: CL
+  city: Santiago
+  website: https://www.santander.cl
+- id: itau-chile
+  name: Itau Chile
+  type: commercial
+  country: CL
+  city: Santiago
+  website: https://www.itau.cl
+- id: banco-falabella
+  name: Banco Falabella
+  type: commercial
+  country: CL
+  city: Santiago
+  website: https://www.bancofalabella.cl
+- id: bbva-argentina
+  name: BBVA Argentina
+  type: commercial
+  country: AR
+  city: Buenos Aires
+  website: https://www.bbva.com.ar
+- id: santander-argentina
+  name: Santander Argentina
+  type: commercial
+  country: AR
+  city: Buenos Aires
+  website: https://www.santander.com.ar
+- id: banco-macro
+  name: Banco Macro
+  type: commercial
+  country: AR
+  city: Buenos Aires
+  website: https://www.macro.com.ar
+- id: banco-provincia
+  name: Banco Provincia
+  type: commercial
+  country: AR
+  city: La Plata
+  website: https://www.bancoprovincia.com.ar
+- id: banco-nacional-de-bolivia
+  name: Banco Nacional de Bolivia
+  type: commercial
+  country: BO
+  city: Sucre
+  website: https://www.bnb.com.bo
+- id: banco-mercantil-santa-cruz
+  name: Banco Mercantil Santa Cruz
+  type: commercial
+  country: BO
+  city: La Paz
+  website: https://www.bmsc.com.bo
+- id: banco-continental
+  name: Banco Continental
+  type: commercial
+  country: PY
+  city: Asuncion
+  website: https://www.continental.com.py
+- id: brou
+  name: Bank of the Oriental Republic of Uruguay (BROU)
+  type: commercial
+  country: UY
+  city: Montevideo
+  website: https://www.brou.com.uy
+- id: santander-uruguay
+  name: Santander Uruguay
+  type: commercial
+  country: UY
+  city: Montevideo
+  website: https://www.santander.com.uy
+- id: banesco
+  name: Banesco
+  type: commercial
+  country: VE
+  city: Caracas
+  website: https://www.banesco.com
+- id: banco-de-venezuela
+  name: Banco de Venezuela
+  type: commercial
+  country: VE
+  city: Caracas
+  website: https://www.bancodevenezuela.com
+- id: banistmo
+  name: Banistmo
+  type: commercial
+  country: PA
+  city: Panama City
+  website: https://www.banistmo.com
+- id: banco-nacional-de-panama
+  name: Banco Nacional de Panama
+  type: commercial
+  country: PA
+  city: Panama City
+  website: https://www.banconal.com.pa
+- id: banco-nacional-de-costa-rica
+  name: Banco Nacional de Costa Rica
+  type: commercial
+  country: CR
+  city: San Jose
+  website: https://www.bncr.fi.cr
+- id: banco-de-costa-rica
+  name: Banco de Costa Rica
+  type: commercial
+  country: CR
+  city: San Jose
+  website: https://www.bcr.fi.cr
+- id: banrural
+  name: Banrural
+  type: commercial
+  country: GT
+  city: Guatemala City
+  website: https://www.banrural.com.gt
+- id: banco-atlantida
+  name: Banco Atlantida
+  type: commercial
+  country: HN
+  city: Tegucigalpa
+  website: https://www.bancoatlantida.com
+- id: banco-agricola
+  name: Banco Agricola
+  type: commercial
+  country: SV
+  city: San Salvador
+  website: https://www.bancoagricola.com
+- id: banpro
+  name: Banpro
+  type: commercial
+  country: NI
+  city: Managua
+  website: https://www.banpro.com.ni
+- id: banreservas
+  name: Banreservas
+  type: commercial
+  country: DO
+  city: Santo Domingo
+  website: https://www.banreservas.com
+- id: ncb-jamaica
+  name: National Commercial Bank Jamaica
+  type: commercial
+  country: JM
+  city: Kingston
+  website: https://www.jncb.com
+- id: cibc-firstcaribbean
+  name: CIBC FirstCaribbean
+  type: commercial
+  country: BB
+  city: Bridgetown
+  website: https://www.cibcfirstcaribbean.com
+- id: first-citizens-bancshares
+  name: First Citizens BancShares
+  type: commercial
+  country: US
+  city: Raleigh
+  website: https://www.firstcitizens.com
+- id: comerica
+  name: Comerica
+  type: commercial
+  country: US
+  city: Dallas
+  website: https://www.comerica.com
+- id: bok-financial
+  name: BOK Financial
+  type: commercial
+  country: US
+  city: Tulsa
+  website: https://www.bokf.com
+- id: webster-bank
+  name: Webster Bank
+  type: commercial
+  country: US
+  city: Stamford
+  website: https://www.websterbank.com
+- id: atb-financial
+  name: ATB Financial
+  type: commercial
+  country: CA
+  city: Edmonton
+  website: https://www.atb.com
+- id: canadian-western-bank
+  name: Canadian Western Bank
+  type: commercial
+  country: CA
+  city: Edmonton
+  website: https://www.cwbank.com
+- id: tangerine-bank
+  name: Tangerine Bank
+  type: commercial
+  country: CA
+  city: Toronto
+  website: https://www.tangerine.ca
+- id: vancity
+  name: Vancity
+  type: commercial
+  country: CA
+  city: Vancouver
+  website: https://www.vancity.com
+- id: coast-capital
+  name: Coast Capital Savings
+  type: commercial
+  country: CA
+  city: Surrey
+  website: https://www.coastcapital.com
+- id: manulife-bank
+  name: Manulife Bank
+  type: commercial
+  country: CA
+  city: Waterloo
+  website: https://www.manulifebank.ca
+- id: home-trust
+  name: Home Trust
+  type: commercial
+  country: CA
+  city: Toronto
+  website: https://www.hometrust.ca
+- id: haventree-bank
+  name: Haventree Bank
+  type: commercial
+  country: CA
+  city: Toronto
+  website: https://www.haventreebank.com
+- id: banco-afirme
+  name: Banco Afirme
+  type: commercial
+  country: MX
+  city: Monterrey
+  website: https://www.afirme.com
+- id: banco-compartamos
+  name: Banco Compartamos
+  type: commercial
+  country: MX
+  city: Mexico City
+  website: https://www.compartamos.com.mx
+- id: banco-actinver
+  name: Banco Actinver
+  type: commercial
+  country: MX
+  city: Mexico City
+  website: https://www.actinver.com.mx
+- id: banregio
+  name: Banregio
+  type: commercial
+  country: MX
+  city: Monterrey
+  website: https://www.banregio.com
+- id: banca-mifel
+  name: Banca Mifel
+  type: commercial
+  country: MX
+  city: Mexico City
+  website: https://www.mifel.com.mx
+- id: banco-multiva
+  name: Banco Multiva
+  type: commercial
+  country: MX
+  city: Mexico City
+  website: https://www.multiva.com.mx
+- id: banca-ve-por-mas
+  name: Banco Ve por Mas
+  type: commercial
+  country: MX
+  city: Mexico City
+  website: https://www.bancovepormas.com.mx
+- id: banco-do-nordeste
+  name: Banco do Nordeste
+  type: commercial
+  country: BR
+  city: Fortaleza
+  website: https://www.bnb.gov.br
+- id: banco-de-brasilia
+  name: Banco de Brasilia (BRB)
+  type: commercial
+  country: BR
+  city: Brasilia
+  website: https://www.brb.com.br
+- id: banestes
+  name: Banestes
+  type: commercial
+  country: BR
+  city: Vitoria
+  website: https://www.banestes.com.br
+- id: banco-da-amazonia
+  name: Banco da Amazonia
+  type: commercial
+  country: BR
+  city: Belem
+  website: https://www.bancoamazonia.com.br
+- id: banco-daycoval
+  name: Banco Daycoval
+  type: commercial
+  country: BR
+  city: Sao Paulo
+  website: https://www.daycoval.com.br
+- id: banco-bmg
+  name: Banco BMG
+  type: commercial
+  country: BR
+  city: Belo Horizonte
+  website: https://www.bancobmg.com.br
+- id: banco-original
+  name: Banco Original
+  type: commercial
+  country: BR
+  city: Sao Paulo
+  website: https://www.original.com.br
+- id: banco-alfa
+  name: Banco Alfa
+  type: commercial
+  country: BR
+  city: Sao Paulo
+  website: https://www.alfa.com.br
+- id: banco-supervielle
+  name: Banco Supervielle
+  type: commercial
+  country: AR
+  city: Buenos Aires
+  website: https://www.supervielle.com.ar
+- id: banco-ciudad
+  name: Banco Ciudad
+  type: commercial
+  country: AR
+  city: Buenos Aires
+  website: https://www.bancociudad.com.ar
+- id: banco-hipotecario
+  name: Banco Hipotecario
+  type: commercial
+  country: AR
+  city: Buenos Aires
+  website: https://www.hipotecario.com.ar
+- id: banco-security
+  name: Banco Security
+  type: commercial
+  country: CL
+  city: Santiago
+  website: https://www.banco-security.cl
+- id: banco-bice
+  name: Banco Bice
+  type: commercial
+  country: CL
+  city: Santiago
+  website: https://www.bice.cl
+- id: banco-consorcio
+  name: Banco Consorcio
+  type: commercial
+  country: CL
+  city: Santiago
+  website: https://www.banoconsorcio.cl
+- id: banco-av-villas
+  name: Banco AV Villas
+  type: commercial
+  country: CO
+  city: Bogota
+  website: https://www.avvillas.com.co
+- id: banco-caja-social
+  name: Banco Caja Social
+  type: commercial
+  country: CO
+  city: Bogota
+  website: https://www.bancocajasocial.com
+- id: banco-agrario
+  name: Banco Agrario
+  type: commercial
+  country: CO
+  city: Bogota
+  website: https://www.bancoagrario.gov.co
+- id: mibanco
+  name: Mibanco
+  type: commercial
+  country: PE
+  city: Lima
+  website: https://www.mibanco.com.pe
+- id: banco-pichincha-peru
+  name: Banco Pichincha Peru
+  type: commercial
+  country: PE
+  city: Lima
+  website: https://www.pichincha.pe
+- id: banco-hipotecario-uruguay
+  name: Banco Hipotecario del Uruguay
+  type: commercial
+  country: UY
+  city: Montevideo
+  website: https://www.bhu.com.uy
+- id: banco-itau-paraguay
+  name: Banco Itau Paraguay
+  type: commercial
+  country: PY
+  city: Asuncion
+  website: https://www.itau.com.py
+- id: mercantil-banco
+  name: Mercantil Banco
+  type: commercial
+  country: VE
+  city: Caracas
+  website: https://www.mercantil.com

@@ -323,3 +323,87 @@
   country: VN
   city: Ho Chi Minh City
   website: https://cake.vn
+- id: gotyme-bank
+  name: GoTyme Bank
+  type: neobank
+  country: PH
+  city: Manila
+  website: https://www.gotyme.com.ph
+- id: webank
+  name: WeBank
+  type: neobank
+  country: CN
+  city: Shenzhen
+  website: https://www.webank.com
+- id: mybank
+  name: MYbank
+  type: neobank
+  country: CN
+  city: Hangzhou
+  website: https://www.mybank.cn
+- id: xw-bank
+  name: XW Bank
+  type: neobank
+  country: CN
+  city: Chengdu
+  website: https://www.xwbank.com
+- id: baixin-bank
+  name: Baixin Bank
+  type: neobank
+  country: CN
+  city: Beijing
+  website: https://www.baixinbank.com
+- id: tymebank
+  name: TymeBank
+  type: neobank
+  country: ZA
+  city: Johannesburg
+  website: https://www.tymebank.co.za
+- id: hello-bank
+  name: Hello bank!
+  type: neobank
+  country: FR
+  city: Paris
+  website: https://www.hellobank.fr
+- id: nickel
+  name: Nickel
+  type: neobank
+  country: FR
+  city: Paris
+  website: https://nickel.eu
+- id: qonto
+  name: Qonto
+  type: neobank
+  country: FR
+  city: Paris
+  website: https://qonto.com
+- id: myinvestor
+  name: MyInvestor
+  type: neobank
+  country: ES
+  city: Madrid
+  website: https://myinvestor.es
+- id: medirect-bank
+  name: MeDirect Bank
+  type: neobank
+  country: MT
+  city: Valletta
+  website: https://www.medirect.com.mt
+- id: mobi-banka
+  name: Mobi Banka
+  type: neobank
+  country: RS
+  city: Belgrade
+  website: https://www.mobibanka.rs
+- id: tbc-bank-uzbekistan
+  name: TBC Bank Uzbekistan
+  type: neobank
+  country: UZ
+  city: Tashkent
+  website: https://tbcbank.uz
+- id: eq-bank
+  name: EQ Bank
+  type: neobank
+  country: CA
+  city: Toronto
+  website: https://www.eqbank.ca

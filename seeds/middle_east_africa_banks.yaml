@@ -371,3 +371,729 @@
   country: TG
   city: Lome
   website: https://www.ecobank.com
+- id: riyad-bank
+  name: Riyad Bank
+  type: commercial
+  country: SA
+  city: Riyadh
+  website: https://www.riyadbank.com
+- id: bank-albilad
+  name: Bank Albilad
+  type: commercial
+  country: SA
+  city: Riyadh
+  website: https://www.bankalbilad.com
+- id: bank-aljazira
+  name: Bank AlJazira
+  type: commercial
+  country: SA
+  city: Jeddah
+  website: https://www.bankaljazira.com
+- id: arab-national-bank
+  name: Arab National Bank
+  type: commercial
+  country: SA
+  city: Riyadh
+  website: https://www.anb.com.sa
+- id: banque-saudi-fransi
+  name: Banque Saudi Fransi
+  type: commercial
+  country: SA
+  city: Riyadh
+  website: https://www.alfransi.com.sa
+- id: saudi-investment-bank
+  name: The Saudi Investment Bank
+  type: commercial
+  country: SA
+  city: Riyadh
+  website: https://www.saib.com.sa
+- id: emirates-islamic-bank
+  name: Emirates Islamic
+  type: commercial
+  country: AE
+  city: Dubai
+  website: https://www.emiratesislamic.ae
+- id: rakbank
+  name: RAKBANK
+  type: commercial
+  country: AE
+  city: Ras Al Khaimah
+  website: https://www.rakbank.ae
+- id: sharjah-islamic-bank
+  name: Sharjah Islamic Bank
+  type: commercial
+  country: AE
+  city: Sharjah
+  website: https://www.sib.ae
+- id: national-bank-of-fujairah
+  name: National Bank of Fujairah
+  type: commercial
+  country: AE
+  city: Fujairah
+  website: https://www.nbf.ae
+- id: ajman-bank
+  name: Ajman Bank
+  type: commercial
+  country: AE
+  city: Ajman
+  website: https://www.ajmanbank.ae
+- id: bank-of-sharjah
+  name: Bank of Sharjah
+  type: commercial
+  country: AE
+  city: Sharjah
+  website: https://www.bankofsharjah.com
+- id: doha-bank
+  name: Doha Bank
+  type: commercial
+  country: QA
+  city: Doha
+  website: https://www.dohabank.com.qa
+- id: ahli-bank-qatar
+  name: Ahli Bank Qatar
+  type: commercial
+  country: QA
+  city: Doha
+  website: https://www.ahlibank.com.qa
+- id: qatar-international-islamic-bank
+  name: Qatar International Islamic Bank
+  type: commercial
+  country: QA
+  city: Doha
+  website: https://www.qiib.com.qa
+- id: gulf-bank
+  name: Gulf Bank
+  type: commercial
+  country: KW
+  city: Kuwait City
+  website: https://www.e-gulfbank.com
+- id: commercial-bank-of-kuwait
+  name: Commercial Bank of Kuwait
+  type: commercial
+  country: KW
+  city: Kuwait City
+  website: https://www.cbk.com
+- id: al-ahli-bank-of-kuwait
+  name: Al Ahli Bank of Kuwait
+  type: commercial
+  country: KW
+  city: Kuwait City
+  website: https://www.ahli.com
+- id: boubyan-bank
+  name: Boubyan Bank
+  type: commercial
+  country: KW
+  city: Kuwait City
+  website: https://www.boubyan.com
+- id: warba-bank
+  name: Warba Bank
+  type: commercial
+  country: KW
+  city: Kuwait City
+  website: https://www.warbabank.com
+- id: kuwait-international-bank
+  name: Kuwait International Bank
+  type: commercial
+  country: KW
+  city: Kuwait City
+  website: https://www.kib.com.kw
+- id: national-bank-of-bahrain
+  name: National Bank of Bahrain
+  type: commercial
+  country: BH
+  city: Manama
+  website: https://www.nbbonline.com
+- id: bank-of-bahrain-and-kuwait
+  name: Bank of Bahrain and Kuwait
+  type: commercial
+  country: BH
+  city: Manama
+  website: https://www.bbkonline.com
+- id: gulf-international-bank
+  name: Gulf International Bank
+  type: commercial
+  country: BH
+  city: Manama
+  website: https://www.gib.com
+- id: arab-banking-corporation
+  name: Arab Banking Corporation (Bank ABC)
+  type: commercial
+  country: BH
+  city: Manama
+  website: https://www.bank-abc.com
+- id: ithmaar-bank
+  name: Ithmaar Bank
+  type: commercial
+  country: BH
+  city: Manama
+  website: https://www.ithmaarbank.com
+- id: al-salam-bank
+  name: Al Salam Bank
+  type: commercial
+  country: BH
+  city: Manama
+  website: https://www.alsalambank.com
+- id: bank-dhofar
+  name: Bank Dhofar
+  type: commercial
+  country: OM
+  city: Muscat
+  website: https://www.bankdhofar.com
+- id: sohar-international-bank
+  name: Sohar International
+  type: commercial
+  country: OM
+  city: Sohar
+  website: https://www.soharinternational.com
+- id: ahli-bank-oman
+  name: Ahli Bank Oman
+  type: commercial
+  country: OM
+  city: Muscat
+  website: https://www.ahlibank.om
+- id: bank-nizwa
+  name: Bank Nizwa
+  type: commercial
+  country: OM
+  city: Muscat
+  website: https://www.banknizwa.om
+- id: oman-arab-bank
+  name: Oman Arab Bank
+  type: commercial
+  country: OM
+  city: Muscat
+  website: https://www.oman-arabbank.com
+- id: housing-bank-for-trade-and-finance
+  name: Housing Bank
+  type: commercial
+  country: JO
+  city: Amman
+  website: https://www.hbtf.com
+- id: bank-of-jordan
+  name: Bank of Jordan
+  type: commercial
+  country: JO
+  city: Amman
+  website: https://www.bankofjordan.com
+- id: capital-bank-jordan
+  name: Capital Bank of Jordan
+  type: commercial
+  country: JO
+  city: Amman
+  website: https://www.capitalbank.jo
+- id: jordan-ahli-bank
+  name: Jordan Ahli Bank
+  type: commercial
+  country: JO
+  city: Amman
+  website: https://www.ahli.com.jo
+- id: bank-audi
+  name: Bank Audi
+  type: commercial
+  country: LB
+  city: Beirut
+  website: https://www.bankaudigroup.com
+- id: blom-bank
+  name: Blom Bank
+  type: commercial
+  country: LB
+  city: Beirut
+  website: https://www.blom.com.lb
+- id: bank-of-beirut
+  name: Bank of Beirut
+  type: commercial
+  country: LB
+  city: Beirut
+  website: https://www.bankofbeirut.com
+- id: fransabank
+  name: Fransabank
+  type: commercial
+  country: LB
+  city: Beirut
+  website: https://www.fransabank.com
+- id: rafidain-bank
+  name: Rafidain Bank
+  type: commercial
+  country: IQ
+  city: Baghdad
+  website: https://www.rafidain-bank.gov.iq
+- id: rashid-bank
+  name: Rashid Bank
+  type: commercial
+  country: IQ
+  city: Baghdad
+  website: https://www.rashidbank.com
+- id: trade-bank-of-iraq
+  name: Trade Bank of Iraq (TBI)
+  type: commercial
+  country: IQ
+  city: Baghdad
+  website: https://www.tbi.com.iq
+- id: bank-melli-iran
+  name: Bank Melli Iran
+  type: commercial
+  country: IR
+  city: Tehran
+  website: https://www.bankmelli.ir
+- id: bank-mellat
+  name: Bank Mellat
+  type: commercial
+  country: IR
+  city: Tehran
+  website: https://www.bankmellat.ir
+- id: bank-saderat-iran
+  name: Bank Saderat Iran
+  type: commercial
+  country: IR
+  city: Tehran
+  website: https://www.bank-saderat.ir
+- id: bank-tejarat
+  name: Bank Tejarat
+  type: commercial
+  country: IR
+  city: Tehran
+  website: https://www.tejaratbank.ir
+- id: first-international-bank-of-israel
+  name: First International Bank of Israel (FIBI)
+  type: commercial
+  country: IL
+  city: Tel Aviv
+  website: https://www.fibi.co.il
+- id: bank-of-jerusalem
+  name: Bank of Jerusalem
+  type: commercial
+  country: IL
+  city: Jerusalem
+  website: https://www.bankjerusalem.co.il
+- id: mercantile-bank
+  name: Mercantile Bank
+  type: commercial
+  country: IL
+  city: Tel Aviv
+  website: https://www.mercantile.co.il
+- id: bank-of-palestine
+  name: Bank of Palestine
+  type: commercial
+  country: PS
+  city: Ramallah
+  website: https://www.bankofpalestine.com
+- id: arab-islamic-bank
+  name: Arab Islamic Bank
+  type: commercial
+  country: PS
+  city: Ramallah
+  website: https://www.aib.ps
+- id: fibabanka
+  name: Fibabanka
+  type: commercial
+  country: TR
+  city: Istanbul
+  website: https://www.fibabanka.com.tr
+- id: odeabank
+  name: Odeabank
+  type: commercial
+  country: TR
+  city: Istanbul
+  website: https://www.odeabank.com.tr
+- id: alternatifbank
+  name: Alternatif Bank
+  type: commercial
+  country: TR
+  city: Istanbul
+  website: https://www.alternatifbank.com.tr
+- id: sekerbank
+  name: Sekerbank
+  type: commercial
+  country: TR
+  city: Istanbul
+  website: https://www.sekerbank.com.tr
+- id: turkiye-finans
+  name: Turkiye Finans
+  type: commercial
+  country: TR
+  city: Istanbul
+  website: https://www.turkiyefinans.com.tr
+- id: albaraka-turk
+  name: Albaraka Turk
+  type: commercial
+  country: TR
+  city: Istanbul
+  website: https://www.albarakaturk.com.tr
+- id: ziraat-katilim
+  name: Ziraat Katilim
+  type: commercial
+  country: TR
+  city: Istanbul
+  website: https://www.ziraatkatilim.com.tr
+- id: vakif-katilim
+  name: Vakif Katilim
+  type: commercial
+  country: TR
+  city: Istanbul
+  website: https://www.vakifkatilim.com.tr
+- id: banque-du-caire
+  name: Banque du Caire
+  type: commercial
+  country: EG
+  city: Cairo
+  website: https://www.banqueducaire.com
+- id: bank-of-alexandria
+  name: Bank of Alexandria
+  type: commercial
+  country: EG
+  city: Alexandria
+  website: https://www.alexbank.com
+- id: qnb-alahli
+  name: QNB Alahli
+  type: commercial
+  country: EG
+  city: Cairo
+  website: https://www.qnbalahli.com
+- id: credit-agricole-egypt
+  name: Credit Agricole Egypt
+  type: commercial
+  country: EG
+  city: Cairo
+  website: https://www.ca-egypt.com
+- id: faisal-islamic-bank-egypt
+  name: Faisal Islamic Bank of Egypt
+  type: commercial
+  country: EG
+  city: Cairo
+  website: https://www.faisalbank.com.eg
+- id: housing-and-development-bank
+  name: Housing and Development Bank
+  type: commercial
+  country: EG
+  city: Cairo
+  website: https://www.hdb-egy.com
+- id: banque-populaire-maroc
+  name: Banque Populaire du Maroc
+  type: commercial
+  country: MA
+  city: Casablanca
+  website: https://www.banquepopulaire.ma
+- id: al-barid-bank
+  name: Al Barid Bank
+  type: commercial
+  country: MA
+  city: Rabat
+  website: https://www.albaridbank.ma
+- id: credit-agricole-maroc
+  name: Credit Agricole du Maroc
+  type: commercial
+  country: MA
+  city: Rabat
+  website: https://www.creditagricole.ma
+- id: societe-generale-maroc
+  name: Societe Generale Maroc
+  type: commercial
+  country: MA
+  city: Casablanca
+  website: https://www.societegenerale.ma
+- id: banque-nationale-algerie
+  name: Banque Nationale d'Algerie
+  type: commercial
+  country: DZ
+  city: Algiers
+  website: https://www.bna.dz
+- id: credit-populaire-algerie
+  name: Credit Populaire d'Algerie
+  type: commercial
+  country: DZ
+  city: Algiers
+  website: https://www.cpa-bank.dz
+- id: biat
+  name: Banque Internationale Arabe de Tunisie (BIAT)
+  type: commercial
+  country: TN
+  city: Tunis
+  website: https://www.biat.com.tn
+- id: amen-bank
+  name: Amen Bank
+  type: commercial
+  country: TN
+  city: Tunis
+  website: https://www.amenbank.com.tn
+- id: jumhouria-bank
+  name: Jumhouria Bank
+  type: commercial
+  country: LY
+  city: Tripoli
+  website: https://www.jbank.ly
+- id: bank-of-khartoum
+  name: Bank of Khartoum
+  type: commercial
+  country: SD
+  city: Khartoum
+  website: https://www.bankofkhartoum.com
+- id: fidelity-bank-nigeria
+  name: Fidelity Bank
+  type: commercial
+  country: NG
+  city: Lagos
+  website: https://www.fidelitybank.ng
+- id: union-bank-nigeria
+  name: Union Bank of Nigeria
+  type: commercial
+  country: NG
+  city: Lagos
+  website: https://www.unionbankng.com
+- id: first-city-monument-bank
+  name: First City Monument Bank (FCMB)
+  type: commercial
+  country: NG
+  city: Lagos
+  website: https://www.fcmb.com
+- id: sterling-bank-nigeria
+  name: Sterling Bank
+  type: commercial
+  country: NG
+  city: Lagos
+  website: https://www.sterling.ng
+- id: wema-bank
+  name: Wema Bank
+  type: commercial
+  country: NG
+  city: Lagos
+  website: https://www.wemabank.com
+- id: providus-bank
+  name: Providus Bank
+  type: commercial
+  country: NG
+  city: Lagos
+  website: https://www.providusbank.com
+- id: jaiz-bank
+  name: Jaiz Bank
+  type: commercial
+  country: NG
+  city: Abuja
+  website: https://www.jaizbankplc.com
+- id: standard-chartered-nigeria
+  name: Standard Chartered Nigeria
+  type: commercial
+  country: NG
+  city: Lagos
+  website: https://www.sc.com/ng/
+- id: gcb-bank
+  name: GCB Bank
+  type: commercial
+  country: GH
+  city: Accra
+  website: https://www.gcbbank.com.gh
+- id: ecobank-ghana
+  name: Ecobank Ghana
+  type: commercial
+  country: GH
+  city: Accra
+  website: https://www.ecobank.com/gh
+- id: fidelity-bank-ghana
+  name: Fidelity Bank Ghana
+  type: commercial
+  country: GH
+  city: Accra
+  website: https://www.fidelitybank.com.gh
+- id: calbank
+  name: CalBank
+  type: commercial
+  country: GH
+  city: Accra
+  website: https://www.calbank.net
+- id: stanbic-bank-ghana
+  name: Stanbic Bank Ghana
+  type: commercial
+  country: GH
+  city: Accra
+  website: https://www.stanbicbank.com.gh
+- id: diamond-trust-bank-kenya
+  name: Diamond Trust Bank Kenya
+  type: commercial
+  country: KE
+  city: Nairobi
+  website: https://www.dtbafrica.com
+- id: i-and-m-bank-kenya
+  name: I&M Bank Kenya
+  type: commercial
+  country: KE
+  city: Nairobi
+  website: https://www.imbankgroup.com
+- id: family-bank-kenya
+  name: Family Bank
+  type: commercial
+  country: KE
+  city: Nairobi
+  website: https://www.familybank.co.ke
+- id: stanbic-bank-kenya
+  name: Stanbic Bank Kenya
+  type: commercial
+  country: KE
+  city: Nairobi
+  website: https://www.stanbicbank.co.ke
+- id: standard-chartered-kenya
+  name: Standard Chartered Kenya
+  type: commercial
+  country: KE
+  city: Nairobi
+  website: https://www.sc.com/ke/
+- id: bank-of-kigali
+  name: Bank of Kigali
+  type: commercial
+  country: RW
+  city: Kigali
+  website: https://www.bk.rw
+- id: commercial-bank-of-ethiopia
+  name: Commercial Bank of Ethiopia
+  type: commercial
+  country: ET
+  city: Addis Ababa
+  website: https://www.combanketh.et
+- id: awash-bank
+  name: Awash Bank
+  type: commercial
+  country: ET
+  city: Addis Ababa
+  website: https://www.awashbank.com
+- id: zanaco
+  name: Zanaco
+  type: commercial
+  country: ZM
+  city: Lusaka
+  website: https://www.zanaco.co.zm
+- id: absa-bank-zambia
+  name: Absa Bank Zambia
+  type: commercial
+  country: ZM
+  city: Lusaka
+  website: https://www.absa.co.zm
+- id: cbz-bank
+  name: CBZ Bank
+  type: commercial
+  country: ZW
+  city: Harare
+  website: https://www.cbz.co.zw
+- id: stanbic-bank-zimbabwe
+  name: Stanbic Bank Zimbabwe
+  type: commercial
+  country: ZW
+  city: Harare
+  website: https://www.stanbicbank.co.zw
+- id: absa-bank-botswana
+  name: Absa Bank Botswana
+  type: commercial
+  country: BW
+  city: Gaborone
+  website: https://www.absa.co.bw
+- id: stanbic-bank-botswana
+  name: Stanbic Bank Botswana
+  type: commercial
+  country: BW
+  city: Gaborone
+  website: https://www.stanbicbank.co.bw
+- id: bank-windhoek
+  name: Bank Windhoek
+  type: commercial
+  country: NA
+  city: Windhoek
+  website: https://www.bankwindhoek.com.na
+- id: fnb-namibia
+  name: FNB Namibia
+  type: commercial
+  country: NA
+  city: Windhoek
+  website: https://www.fnbnamibia.com.na
+- id: bni-madagascar
+  name: BNI Madagascar
+  type: commercial
+  country: MG
+  city: Antananarivo
+  website: https://www.bni.mg
+- id: bci-mozambique
+  name: BCI Mozambique
+  type: commercial
+  country: MZ
+  city: Maputo
+  website: https://www.bci.co.mz
+- id: millennium-bim
+  name: Millennium bim
+  type: commercial
+  country: MZ
+  city: Maputo
+  website: https://www.millenniumbim.co.mz
+- id: banco-angolano-investimento
+  name: Banco Angolano de Investimentos (BAI)
+  type: commercial
+  country: AO
+  city: Luanda
+  website: https://www.bancobai.ao
+- id: banco-fomento-angola
+  name: Banco de Fomento Angola (BFA)
+  type: commercial
+  country: AO
+  city: Luanda
+  website: https://www.bfa.ao
+- id: rawbank
+  name: Rawbank
+  type: commercial
+  country: CD
+  city: Kinshasa
+  website: https://www.rawbank.cd
+- id: equity-bcdc
+  name: Equity BCDC
+  type: commercial
+  country: CD
+  city: Kinshasa
+  website: https://www.equitybcdc.com
+- id: afriland-first-bank
+  name: Afriland First Bank
+  type: commercial
+  country: CM
+  city: Yaounde
+  website: https://www.afrilandfirstbank.com
+- id: societe-generale-cameroun
+  name: Societe Generale Cameroun
+  type: commercial
+  country: CM
+  city: Douala
+  website: https://www.societegenerale.cm
+- id: nsia-banque
+  name: NSIA Banque
+  type: commercial
+  country: CI
+  city: Abidjan
+  website: https://www.nsiabanque.com
+- id: societe-generale-cote-divoire
+  name: Societe Generale Cote d'Ivoire
+  type: commercial
+  country: CI
+  city: Abidjan
+  website: https://www.societegenerale.ci
+- id: cbao
+  name: CBAO Groupe Attijariwafa Bank
+  type: commercial
+  country: SN
+  city: Dakar
+  website: https://www.cbao.sn
+- id: ecobank-senegal
+  name: Ecobank Senegal
+  type: commercial
+  country: SN
+  city: Dakar
+  website: https://www.ecobank.com/sn
+- id: african-bank
+  name: African Bank
+  type: commercial
+  country: ZA
+  city: Midrand
+  website: https://www.africanbank.co.za
+- id: bidvest-bank
+  name: Bidvest Bank
+  type: commercial
+  country: ZA
+  city: Johannesburg
+  website: https://www.bidvestbank.co.za
+- id: sasfin-bank
+  name: Sasfin Bank
+  type: commercial
+  country: ZA
+  city: Johannesburg
+  website: https://www.sasfin.com

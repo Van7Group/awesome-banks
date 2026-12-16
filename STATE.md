@@ -18,11 +18,16 @@ awesome_banks — awesome-список банков на GitHub (Van7Group/aweso
   Новые seed-файлы: supranational_banks, investment_banks, islamic_banks, europe_banks, americas_banks,
   asia_pacific_banks, middle_east_africa_banks; расширены regional_banks, neobanks, private_banks, moldova_banks.
   Подробности — logs/session-journal.md.
+- 2026-12-17 — второй раунд расширения: 1321 банк в data/banks.csv / 179 стран, 1331 запись README, 10 секций.
+  +663 записи: центробанки 72→173, коммерческие банки Америк/Европы, Азия-Пасифик, Ближний Восток и Африка,
+  Европа/Балканы/СНГ/ЦА, Америка; типы: central 173, commercial 997, investment 45, neobank 68, private 26,
+  supranational 12. build/validate/lint ok; 0 dead ссылок. Подробности — logs/session-journal.md.
 
 ## Активно
-- check_links (2026-12-17): 668 ссылок — 574 ok, 63 blocked, 0 dead, 31 errors (Kaspi, BMO, Bank of Beijing, Energobank, Bank of Jiangsu 412 и др. — no response / 5xx / 412, региональные блокировки) — при случае проверить с другого IP.
-- В README не включены намеренно: Samsung Securities (URL отдаёт 410), Raymond James (no response), Kutxabank (404 для UA чекера), дубли Bank of China Ltd, Sumitomo Mitsui Trust Group, Woori Financial.
+- check_links (2026-12-17, второй раунд): 1331 ссылка — 1024 ok, 152 blocked, 0 dead, 155 errors (в основном no response / 5xx / SSL при concurrency 40; домены вроде Alfa-Bank, Sovcombank, Bank of Baroda, ABN AMRO и др. — сетевая недоступность/блокировки) — при случае перепроверить с другим IP и меньшей конкурентностью.
+- В README не включены намеренно: Samsung Securities (URL отдаёт 410), Raymond James (no response), Kutxabank (404 для UA чекера), дубли Bank of China Ltd, Sumitomo Mitsui Trust Group, Woori Financial; удалены с 404/410: Indian Overseas Bank, Gorenjska banka, Alpha Bank Albania, Yelo Bank.
 - Verify молдавских сайтов: FinComBank и Agroindustriabank добавлены (живые); Moldindconbank / eurocreditbank.md / bcr.md недоступны — не добавлять.
+- Осталось: точечно добить страны с 1–3 банками, private/investment-банки и проверить error-ссылки с другого IP.
 
 ## Чего не делать
 - Не править `data/banks.csv` руками — он генерится, править seeds.

@@ -1,74 +1,158 @@
 id,name,type,country,city,website,tickers,wikipedia,founded,employees_approx,status,source
+andbank,Andbank,private-bank,AD,Andorra la Vella,https://www.andbank.com,,,,,active,seeds/private_banks.yaml
 adcb,Abu Dhabi Commercial Bank (ADCB),commercial,AE,Abu Dhabi,https://www.adcb.com,,,,,active,seeds/middle_east_africa_banks.yaml
 abu-dhabi-islamic-bank,Abu Dhabi Islamic Bank,commercial,AE,Abu Dhabi,https://www.adib.ae,,,,,active,seeds/islamic_banks.yaml
+ajman-bank,Ajman Bank,commercial,AE,Ajman,https://www.ajmanbank.ae,,,,,active,seeds/middle_east_africa_banks.yaml
+bank-of-sharjah,Bank of Sharjah,commercial,AE,Sharjah,https://www.bankofsharjah.com,,,,,active,seeds/middle_east_africa_banks.yaml
 central-bank-uae,Central Bank of the United Arab Emirates,central-bank,AE,Abu Dhabi,https://www.centralbank.ae,,,,,active,seeds/central_banks.yaml
 dubai-islamic-bank,Dubai Islamic Bank,commercial,AE,Dubai,https://www.dib.ae,,,,,active,seeds/islamic_banks.yaml
+emirates-islamic-bank,Emirates Islamic,commercial,AE,Dubai,https://www.emiratesislamic.ae,,,,,active,seeds/middle_east_africa_banks.yaml
 emirates-nbd,Emirates NBD,commercial,AE,Dubai,https://www.emiratesnbd.com,,,,,active,seeds/middle_east_africa_banks.yaml
 first-abu-dhabi-bank,First Abu Dhabi Bank (FAB),commercial,AE,Abu Dhabi,https://www.bankfab.com,,,,,active,seeds/middle_east_africa_banks.yaml
 liv,Liv,neobank,AE,Dubai,https://www.liv.me,,,,,active,seeds/neobanks.yaml
 mashreq-bank,Mashreq Bank,commercial,AE,Dubai,https://www.mashreqbank.com,,,,,active,seeds/middle_east_africa_banks.yaml
+national-bank-of-fujairah,National Bank of Fujairah,commercial,AE,Fujairah,https://www.nbf.ae,,,,,active,seeds/middle_east_africa_banks.yaml
+rakbank,RAKBANK,commercial,AE,Ras Al Khaimah,https://www.rakbank.ae,,,,,active,seeds/middle_east_africa_banks.yaml
+sharjah-islamic-bank,Sharjah Islamic Bank,commercial,AE,Sharjah,https://www.sib.ae,,,,,active,seeds/middle_east_africa_banks.yaml
 wio-bank,Wio Bank,neobank,AE,Abu Dhabi,https://www.wio.io,,,,,active,seeds/neobanks.yaml
 zand,Zand,neobank,AE,Dubai,https://www.zand.ae,,,,,active,seeds/neobanks.yaml
+dab-afghanistan,Da Afghanistan Bank,central-bank,AF,Kabul,https://www.dab.gov.af,,,,,active,seeds/central_banks.yaml
+american-bank-of-investments,American Bank of Investments,commercial,AL,Tirana,https://www.abi.al,,,,,active,seeds/regional_banks.yaml
 bank-of-albania,Bank of Albania,central-bank,AL,Tirana,https://www.bankofalbania.org,,,,,active,seeds/central_banks.yaml
 bkt-albania,Banka Kombetare Tregtare (BKT),commercial,AL,Tirana,https://www.bkt.com.al,,,,,active,seeds/regional_banks.yaml
 credins-bank,Credins Bank,commercial,AL,Tirana,https://www.bankacredins.com,,,,,active,seeds/regional_banks.yaml
+intesa-sanpaolo-bank-albania,Intesa Sanpaolo Bank Albania,commercial,AL,Tirana,https://www.intesasanpaolobank.al,,,,,active,seeds/regional_banks.yaml
 otp-bank-albania,OTP Bank Albania,commercial,AL,Tirana,https://www.otpbank.al,,,,,active,seeds/regional_banks.yaml
+procredit-bank-albania,ProCredit Bank Albania,commercial,AL,Tirana,https://www.procreditbank.al,,,,,active,seeds/regional_banks.yaml
 raiffeisen-bank-albania,Raiffeisen Bank Albania,commercial,AL,Tirana,https://www.raiffeisen.al,,,,,active,seeds/regional_banks.yaml
+tirana-bank,Tirana Bank,commercial,AL,Tirana,https://www.tiranabank.al,,,,,active,seeds/regional_banks.yaml
+union-bank-albania,Union Bank,commercial,AL,Tirana,https://www.unionbank.al,,,,,active,seeds/regional_banks.yaml
 acba-bank,ACBA Bank,commercial,AM,Yerevan,https://www.acba.am,,,,,active,seeds/regional_banks.yaml
 ameriabank,Ameriabank,commercial,AM,Yerevan,https://ameriabank.am,,,,,active,seeds/regional_banks.yaml
 ardshinbank,Ardshinbank,commercial,AM,Yerevan,https://www.ardshinbank.am,,,,,active,seeds/regional_banks.yaml
+armswissbank,ArmSwissBank,commercial,AM,Yerevan,https://www.armswissbank.am,,,,,active,seeds/regional_banks.yaml
 central-bank-of-armenia,Central Bank of Armenia,central-bank,AM,Yerevan,https://www.cba.am/en,,,,,active,seeds/central_banks.yaml
 converse-bank,Converse Bank,commercial,AM,Yerevan,https://www.conversebank.am,,,,,active,seeds/regional_banks.yaml
 evocabank,Evocabank,commercial,AM,Yerevan,https://www.evoca.am,,,,,active,seeds/regional_banks.yaml
 inecobank,Inecobank,commercial,AM,Yerevan,https://www.inecobank.am,,,,,active,seeds/regional_banks.yaml
+banco-angolano-investimento,Banco Angolano de Investimentos (BAI),commercial,AO,Luanda,https://www.bancobai.ao,,,,,active,seeds/middle_east_africa_banks.yaml
+banco-fomento-angola,Banco de Fomento Angola (BFA),commercial,AO,Luanda,https://www.bfa.ao,,,,,active,seeds/middle_east_africa_banks.yaml
+banco-nacional-de-angola,Banco Nacional de Angola,central-bank,AO,Luanda,https://www.bna.ao,,,,,active,seeds/central_banks.yaml
 bcra,Banco Central de la Republica Argentina,central-bank,AR,Buenos Aires,https://www.bcra.gob.ar,,,,,active,seeds/central_banks.yaml
+banco-ciudad,Banco Ciudad,commercial,AR,Buenos Aires,https://www.bancociudad.com.ar,,,,,active,seeds/americas_banks.yaml
 banco-galicia,Banco Galicia,commercial,AR,Buenos Aires,https://www.galicia.ar,,,,,active,seeds/americas_banks.yaml
+banco-hipotecario,Banco Hipotecario,commercial,AR,Buenos Aires,https://www.hipotecario.com.ar,,,,,active,seeds/americas_banks.yaml
+banco-macro,Banco Macro,commercial,AR,Buenos Aires,https://www.macro.com.ar,,,,,active,seeds/americas_banks.yaml
 banco-nacion-argentina,Banco Nacion,commercial,AR,Buenos Aires,https://www.bna.com.ar,,,,,active,seeds/americas_banks.yaml
+banco-provincia,Banco Provincia,commercial,AR,La Plata,https://www.bancoprovincia.com.ar,,,,,active,seeds/americas_banks.yaml
+banco-supervielle,Banco Supervielle,commercial,AR,Buenos Aires,https://www.supervielle.com.ar,,,,,active,seeds/americas_banks.yaml
+bbva-argentina,BBVA Argentina,commercial,AR,Buenos Aires,https://www.bbva.com.ar,,,,,active,seeds/americas_banks.yaml
+santander-argentina,Santander Argentina,commercial,AR,Buenos Aires,https://www.santander.com.ar,,,,,active,seeds/americas_banks.yaml
 addiko-bank,Addiko Bank,commercial,AT,Vienna,https://www.addiko.com,,,,,active,seeds/regional_banks.yaml
 bawag,BAWAG Group,commercial,AT,Vienna,https://www.bawaggroup.com,,,,,active,seeds/europe_banks.yaml
 erste-group,Erste Group,commercial,AT,Vienna,https://www.erstegroup.com,,,,,active,seeds/europe_banks.yaml
+hypo-tirol,Hypo Tirol Bank,commercial,AT,Innsbruck,https://www.hypotirol.com,,,,,active,seeds/europe_banks.yaml
+oberbank,Oberbank,commercial,AT,Linz,https://www.oberbank.at,,,,,active,seeds/europe_banks.yaml
 oenb,Oesterreichische Nationalbank,central-bank,AT,Vienna,https://www.oenb.at/en,,,,,active,seeds/central_banks.yaml
 rbi,Raiffeisen Bank International,commercial,AT,Vienna,https://www.rbinternational.com,,,,,active,seeds/europe_banks.yaml
 bank-austria,UniCredit Bank Austria,commercial,AT,Vienna,https://www.bankaustria.at,,,,,active,seeds/europe_banks.yaml
+volksbank-wien,Volksbank Wien,commercial,AT,Vienna,https://www.volksbankwien.at,,,,,active,seeds/europe_banks.yaml
+amp-bank,AMP Bank,commercial,AU,Sydney,https://www.amp.com.au/bank,,,,,active,seeds/asia_pacific_banks.yaml
 anz-bank,ANZ,commercial,AU,Melbourne,https://www.anz.com,,,,,active,seeds/asia_pacific_banks.yaml
+bank-of-queensland,Bank of Queensland,commercial,AU,Brisbane,https://www.boq.com.au,,,,,active,seeds/asia_pacific_banks.yaml
 bankwest,Bankwest,commercial,AU,Perth,https://www.bankwest.com.au,,,,,active,seeds/asia_pacific_banks.yaml
 bendigo-bank,Bendigo and Adelaide Bank,commercial,AU,Bendigo,https://www.bendigobank.com.au,,,,,active,seeds/asia_pacific_banks.yaml
 commonwealth-bank,Commonwealth Bank of Australia,commercial,AU,Sydney,https://www.commbank.com.au,,,,,active,seeds/global_banks.yaml
+great-southern-bank,Great Southern Bank,commercial,AU,Brisbane,https://www.greatsouthernbank.com.au,,,,,active,seeds/asia_pacific_banks.yaml
 ing-australia,ING Australia,commercial,AU,Sydney,https://www.ing.com.au,,,,,active,seeds/asia_pacific_banks.yaml
+judo-bank,Judo Bank,commercial,AU,Melbourne,https://www.judo.bank,,,,,active,seeds/asia_pacific_banks.yaml
 macquarie-group,Macquarie Group,commercial,AU,Sydney,https://www.macquarie.com,,,,,active,seeds/asia_pacific_banks.yaml
+me-bank,ME Bank,commercial,AU,Melbourne,https://www.mebank.com.au,,,,,active,seeds/asia_pacific_banks.yaml
+national-australia-bank,National Australia Bank (NAB),commercial,AU,Melbourne,https://www.nab.com.au,,,,,active,seeds/asia_pacific_banks.yaml
 reserve-bank-of-australia,Reserve Bank of Australia,central-bank,AU,Sydney,https://www.rba.gov.au,,,,,active,seeds/central_banks.yaml
 suncorp-bank,Suncorp Bank,commercial,AU,Brisbane,https://www.suncorpbank.com.au,,,,,active,seeds/asia_pacific_banks.yaml
 westpac,Westpac,commercial,AU,Sydney,https://www.westpac.com.au,,,,,active,seeds/global_banks.yaml
+central-bank-of-aruba,Central Bank of Aruba,central-bank,AW,Oranjestad,https://www.cbaruba.org,,,,,active,seeds/central_banks.yaml
+bank-of-baku,Bank of Baku,commercial,AZ,Baku,https://www.bankofbaku.com,,,,,active,seeds/regional_banks.yaml
 bank-respublika,Bank Respublika,commercial,AZ,Baku,https://www.bankrespublika.az,,,,,active,seeds/regional_banks.yaml
 central-bank-of-azerbaijan,Central Bank of Azerbaijan,central-bank,AZ,Baku,https://www.cbar.az/,,,,,active,seeds/central_banks.yaml
+expressbank-azerbaijan,Expressbank,commercial,AZ,Baku,https://www.expressbank.az,,,,,active,seeds/regional_banks.yaml
 kapital-bank-az,Kapital Bank,commercial,AZ,Baku,https://kapitalbank.az,,,,,active,seeds/regional_banks.yaml
 pasha-bank,PASHA Bank,commercial,AZ,Baku,https://www.pashabank.az,,,,,active,seeds/regional_banks.yaml
 rabitabank,Rabitabank,commercial,AZ,Baku,https://www.rabitabank.com,,,,,active,seeds/regional_banks.yaml
 unibank,Unibank,commercial,AZ,Baku,https://www.unibank.az,,,,,active,seeds/regional_banks.yaml
 xalq-bank,Xalq Bank,commercial,AZ,Baku,https://www.xalqbank.az,,,,,active,seeds/regional_banks.yaml
+asa-banka,ASA Banka,commercial,BA,Sarajevo,https://www.asabanka.ba,,,,,active,seeds/regional_banks.yaml
+bbi-bank,Bosna Bank International (BBI),commercial,BA,Sarajevo,https://www.bbi.ba,,,,,active,seeds/regional_banks.yaml
 cbbh,Central Bank of Bosnia and Herzegovina,central-bank,BA,Sarajevo,https://www.cbbh.ba,,,,,active,seeds/central_banks.yaml
 intesa-bank-bih,Intesa Sanpaolo Banka BiH,commercial,BA,Sarajevo,https://www.intesasanpaolobanka.ba,,,,,active,seeds/regional_banks.yaml
+mf-banka,MF Banka,commercial,BA,Banja Luka,https://www.mfbanka.com,,,,,active,seeds/regional_banks.yaml
 raiffeisen-bank-bih,Raiffeisen Bank BiH,commercial,BA,Sarajevo,https://www.raiffeisenbank.ba,,,,,active,seeds/regional_banks.yaml
 unicredit-bank-bih,UniCredit Bank BiH,commercial,BA,Mostar,https://www.unicredit.ba,,,,,active,seeds/regional_banks.yaml
+union-banka,Union Banka,commercial,BA,Sarajevo,https://www.unionbank.ba,,,,,active,seeds/regional_banks.yaml
+central-bank-of-barbados,Central Bank of Barbados,central-bank,BB,Bridgetown,https://www.centralbank.org.bb,,,,,active,seeds/central_banks.yaml
+cibc-firstcaribbean,CIBC FirstCaribbean,commercial,BB,Bridgetown,https://www.cibcfirstcaribbean.com,,,,,active,seeds/americas_banks.yaml
+bangladesh-bank,Bangladesh Bank,central-bank,BD,Dhaka,https://www.bb.org.bd,,,,,active,seeds/central_banks.yaml
 brac-bank,BRAC Bank,commercial,BD,Dhaka,https://www.bracbank.com,,,,,active,seeds/asia_pacific_banks.yaml
 city-bank-bd,City Bank,commercial,BD,Dhaka,https://www.thecitybank.com,,,,,active,seeds/asia_pacific_banks.yaml
 dutch-bangla-bank,Dutch-Bangla Bank,commercial,BD,Dhaka,https://www.dutchbanglabank.com,,,,,active,seeds/asia_pacific_banks.yaml
+eastern-bank,Eastern Bank,commercial,BD,Dhaka,https://www.ebl.com.bd,,,,,active,seeds/asia_pacific_banks.yaml
 islami-bank-bangladesh,Islami Bank Bangladesh,commercial,BD,Dhaka,https://www.islamibankbd.com,,,,,active,seeds/islamic_banks.yaml
+prime-bank,Prime Bank,commercial,BD,Dhaka,https://www.primebank.com.bd,,,,,active,seeds/asia_pacific_banks.yaml
+pubali-bank,Pubali Bank,commercial,BD,Dhaka,https://www.pubalibangla.com,,,,,active,seeds/asia_pacific_banks.yaml
+southeast-bank,Southeast Bank,commercial,BD,Dhaka,https://www.southeastbank.com.bd,,,,,active,seeds/asia_pacific_banks.yaml
+united-commercial-bank,United Commercial Bank,commercial,BD,Dhaka,https://www.ucb.com.bd,,,,,active,seeds/asia_pacific_banks.yaml
 argenta,Argenta,commercial,BE,Antwerp,https://www.argenta.be,,,,,active,seeds/europe_banks.yaml
+axa-bank-belgium,AXA Bank Belgium,commercial,BE,Brussels,https://www.axa.be,,,,,active,seeds/europe_banks.yaml
 belfius,Belfius,commercial,BE,Brussels,https://www.belfius.be,,,,,active,seeds/europe_banks.yaml
+beobank,Beobank,commercial,BE,Brussels,https://www.beobank.be,,,,,active,seeds/europe_banks.yaml
+bnp-paribas-fortis,BNP Paribas Fortis,commercial,BE,Brussels,https://www.bnpparibasfortis.be,,,,,active,seeds/europe_banks.yaml
+crelan,Crelan,commercial,BE,Brussels,https://www.crelan.be,,,,,active,seeds/europe_banks.yaml
 delen,Delen Private Bank,private-bank,BE,Antwerp,https://www.delen.bank,,,,,active,seeds/private_banks.yaml
+ing-belgium,ING Belgium,commercial,BE,Brussels,https://www.ing.be,,,,,active,seeds/europe_banks.yaml
 kbc-group,KBC Group,commercial,BE,Brussels,https://www.kbc.com,,,,,active,seeds/europe_banks.yaml
 nbb,National Bank of Belgium,central-bank,BE,Brussels,https://www.nbb.be/en,,,,,active,seeds/central_banks.yaml
+vdk-bank,vdk bank,commercial,BE,Ghent,https://www.vdk.be,,,,,active,seeds/europe_banks.yaml
+allianz-bank-bulgaria,Allianz Bank Bulgaria,commercial,BG,Sofia,https://www.allianz.bg,,,,,active,seeds/regional_banks.yaml
+bulgarian-development-bank,Bulgarian Development Bank,commercial,BG,Sofia,https://www.bdb.bg,,,,,active,seeds/regional_banks.yaml
 bnb,Bulgarian National Bank,central-bank,BG,Sofia,https://www.bnb.bg,,,,,active,seeds/central_banks.yaml
 dsk-bank,DSK Bank,commercial,BG,Sofia,https://www.dskbank.bg,,,,,active,seeds/regional_banks.yaml
 fibank,Fibank,commercial,BG,Sofia,https://www.fibank.bg,,,,,active,seeds/regional_banks.yaml
+investbank-bulgaria,Investbank,commercial,BG,Sofia,https://www.investbank.bg,,,,,active,seeds/regional_banks.yaml
+municipal-bank-bulgaria,Municipal Bank,commercial,BG,Sofia,https://www.obs.bg,,,,,active,seeds/regional_banks.yaml
 postbank-bulgaria,Postbank,commercial,BG,Sofia,https://www.postbank.bg,,,,,active,seeds/regional_banks.yaml
+tbi-bank,TBI Bank,commercial,BG,Sofia,https://www.tbibank.bg,,,,,active,seeds/regional_banks.yaml
 unicredit-bulbank,UniCredit Bulbank,commercial,BG,Sofia,https://www.unicreditbulbank.bg,,,,,active,seeds/regional_banks.yaml
+ubb,United Bulgarian Bank (UBB),commercial,BG,Sofia,https://www.ubb.bg,,,,,active,seeds/regional_banks.yaml
 ahli-united-bank,Ahli United Bank,commercial,BH,Manama,https://www.ahliunited.com,,,,,active,seeds/middle_east_africa_banks.yaml
 al-baraka-banking-group,Al Baraka Banking Group,commercial,BH,Manama,https://www.albaraka.com,,,,,active,seeds/islamic_banks.yaml
+al-salam-bank,Al Salam Bank,commercial,BH,Manama,https://www.alsalambank.com,,,,,active,seeds/middle_east_africa_banks.yaml
+arab-banking-corporation,Arab Banking Corporation (Bank ABC),commercial,BH,Manama,https://www.bank-abc.com,,,,,active,seeds/middle_east_africa_banks.yaml
+bank-of-bahrain-and-kuwait,Bank of Bahrain and Kuwait,commercial,BH,Manama,https://www.bbkonline.com,,,,,active,seeds/middle_east_africa_banks.yaml
+central-bank-of-bahrain,Central Bank of Bahrain,central-bank,BH,Manama,https://www.cbb.bh,,,,,active,seeds/central_banks.yaml
+gulf-international-bank,Gulf International Bank,commercial,BH,Manama,https://www.gib.com,,,,,active,seeds/middle_east_africa_banks.yaml
+ithmaar-bank,Ithmaar Bank,commercial,BH,Manama,https://www.ithmaarbank.com,,,,,active,seeds/middle_east_africa_banks.yaml
+national-bank-of-bahrain,National Bank of Bahrain,commercial,BH,Manama,https://www.nbbonline.com,,,,,active,seeds/middle_east_africa_banks.yaml
+bank-of-the-republic-of-burundi,Bank of the Republic of Burundi,central-bank,BI,Bujumbura,https://www.brb.bi,,,,,active,seeds/central_banks.yaml
+bermuda-monetary-authority,Bermuda Monetary Authority,central-bank,BM,Hamilton,https://www.bma.bm,,,,,active,seeds/central_banks.yaml
+ambd,Autoriti Monetari Brunei Darussalam,central-bank,BN,Bandar Seri Begawan,https://www.ambd.gov.bn,,,,,active,seeds/central_banks.yaml
+banco-mercantil-santa-cruz,Banco Mercantil Santa Cruz,commercial,BO,La Paz,https://www.bmsc.com.bo,,,,,active,seeds/americas_banks.yaml
+banco-nacional-de-bolivia,Banco Nacional de Bolivia,commercial,BO,Sucre,https://www.bnb.com.bo,,,,,active,seeds/americas_banks.yaml
+banco-central-de-bolivia,Central Bank of Bolivia,central-bank,BO,La Paz,https://www.bcb.gob.bo,,,,,active,seeds/central_banks.yaml
+banco-alfa,Banco Alfa,commercial,BR,Sao Paulo,https://www.alfa.com.br,,,,,active,seeds/americas_banks.yaml
+banco-bmg,Banco BMG,commercial,BR,Belo Horizonte,https://www.bancobmg.com.br,,,,,active,seeds/americas_banks.yaml
 bradesco,Banco Bradesco,commercial,BR,Osasco,https://banco.bradesco,,,,,active,seeds/americas_banks.yaml
 banco-central-do-brasil,Banco Central do Brasil,central-bank,BR,Brasilia,https://www.bcb.gov.br,,,,,active,seeds/central_banks.yaml
+banco-da-amazonia,Banco da Amazonia,commercial,BR,Belem,https://www.bancoamazonia.com.br,,,,,active,seeds/americas_banks.yaml
+banco-daycoval,Banco Daycoval,commercial,BR,Sao Paulo,https://www.daycoval.com.br,,,,,active,seeds/americas_banks.yaml
+banco-de-brasilia,Banco de Brasilia (BRB),commercial,BR,Brasilia,https://www.brb.com.br,,,,,active,seeds/americas_banks.yaml
 banco-do-brasil,Banco do Brasil,commercial,BR,Brasilia,https://www.bb.com.br,,,,,active,seeds/global_banks.yaml
+banco-do-nordeste,Banco do Nordeste,commercial,BR,Fortaleza,https://www.bnb.gov.br,,,,,active,seeds/americas_banks.yaml
+banco-original,Banco Original,commercial,BR,Sao Paulo,https://www.original.com.br,,,,,active,seeds/americas_banks.yaml
+banco-pan,Banco Pan,commercial,BR,Sao Paulo,https://www.bancopan.com.br,,,,,active,seeds/americas_banks.yaml
+banco-safra,Banco Safra,commercial,BR,Sao Paulo,https://www.safra.com.br,,,,,active,seeds/americas_banks.yaml
+banestes,Banestes,commercial,BR,Vitoria,https://www.banestes.com.br,,,,,active,seeds/americas_banks.yaml
+banrisul,Banrisul,commercial,BR,Porto Alegre,https://www.banrisul.com.br,,,,,active,seeds/americas_banks.yaml
 btg-pactual,BTG Pactual,investment-bank,BR,Sao Paulo,https://www.btgpactual.com,,,,,active,seeds/investment_banks.yaml
 c6-bank,C6 Bank,neobank,BR,Sao Paulo,https://www.c6bank.com.br,,,,,active,seeds/neobanks.yaml
 caixa-economica-federal,Caixa Economica Federal,commercial,BR,Brasilia,https://www.caixa.gov.br,,,,,active,seeds/americas_banks.yaml
@@ -77,26 +161,59 @@ itau-unibanco,Itau Unibanco,commercial,BR,Sao Paulo,https://www.itau.com.br,,,,,
 neon,Neon,neobank,BR,Sao Paulo,https://neon.com.br,,,,,active,seeds/neobanks.yaml
 nubank,Nubank,neobank,BR,Sao Paulo,https://nubank.com.br,,,,,active,seeds/neobanks.yaml
 picpay,PicPay,neobank,BR,Sao Paulo,https://www.picpay.com,,,,,active,seeds/neobanks.yaml
+santander-brasil,Santander Brasil,commercial,BR,Sao Paulo,https://www.santander.com.br,,,,,active,seeds/americas_banks.yaml
+sicredi,Sicredi,commercial,BR,Porto Alegre,https://www.sicredi.com.br,,,,,active,seeds/americas_banks.yaml
+central-bank-of-bahamas,Central Bank of the Bahamas,central-bank,BS,Nassau,https://www.centralbankbahamas.com,,,,,active,seeds/central_banks.yaml
+royal-monetary-authority-of-bhutan,Royal Monetary Authority of Bhutan,central-bank,BT,Thimphu,https://www.rma.org.bt,,,,,active,seeds/central_banks.yaml
+absa-bank-botswana,Absa Bank Botswana,commercial,BW,Gaborone,https://www.absa.co.bw,,,,,active,seeds/middle_east_africa_banks.yaml
+bank-of-botswana,Bank of Botswana,central-bank,BW,Gaborone,https://www.bankofbotswana.bw,,,,,active,seeds/central_banks.yaml
 fnb-botswana,FNB Botswana,commercial,BW,Gaborone,https://www.fnbbotswana.co.bw,,,,,active,seeds/middle_east_africa_banks.yaml
+stanbic-bank-botswana,Stanbic Bank Botswana,commercial,BW,Gaborone,https://www.stanbicbank.co.bw,,,,,active,seeds/middle_east_africa_banks.yaml
+dabrabyt-bank,Bank Dabrabyt,commercial,BY,Minsk,https://www.dabrabyt.by,,,,,active,seeds/regional_banks.yaml
+belagroprombank,Belagroprombank,commercial,BY,Minsk,https://www.belapb.by,,,,,active,seeds/regional_banks.yaml
 belarusbank,Belarusbank,commercial,BY,Minsk,https://belarusbank.by,,,,,active,seeds/regional_banks.yaml
+bps-sberbank,BPS-Sberbank,commercial,BY,Minsk,https://www.bps-sberbank.by,,,,,active,seeds/regional_banks.yaml
+mtbank,MTBank,commercial,BY,Minsk,https://www.mtbank.by,,,,,active,seeds/regional_banks.yaml
 national-bank-of-belarus,National Bank of the Republic of Belarus,central-bank,BY,Minsk,https://www.nbrb.by/en,,,,,active,seeds/central_banks.yaml
 priorbank,Priorbank,commercial,BY,Minsk,https://www.priorbank.by,,,,,active,seeds/regional_banks.yaml
+central-bank-of-belize,Central Bank of Belize,central-bank,BZ,Belize City,https://www.centralbank.org.bz,,,,,active,seeds/central_banks.yaml
+atb-financial,ATB Financial,commercial,CA,Edmonton,https://www.atb.com,,,,,active,seeds/americas_banks.yaml
 bank-of-canada,Bank of Canada,central-bank,CA,Ottawa,https://www.bankofcanada.ca,,,,,active,seeds/central_banks.yaml
 bmo,Bank of Montreal,commercial,CA,Montreal,https://www.bmo.com,,,,,active,seeds/global_banks.yaml
+canadian-western-bank,Canadian Western Bank,commercial,CA,Edmonton,https://www.cwbank.com,,,,,active,seeds/americas_banks.yaml
 cibc,CIBC,commercial,CA,Toronto,https://www.cibc.com,,,,,active,seeds/americas_banks.yaml
+coast-capital,Coast Capital Savings,commercial,CA,Surrey,https://www.coastcapital.com,,,,,active,seeds/americas_banks.yaml
 desjardins,Desjardins Group,commercial,CA,Levis,https://www.desjardins.com,,,,,active,seeds/americas_banks.yaml
+eq-bank,EQ Bank,neobank,CA,Toronto,https://www.eqbank.ca,,,,,active,seeds/neobanks.yaml
+equitable-bank,Equitable Bank,commercial,CA,Toronto,https://www.equitablebank.ca,,,,,active,seeds/americas_banks.yaml
+haventree-bank,Haventree Bank,commercial,CA,Toronto,https://www.haventreebank.com,,,,,active,seeds/americas_banks.yaml
+home-trust,Home Trust,commercial,CA,Toronto,https://www.hometrust.ca,,,,,active,seeds/americas_banks.yaml
+laurentian-bank,Laurentian Bank,commercial,CA,Montreal,https://www.laurentianbank.ca,,,,,active,seeds/americas_banks.yaml
+manulife-bank,Manulife Bank,commercial,CA,Waterloo,https://www.manulifebank.ca,,,,,active,seeds/americas_banks.yaml
 national-bank-of-canada,National Bank of Canada,commercial,CA,Montreal,https://www.nbc.ca,,,,,active,seeds/americas_banks.yaml
 rbc,Royal Bank of Canada,commercial,CA,Toronto,https://www.rbc.com,,,,,active,seeds/global_banks.yaml
 scotiabank,Scotiabank,commercial,CA,Toronto,https://www.scotiabank.com,,,,,active,seeds/global_banks.yaml
+tangerine-bank,Tangerine Bank,commercial,CA,Toronto,https://www.tangerine.ca,,,,,active,seeds/americas_banks.yaml
 toronto-dominion,Toronto-Dominion Bank,commercial,CA,Toronto,https://www.td.com,,,,,active,seeds/global_banks.yaml
+vancity,Vancity,commercial,CA,Vancouver,https://www.vancity.com,,,,,active,seeds/americas_banks.yaml
+central-bank-of-the-congo,Central Bank of the Congo,central-bank,CD,Kinshasa,https://www.bcc.cd,,,,,active,seeds/central_banks.yaml
+equity-bcdc,Equity BCDC,commercial,CD,Kinshasa,https://www.equitybcdc.com,,,,,active,seeds/middle_east_africa_banks.yaml
+rawbank,Rawbank,commercial,CD,Kinshasa,https://www.rawbank.cd,,,,,active,seeds/middle_east_africa_banks.yaml
+bank-cler,Bank Cler,commercial,CH,Basel,https://www.cler.ch,,,,,active,seeds/europe_banks.yaml
 bis,Bank for International Settlements,supranational,CH,Basel,https://www.bis.org,,,,,active,seeds/supranational_banks.yaml
 jsafra-sarasin,Bank J. Safra Sarasin,private-bank,CH,Basel,https://www.jsafrasarasin.com,,,,,active,seeds/private_banks.yaml
 bank-syz,Bank Syz,private-bank,CH,Geneva,https://www.syzgroup.com,,,,,active,seeds/private_banks.yaml
+bcge,Banque Cantonale de Geneve,commercial,CH,Geneva,https://www.bcge.ch,,,,,active,seeds/europe_banks.yaml
+bcv,Banque Cantonale Vaudoise,commercial,CH,Lausanne,https://www.bcv.ch,,,,,active,seeds/europe_banks.yaml
 banque-heritage,Banque Heritage,private-bank,CH,Geneva,https://www.heritage.ch,,,,,active,seeds/private_banks.yaml
+bekb,Berner Kantonalbank,commercial,CH,Bern,https://www.bekb.ch,,,,,active,seeds/europe_banks.yaml
 bordier,Bordier & Cie,private-bank,CH,Geneva,https://www.bordier.com,,,,,active,seeds/private_banks.yaml
+cembra,Cembra Money Bank,commercial,CH,Zurich,https://www.cembra.ch,,,,,active,seeds/europe_banks.yaml
 edmond-de-rothschild,Edmond de Rothschild,private-bank,CH,Geneva,https://www.edmond-de-rothschild.com,,,,,active,seeds/private_banks.yaml
+efg-international,EFG International,private-bank,CH,Zurich,https://www.efg.com,,,,,active,seeds/private_banks.yaml
 julius-baer,Julius Baer,private-bank,CH,Zurich,https://www.juliusbaer.com,,,,,active,seeds/private_banks.yaml
 lombard-odier,Lombard Odier,private-bank,CH,Geneva,https://www.lombardodier.com,,,,,active,seeds/private_banks.yaml
+lukb,Luzerner Kantonalbank,commercial,CH,Lucerne,https://www.lukb.ch,,,,,active,seeds/europe_banks.yaml
 migros-bank,Migros Bank,commercial,CH,Zurich,https://www.migrosbank.ch,,,,,active,seeds/europe_banks.yaml
 mirabau,Mirabaud,private-bank,CH,Geneva,https://www.mirabaud.com,,,,,active,seeds/private_banks.yaml
 pictet,Pictet,private-bank,CH,Geneva,https://www.pictet.com,,,,,active,seeds/private_banks.yaml
@@ -104,24 +221,41 @@ postfinance,PostFinance,commercial,CH,Bern,https://www.postfinance.ch,,,,,active
 raiffeisen-switzerland,Raiffeisen Switzerland,commercial,CH,St. Gallen,https://www.raiffeisen.ch,,,,,active,seeds/europe_banks.yaml
 reyl,REYL & Cie,private-bank,CH,Geneva,https://www.reyl.com,,,,,active,seeds/private_banks.yaml
 swiss-national-bank,Swiss National Bank,central-bank,CH,Zurich,https://www.snb.ch,,,,,active,seeds/central_banks.yaml
+swissquote,Swissquote,commercial,CH,Gland,https://www.swissquote.com,,,,,active,seeds/europe_banks.yaml
 ubs,UBS,investment-bank,CH,Zurich,https://www.ubs.com/,SIX:UBSG,https://en.wikipedia.org/wiki/UBS,1998,105236,active,awesome_companies
 ubp,Union Bancaire Privee (UBP),private-bank,CH,Geneva,https://www.ubp.com,,,,,active,seeds/private_banks.yaml
+vontobel,Vontobel,private-bank,CH,Zurich,https://www.vontobel.com,,,,,active,seeds/private_banks.yaml
 zkb,Zuercher Kantonalbank,commercial,CH,Zurich,https://www.zkb.ch,,,,,active,seeds/europe_banks.yaml
 african-development-bank,African Development Bank,supranational,CI,Abidjan,https://www.afdb.org,,,,,active,seeds/supranational_banks.yaml
+nsia-banque,NSIA Banque,commercial,CI,Abidjan,https://www.nsiabanque.com,,,,,active,seeds/middle_east_africa_banks.yaml
+societe-generale-cote-divoire,Societe Generale Cote d'Ivoire,commercial,CI,Abidjan,https://www.societegenerale.ci,,,,,active,seeds/middle_east_africa_banks.yaml
+banco-bice,Banco Bice,commercial,CL,Santiago,https://www.bice.cl,,,,,active,seeds/americas_banks.yaml
 banco-central-de-chile,Banco Central de Chile,central-bank,CL,Santiago,https://www.bcentral.cl,,,,,active,seeds/central_banks.yaml
+banco-consorcio,Banco Consorcio,commercial,CL,Santiago,https://www.banoconsorcio.cl,,,,,active,seeds/americas_banks.yaml
 banco-de-chile,Banco de Chile,commercial,CL,Santiago,https://www.bancochile.cl,,,,,active,seeds/americas_banks.yaml
+banco-falabella,Banco Falabella,commercial,CL,Santiago,https://www.bancofalabella.cl,,,,,active,seeds/americas_banks.yaml
+banco-security,Banco Security,commercial,CL,Santiago,https://www.banco-security.cl,,,,,active,seeds/americas_banks.yaml
 banco-estado,BancoEstado,commercial,CL,Santiago,https://www.bancoestado.cl,,,,,active,seeds/americas_banks.yaml
 bci-chile,BCI,commercial,CL,Santiago,https://www.bci.cl,,,,,active,seeds/americas_banks.yaml
+itau-chile,Itau Chile,commercial,CL,Santiago,https://www.itau.cl,,,,,active,seeds/americas_banks.yaml
+santander-chile,Santander Chile,commercial,CL,Santiago,https://www.santander.cl,,,,,active,seeds/americas_banks.yaml
+afriland-first-bank,Afriland First Bank,commercial,CM,Yaounde,https://www.afrilandfirstbank.com,,,,,active,seeds/middle_east_africa_banks.yaml
+beac,Bank of Central African States (BEAC),central-bank,CM,Yaounde,https://www.beac.int,,,,,active,seeds/central_banks.yaml
+societe-generale-cameroun,Societe Generale Cameroun,commercial,CM,Douala,https://www.societegenerale.cm,,,,,active,seeds/middle_east_africa_banks.yaml
 agricultural-bank-of-china,Agricultural Bank of China,commercial,CN,Beijing,https://www.abchina.com,SSE:601288,https://en.wikipedia.org/wiki/Agricultural_Bank_of_China,1951,454176,active,awesome_companies
 aiib,Asian Infrastructure Investment Bank,supranational,CN,Beijing,https://www.aiib.org,,,,,active,seeds/supranational_banks.yaml
+baixin-bank,Baixin Bank,neobank,CN,Beijing,https://www.baixinbank.com,,,,,active,seeds/neobanks.yaml
 bank-of-beijing,Bank of Beijing,commercial,CN,Beijing,http://www.bankofbeijing.com.cn/,SSE:601169,https://en.wikipedia.org/wiki/Bank_of_Beijing,1996,,active,awesome_companies
+bank-of-chengdu,Bank of Chengdu,commercial,CN,Chengdu,https://www.bocd.com.cn,,,,,active,seeds/asia_pacific_banks.yaml
 bank-of-china-ltd,Bank of China Ltd,commercial,CN,Xicheng District,https://www.boc.cn,HKEX:3988;SSE:601988,https://en.wikipedia.org/wiki/Bank_of_China,1912,313746,active,awesome_companies
+bank-of-chongqing,Bank of Chongqing,commercial,CN,Chongqing,https://www.cqcbank.com,,,,,active,seeds/asia_pacific_banks.yaml
 bank-of-communications,Bank of Communications,commercial,CN,Bocom Financial Towers,https://www.bankcomm.com/,SSE:601328,https://en.wikipedia.org/wiki/Bank_of_Communications,1908,87828,active,awesome_companies
 bank-of-hangzhou,Bank of Hangzhou,commercial,CN,Unknown,http://www.hzbank.com.cn,SSE:600926,https://en.wikipedia.org/wiki/Bank_of_Hangzhou,1996,13756,active,awesome_companies
 bank-of-jiangsu,Bank of Jiangsu,commercial,CN,Unknown,http://www.jsbchina.cn,SSE:600919,https://en.wikipedia.org/wiki/Bank_of_Jiangsu,2007,19597,active,awesome_companies
 bank-of-nanjing,Bank of Nanjing,commercial,CN,Nanjing,https://www.njcb.com.cn/,SSE:601009,https://en.wikipedia.org/wiki/Bank_of_Nanjing,1996,16342,active,awesome_companies
 bank-of-ningbo,Bank of Ningbo,commercial,CN,Ningbo,http://www.nbcb.cn,SZSE:002142,https://en.wikipedia.org/wiki/Bank_of_Ningbo,1997,,active,awesome_companies
 bank-of-shanghai,Bank of Shanghai,commercial,CN,Shanghai,http://www.bankofshanghai.com,SSE:601229,https://en.wikipedia.org/wiki/Bank_of_Shanghai,1996,,active,awesome_companies
+bank-of-tianjin,Bank of Tianjin,commercial,CN,Tianjin,https://www.bankoftianjin.com,,,,,active,seeds/asia_pacific_banks.yaml
 china-citic-bank,China Citic Bank,commercial,CN,Beijing,https://www.citicbank.com,SSE:601998,https://en.wikipedia.org/wiki/China_Citic_Bank,1987,59258,active,awesome_companies
 china-construction-bank,China Construction Bank,commercial,CN,Beijing,https://ccb.com,SSE:601939,https://en.wikipedia.org/wiki/China_Construction_Bank,1954,369183,active,awesome_companies
 china-everbright-bank,China Everbright Bank,commercial,CN,Beijing,http://www.cebbank.com.cn/,SSE:601818,https://en.wikipedia.org/wiki/China_Everbright_Bank,1992,,active,awesome_companies
@@ -137,74 +271,160 @@ hua-xia-bank,Hua Xia Bank,commercial,CN,Beijing,https://www.hxb.com.cn,SSE:60001
 huatai-securities,Huatai Securities,investment-bank,CN,Unknown,https://www.htsc.com.cn,SSE:601688,https://en.wikipedia.org/wiki/Huatai_Securities,1991,14372,active,awesome_companies
 industrial-and-commercial-bank-of-china,Industrial and Commercial Bank of China,commercial,CN,Beijing,https://www.icbc-ltd.com,SSE:601398,https://en.wikipedia.org/wiki/Industrial_and_Commercial_Bank_of_China,1984,453048,active,awesome_companies
 industrial-bank,Industrial Bank,commercial,CN,Fuzhou,https://www.cib.com.cn,SSE:601166,https://en.wikipedia.org/wiki/Industrial_Bank_(China),1988,52016,active,awesome_companies
+mybank,MYbank,neobank,CN,Hangzhou,https://www.mybank.cn,,,,,active,seeds/neobanks.yaml
 ndb,New Development Bank,supranational,CN,Shanghai,https://www.ndb.int,,,,,active,seeds/supranational_banks.yaml
 peoples-bank-of-china,People's Bank of China,central-bank,CN,Beijing,https://www.pbc.gov.cn,,,,,active,seeds/central_banks.yaml
 ping-an-bank,Ping An Bank,commercial,CN,Shenzhen,https://bank.pingan.com,SZSE:000001,https://en.wikipedia.org/wiki/Ping_An_Bank,1995,,active,awesome_companies
 postal-savings-bank-of-china,Postal Savings Bank of China,commercial,CN,Xicheng District,http://www.psbc.com/cn/index.html,SSE:601658,https://en.wikipedia.org/wiki/Postal_Savings_Bank_of_China,2007,196779,active,awesome_companies
 shanghai-pudong-development-bank,Shanghai Pudong Development Bank,commercial,CN,Shanghai,http://www.spdb.com.cn,SSE:600000,https://en.wikipedia.org/wiki/Shanghai_Pudong_Development_Bank,1993,,active,awesome_companies
+shengjing-bank,Shengjing Bank,commercial,CN,Shenyang,https://www.shengjingbank.com.cn,,,,,active,seeds/asia_pacific_banks.yaml
 shenwan-hongyuan,Shenwan Hongyuan,investment-bank,CN,Unknown,http://www.swhygh.com/,SZSE:000166,https://en.wikipedia.org/wiki/Shenwan_Hongyuan,1996,11440,active,awesome_companies
+webank,WeBank,neobank,CN,Shenzhen,https://www.webank.com,,,,,active,seeds/neobanks.yaml
+xw-bank,XW Bank,neobank,CN,Chengdu,https://www.xwbank.com,,,,,active,seeds/neobanks.yaml
 zhongtai-securities,Zhongtai Securities,investment-bank,CN,Unknown,http://www.zts.com.cn/,SSE:600918,https://en.wikipedia.org/wiki/Zhongtai_Securities,2001,8771,active,awesome_companies
+banco-agrario,Banco Agrario,commercial,CO,Bogota,https://www.bancoagrario.gov.co,,,,,active,seeds/americas_banks.yaml
+banco-av-villas,Banco AV Villas,commercial,CO,Bogota,https://www.avvillas.com.co,,,,,active,seeds/americas_banks.yaml
+banco-caja-social,Banco Caja Social,commercial,CO,Bogota,https://www.bancocajasocial.com,,,,,active,seeds/americas_banks.yaml
+davivienda,Banco Davivienda,commercial,CO,Bogota,https://www.davivienda.com,,,,,active,seeds/americas_banks.yaml
 banco-de-bogota,Banco de Bogota,commercial,CO,Bogota,https://www.bancodebogota.com,,,,,active,seeds/americas_banks.yaml
+banco-de-la-republica,Banco de la Republica (BanRep),central-bank,CO,Bogota,https://www.banrep.gov.co,,,,,active,seeds/central_banks.yaml
+banco-de-occidente,Banco de Occidente,commercial,CO,Bogota,https://www.bancodeoccidente.com.co,,,,,active,seeds/americas_banks.yaml
 bancolombia,Bancolombia,commercial,CO,Medellin,https://www.bancolombia.com,,,,,active,seeds/americas_banks.yaml
+bbva-colombia,BBVA Colombia,commercial,CO,Bogota,https://www.bbva.com.co,,,,,active,seeds/americas_banks.yaml
 bac-credomatic,BAC Credomatic,commercial,CR,San Jose,https://www.baccredomatic.com,,,,,active,seeds/americas_banks.yaml
+banco-de-costa-rica,Banco de Costa Rica,commercial,CR,San Jose,https://www.bcr.fi.cr,,,,,active,seeds/americas_banks.yaml
+banco-nacional-de-costa-rica,Banco Nacional de Costa Rica,commercial,CR,San Jose,https://www.bncr.fi.cr,,,,,active,seeds/americas_banks.yaml
+banco-central-de-costa-rica,Central Bank of Costa Rica,central-bank,CR,San Jose,https://www.bccr.fi.cr,,,,,active,seeds/central_banks.yaml
+central-bank-of-cuba,Central Bank of Cuba,central-bank,CU,Havana,https://www.bc.gob.cu,,,,,active,seeds/central_banks.yaml
+centrale-bank-curacao-sint-maarten,Centrale Bank van Curacao en Sint Maarten,central-bank,CW,Willemstad,https://www.centralbank.cw,,,,,active,seeds/central_banks.yaml
+astrobank,Astrobank,commercial,CY,Nicosia,https://www.astrobank.com,,,,,active,seeds/europe_banks.yaml
+bank-of-cyprus,Bank of Cyprus,commercial,CY,Nicosia,https://www.bankofcyprus.com,,,,,active,seeds/europe_banks.yaml
 central-bank-of-cyprus,Central Bank of Cyprus,central-bank,CY,Nicosia,https://www.cbc.gov.cy,,,,,active,seeds/central_banks.yaml
+hellenic-bank,Hellenic Bank,commercial,CY,Nicosia,https://www.hellenicbank.com,,,,,active,seeds/europe_banks.yaml
+rcb-bank,RCB Bank,commercial,CY,Limassol,https://www.rcbcy.com,,,,,active,seeds/europe_banks.yaml
 air-bank,Air Bank,commercial,CZ,Prague,https://www.airbank.cz,,,,,active,seeds/europe_banks.yaml
+bank-creditas,Bank Creditas,commercial,CZ,Prague,https://www.creditas.cz,,,,,active,seeds/europe_banks.yaml
+ceska-exportni-banka,Ceska exportni banka,commercial,CZ,Prague,https://www.ceb.cz,,,,,active,seeds/europe_banks.yaml
 ceska-sporitelna,Ceska sporitelna,commercial,CZ,Prague,https://www.csas.cz,,,,,active,seeds/europe_banks.yaml
 csob,CSOB,commercial,CZ,Prague,https://www.csob.cz,,,,,active,seeds/europe_banks.yaml
 czech-national-bank,Czech National Bank,central-bank,CZ,Prague,https://www.cnb.cz,,,,,active,seeds/central_banks.yaml
 fio-banka,Fio banka,commercial,CZ,Prague,https://www.fio.cz,,,,,active,seeds/europe_banks.yaml
 komercni-banka,Komercni banka,commercial,CZ,Prague,https://www.kb.cz,,,,,active,seeds/europe_banks.yaml
 moneta-money-bank,Moneta Money Bank,commercial,CZ,Prague,https://www.moneta.cz,,,,,active,seeds/europe_banks.yaml
+ppf-banka,PPF banka,commercial,CZ,Prague,https://www.ppfbanka.cz,,,,,active,seeds/europe_banks.yaml
+raiffeisenbank-cz,Raiffeisenbank Czech Republic,commercial,CZ,Prague,https://www.rb.cz,,,,,active,seeds/europe_banks.yaml
+trinity-bank,Trinity Bank,commercial,CZ,Prague,https://www.trinitybank.cz,,,,,active,seeds/europe_banks.yaml
+unicredit-bank-cz,UniCredit Bank Czech Republic,commercial,CZ,Prague,https://www.unicreditbank.cz,,,,,active,seeds/europe_banks.yaml
 bayernlb,BayernLB,commercial,DE,Munich,https://www.bayernlb.de,,,,,active,seeds/europe_banks.yaml
 berenberg,Berenberg Bank,private-bank,DE,Hamburg,https://www.berenberg.de,,,,,active,seeds/private_banks.yaml
 bundesbank,Bundesbank,central-bank,DE,Frankfurt,https://www.bundesbank.de/en,,,,,active,seeds/central_banks.yaml
 c24-bank,C24 Bank,neobank,DE,Frankfurt,https://www.c24.de,,,,,active,seeds/neobanks.yaml
+comdirect,Comdirect,commercial,DE,Quickborn,https://www.comdirect.de,,,,,active,seeds/europe_banks.yaml
 commerzbank,Commerzbank,commercial,DE,Frankfurt,https://www.commerzbank.de,,,,,active,seeds/global_banks.yaml
+consorsbank,Consorsbank,commercial,DE,Nuremberg,https://www.consorsbank.de,,,,,active,seeds/europe_banks.yaml
+dekabank,DekaBank,commercial,DE,Frankfurt,https://www.dekabank.de,,,,,active,seeds/europe_banks.yaml
+apobank,Deutsche Apotheker- und Aerztebank (apoBank),commercial,DE,Duesseldorf,https://www.apobank.de,,,,,active,seeds/europe_banks.yaml
 deutsche-bank,Deutsche Bank,commercial,DE,Frankfurt,https://www.db.com,,,,,active,seeds/global_banks.yaml
+dkb,Deutsche Kreditbank (DKB),commercial,DE,Berlin,https://www.dkb.de,,,,,active,seeds/europe_banks.yaml
 dz-bank,DZ Bank,commercial,DE,Frankfurt,https://www.dzbank.com,,,,,active,seeds/europe_banks.yaml
+hcob,Hamburg Commercial Bank,commercial,DE,Hamburg,https://www.hcob-bank.com,,,,,active,seeds/europe_banks.yaml
 helaba,Helaba,commercial,DE,Frankfurt,https://www.helaba.de,,,,,active,seeds/europe_banks.yaml
+hypo-vereinsbank,HypoVereinsbank,commercial,DE,Munich,https://www.hypovereinsbank.de,,,,,active,seeds/europe_banks.yaml
+ing-diba,ING-DiBa,commercial,DE,Frankfurt,https://www.ing.de,,,,,active,seeds/europe_banks.yaml
 kfw,KfW,commercial,DE,Frankfurt,https://www.kfw.de,,,,,active,seeds/europe_banks.yaml
 lbbw,LBBW,commercial,DE,Stuttgart,https://www.lbbw.de,,,,,active,seeds/europe_banks.yaml
 n26,N26,neobank,DE,Berlin,https://n26.com,,,,,active,seeds/neobanks.yaml
 nordlb,NORD/LB,commercial,DE,Hanover,https://www.nordlb.de,,,,,active,seeds/europe_banks.yaml
+oldenburgische-landesbank,Oldenburgische Landesbank,commercial,DE,Oldenburg,https://www.olb.de,,,,,active,seeds/europe_banks.yaml
+postbank-germany,Postbank Germany,commercial,DE,Bonn,https://www.postbank.de,,,,,active,seeds/europe_banks.yaml
+targobank,Targobank,commercial,DE,Duesseldorf,https://www.targobank.de,,,,,active,seeds/europe_banks.yaml
 trade-republic,Trade Republic Bank,neobank,DE,Berlin,https://traderepublic.com,,,,,active,seeds/neobanks.yaml
 vivid-money,Vivid Money,neobank,DE,Berlin,https://vivid.money,,,,,active,seeds/neobanks.yaml
+central-bank-of-djibouti,Central Bank of Djibouti,central-bank,DJ,Djibouti,https://www.banque-centrale.dj,,,,,active,seeds/central_banks.yaml
+arbejdernes-landsbank,Arbejdernes Landsbank,commercial,DK,Copenhagen,https://www.al-bank.dk,,,,,active,seeds/europe_banks.yaml
 danmarks-nationalbank,Danmarks Nationalbank,central-bank,DK,Copenhagen,https://www.nationalbanken.dk,,,,,active,seeds/central_banks.yaml
 danske-bank,Danske Bank,commercial,DK,Copenhagen,https://danskebank.com,,,,,active,seeds/europe_banks.yaml
+jyske-bank,Jyske Bank,commercial,DK,Silkeborg,https://www.jyskebank.dk,,,,,active,seeds/europe_banks.yaml
 lunar,Lunar,neobank,DK,Aarhus,https://www.lunar.app,,,,,active,seeds/neobanks.yaml
+nykredit,Nykredit,commercial,DK,Copenhagen,https://www.nykredit.dk,,,,,active,seeds/europe_banks.yaml
+ringkjobbing-landbobank,Ringkjobing Landbobank,commercial,DK,Ringkobing,https://www.landbobanken.dk,,,,,active,seeds/europe_banks.yaml
+saxo-bank,Saxo Bank,commercial,DK,Copenhagen,https://www.home.saxo,,,,,active,seeds/europe_banks.yaml
+spar-nord,Spar Nord,commercial,DK,Aalborg,https://www.sparnord.dk,,,,,active,seeds/europe_banks.yaml
+sydbank,Sydbank,commercial,DK,Kolding,https://www.sydbank.dk,,,,,active,seeds/europe_banks.yaml
 banco-bhd,Banco BHD,commercial,DO,Santo Domingo,https://www.bhd.com.do,,,,,active,seeds/americas_banks.yaml
 banco-popular-dominicano,Banco Popular Dominicano,commercial,DO,Santo Domingo,https://www.popularenlinea.com,,,,,active,seeds/americas_banks.yaml
+banreservas,Banreservas,commercial,DO,Santo Domingo,https://www.banreservas.com,,,,,active,seeds/americas_banks.yaml
+banco-central-de-la-republica-dominicana,Central Bank of the Dominican Republic,central-bank,DO,Santo Domingo,https://www.bancentral.gov.do,,,,,active,seeds/central_banks.yaml
+bank-of-algeria,Bank of Algeria,central-bank,DZ,Algiers,https://www.bank-of-algeria.dz,,,,,active,seeds/central_banks.yaml
+banque-nationale-algerie,Banque Nationale d'Algerie,commercial,DZ,Algiers,https://www.bna.dz,,,,,active,seeds/middle_east_africa_banks.yaml
+credit-populaire-algerie,Credit Populaire d'Algerie,commercial,DZ,Algiers,https://www.cpa-bank.dz,,,,,active,seeds/middle_east_africa_banks.yaml
+banco-del-pacifico,Banco del Pacifico,commercial,EC,Guayaquil,https://www.bancodelpacifico.com,,,,,active,seeds/americas_banks.yaml
 banco-guayaquil,Banco Guayaquil,commercial,EC,Guayaquil,https://www.bancoguayaquil.com,,,,,active,seeds/americas_banks.yaml
 banco-pichincha,Banco Pichincha,commercial,EC,Quito,https://www.pichincha.com,,,,,active,seeds/americas_banks.yaml
+banco-central-del-ecuador,Central Bank of Ecuador,central-bank,EC,Quito,https://www.bce.fin.ec,,,,,active,seeds/central_banks.yaml
+produbanco,Produbanco,commercial,EC,Quito,https://www.produbanco.com,,,,,active,seeds/americas_banks.yaml
+coop-pank,Coop Pank,commercial,EE,Tallinn,https://www.cooppank.ee,,,,,active,seeds/europe_banks.yaml
 eesti-pank,Eesti Pank,central-bank,EE,Tallinn,https://www.eestipank.ee/en,,,,,active,seeds/central_banks.yaml
+lhv-pank,LHV Pank,commercial,EE,Tallinn,https://www.lhv.ee,,,,,active,seeds/europe_banks.yaml
+bank-of-alexandria,Bank of Alexandria,commercial,EG,Alexandria,https://www.alexbank.com,,,,,active,seeds/middle_east_africa_banks.yaml
+banque-du-caire,Banque du Caire,commercial,EG,Cairo,https://www.banqueducaire.com,,,,,active,seeds/middle_east_africa_banks.yaml
 banque-misr,Banque Misr,commercial,EG,Cairo,https://www.banquemisr.com,,,,,active,seeds/middle_east_africa_banks.yaml
 central-bank-of-egypt,Central Bank of Egypt,central-bank,EG,Cairo,https://www.cbe.org.eg,,,,,active,seeds/central_banks.yaml
 cib-egypt,Commercial International Bank (CIB),commercial,EG,Cairo,https://www.cibeg.com,,,,,active,seeds/middle_east_africa_banks.yaml
+credit-agricole-egypt,Credit Agricole Egypt,commercial,EG,Cairo,https://www.ca-egypt.com,,,,,active,seeds/middle_east_africa_banks.yaml
+faisal-islamic-bank-egypt,Faisal Islamic Bank of Egypt,commercial,EG,Cairo,https://www.faisalbank.com.eg,,,,,active,seeds/middle_east_africa_banks.yaml
+housing-and-development-bank,Housing and Development Bank,commercial,EG,Cairo,https://www.hdb-egy.com,,,,,active,seeds/middle_east_africa_banks.yaml
 national-bank-of-egypt,National Bank of Egypt,commercial,EG,Cairo,https://www.nbe.com.eg,,,,,active,seeds/middle_east_africa_banks.yaml
+qnb-alahli,QNB Alahli,commercial,EG,Cairo,https://www.qnbalahli.com,,,,,active,seeds/middle_east_africa_banks.yaml
 abanca,Abanca,commercial,ES,A Coruna,https://www.abanca.com,,,,,active,seeds/europe_banks.yaml
 alantra,Alantra,investment-bank,ES,Madrid,https://www.alantra.com,,,,,active,seeds/investment_banks.yaml
+banca-march,Banca March,commercial,ES,Palma,https://www.bancamarch.es,,,,,active,seeds/europe_banks.yaml
 banco-de-espana,Banco de Espana,central-bank,ES,Madrid,https://www.bde.es/en,,,,,active,seeds/central_banks.yaml
 banco-sabadell,Banco Sabadell,commercial,ES,Alicante,https://www.bancsabadell.com,,,,,active,seeds/europe_banks.yaml
 bankinter,Bankinter,commercial,ES,Madrid,https://www.bankinter.com,,,,,active,seeds/europe_banks.yaml
 bbva,BBVA,commercial,ES,Bilbao,https://www.bbva.com,,,,,active,seeds/global_banks.yaml
 caixabank,CaixaBank,commercial,ES,Valencia,https://www.caixabank.com,,,,,active,seeds/europe_banks.yaml
+caja-rural-de-navarra,Caja Rural de Navarra,commercial,ES,Pamplona,https://www.ruralnavarra.com,,,,,active,seeds/europe_banks.yaml
+cajamar,Cajamar Caja Rural,commercial,ES,Almeria,https://www.cajamar.es,,,,,active,seeds/europe_banks.yaml
+evo-banco,EVO Banco,commercial,ES,Madrid,https://www.evobanco.com,,,,,active,seeds/europe_banks.yaml
+ibercaja,Ibercaja Banco,commercial,ES,Zaragoza,https://www.ibercaja.es,,,,,active,seeds/europe_banks.yaml
 imagin,imagin,neobank,ES,Barcelona,https://www.imagin.com,,,,,active,seeds/neobanks.yaml
 kutxabank,Kutxabank,commercial,ES,Bilbao,https://www.kutxabank.es,,,,,active,seeds/europe_banks.yaml
+myinvestor,MyInvestor,neobank,ES,Madrid,https://myinvestor.es,,,,,active,seeds/neobanks.yaml
 openbank,Openbank,neobank,ES,Madrid,https://www.openbank.es,,,,,active,seeds/neobanks.yaml
 santander,Santander,commercial,ES,Santander,https://www.santander.com/en/home,,https://en.wikipedia.org/wiki/Santander_Group,1857,206753,active,awesome_companies
 unicaja,Unicaja,commercial,ES,Malaga,https://www.unicaja.es,,,,,active,seeds/europe_banks.yaml
+wizink-bank,WiZink Bank,commercial,ES,Madrid,https://www.wizink.es,,,,,active,seeds/europe_banks.yaml
+awash-bank,Awash Bank,commercial,ET,Addis Ababa,https://www.awashbank.com,,,,,active,seeds/middle_east_africa_banks.yaml
+commercial-bank-of-ethiopia,Commercial Bank of Ethiopia,commercial,ET,Addis Ababa,https://www.combanketh.et,,,,,active,seeds/middle_east_africa_banks.yaml
+national-bank-of-ethiopia,National Bank of Ethiopia,central-bank,ET,Addis Ababa,https://nbe.gov.et,,,,,active,seeds/central_banks.yaml
+aktia,Aktia Bank,commercial,FI,Helsinki,https://www.aktia.fi,,,,,active,seeds/europe_banks.yaml
 nordea,Nordea,commercial,FI,Helsinki,https://www.nordea.com,,,,,active,seeds/europe_banks.yaml
+oma-saastopankki,Oma Saastopankki,commercial,FI,Seinajoki,https://www.omasp.fi,,,,,active,seeds/europe_banks.yaml
 op-financial-group,OP Financial Group,commercial,FI,Helsinki,https://www.op.fi,,,,,active,seeds/europe_banks.yaml
+pop-pankki,POP Pankki,commercial,FI,Helsinki,https://www.poppankki.fi,,,,,active,seeds/europe_banks.yaml
+s-pankki,S-Pankki,commercial,FI,Helsinki,https://www.s-pankki.fi,,,,,active,seeds/europe_banks.yaml
+saastopankki,Saastopankki,commercial,FI,Helsinki,https://www.saastopankki.fi,,,,,active,seeds/europe_banks.yaml
 suomen-pankki,Suomen Pankki,central-bank,FI,Helsinki,https://www.suomenpankki.fi/en,,,,,active,seeds/central_banks.yaml
+reserve-bank-of-fiji,Reserve Bank of Fiji,central-bank,FJ,Suva,https://www.rbf.gov.fj,,,,,active,seeds/central_banks.yaml
 banque-de-france,Banque de France,central-bank,FR,Paris,https://www.banque-france.fr/en,,,,,active,seeds/central_banks.yaml
+banque-populaire,Banque Populaire,commercial,FR,Paris,https://www.banquepopulaire.fr,,,,,active,seeds/europe_banks.yaml
 bnp-paribas,BNP Paribas,commercial,FR,Paris,https://mabanque.bnpparibas/,,https://en.wikipedia.org/wiki/BNP_Paribas,1848,180000,active,awesome_companies
 boursobank,BoursoBank,neobank,FR,Boulogne-Billancourt,https://www.boursobank.com,,,,,active,seeds/neobanks.yaml
 bpce,BPCE,commercial,FR,Paris,https://www.bpce.fr,,,,,active,seeds/europe_banks.yaml
+bpifrance,Bpifrance,commercial,FR,Paris,https://www.bpifrance.fr,,,,,active,seeds/europe_banks.yaml
+caisse-depargne,Caisse d'Epargne,commercial,FR,Paris,https://www.caisse-epargne.fr,,,,,active,seeds/europe_banks.yaml
+caisse-des-depots,Caisse des Depots,commercial,FR,Paris,https://www.caissedesdepots.fr,,,,,active,seeds/europe_banks.yaml
+cic,CIC,commercial,FR,Paris,https://www.cic.fr,,,,,active,seeds/europe_banks.yaml
 credit-agricole,Credit Agricole,commercial,FR,Paris,https://www.credit-agricole.com,,,,,active,seeds/global_banks.yaml
+credit-cooperatif,Credit Cooperatif,commercial,FR,Paris,https://www.credit-cooperatif.coop,,,,,active,seeds/europe_banks.yaml
 credit-mutuel,Credit Mutuel,commercial,FR,Paris,https://www.creditmutuel.fr,,,,,active,seeds/europe_banks.yaml
 fortuneo,Fortuneo,neobank,FR,Brest,https://www.fortuneo.fr,,,,,active,seeds/neobanks.yaml
+hello-bank,Hello bank!,neobank,FR,Paris,https://www.hellobank.fr,,,,,active,seeds/neobanks.yaml
 la-banque-postale,La Banque Postale,commercial,FR,Paris,https://www.labanquepostale.fr,,,,,active,seeds/europe_banks.yaml
+nickel,Nickel,neobank,FR,Paris,https://nickel.eu,,,,,active,seeds/neobanks.yaml
 oddo-bhf,ODDO BHF,investment-bank,FR,Paris,https://www.oddo-bhf.com,,,,,active,seeds/investment_banks.yaml
+qonto,Qonto,neobank,FR,Paris,https://qonto.com,,,,,active,seeds/neobanks.yaml
 rothschild-and-co,Rothschild & Co,investment-bank,FR,Paris,https://www.rothschildandco.com,,,,,active,seeds/investment_banks.yaml
 societe-generale,Societe Generale,commercial,FR,Paris,https://www.societegenerale.com,,,,,active,seeds/global_banks.yaml
 3i,3i,investment-bank,GB,London,https://www.3i.com/,LSE:III,https://en.wikipedia.org/wiki/3i,1945,250,active,awesome_companies
@@ -213,14 +433,18 @@ allica,Allica Bank,neobank,GB,London,https://www.allica.bank,,,,,active,seeds/ne
 arbuthnot-latham,Arbuthnot Latham,private-bank,GB,London,https://www.arbuthnotlatham.co.uk,,,,,active,seeds/private_banks.yaml
 atom-bank,Atom Bank,neobank,GB,Durham,https://www.atombank.co.uk,,,,,active,seeds/neobanks.yaml
 bank-of-england,Bank of England,central-bank,GB,London,https://www.bankofengland.co.uk,,,,,active,seeds/central_banks.yaml
+bank-of-scotland,Bank of Scotland,commercial,GB,Edinburgh,https://www.bankofscotland.co.uk,,,,,active,seeds/europe_banks.yaml
 barclays,Barclays,commercial,GB,One Churchill Place,https://home.barclays/,NYSE:BARC,https://en.wikipedia.org/wiki/Barclays,1690,100000,active,awesome_companies
 brown-shipley,Brown Shipley,private-bank,GB,London,https://www.brownshipley.com,,,,,active,seeds/private_banks.yaml
 c-hoare,C. Hoare & Co,private-bank,GB,London,https://www.hoaresbank.co.uk,,,,,active,seeds/private_banks.yaml
+cambridge-and-counties-bank,Cambridge & Counties Bank,commercial,GB,Leicester,https://www.ccbank.co.uk,,,,,active,seeds/europe_banks.yaml
 chase-uk,Chase UK,neobank,GB,London,https://www.chase.co.uk,,,,,active,seeds/neobanks.yaml
+close-brothers,Close Brothers Group,commercial,GB,London,https://www.closebrothers.com,,,,,active,seeds/europe_banks.yaml
 coutts,Coutts,private-bank,GB,London,https://www.coutts.com,,,,,active,seeds/private_banks.yaml
 cynergy-bank,Cynergy Bank,neobank,GB,London,https://www.cynergybank.co.uk,,,,,active,seeds/neobanks.yaml
 ebrd,European Bank for Reconstruction and Development,supranational,GB,London,https://www.ebrd.com/home,,,,,active,seeds/supranational_banks.yaml
 hampden-and-co,Hampden & Co,private-bank,GB,Edinburgh,https://www.hampdenandco.com,,,,,active,seeds/private_banks.yaml
+handelsbanken-uk,Handelsbanken UK,commercial,GB,London,https://www.handelsbanken.co.uk,,,,,active,seeds/europe_banks.yaml
 hsbc,HSBC Holdings,commercial,GB,London,https://www.hsbc.com,,,,,active,seeds/global_banks.yaml
 icg,ICG,investment-bank,GB,London,https://www.icgam.com/,LSE:ICG,https://en.wikipedia.org/wiki/ICG_plc,1989,,active,awesome_companies
 ig-group,IG Group,investment-bank,GB,London,https://www.ig.com,LSE:IGG,https://en.wikipedia.org/wiki/IG_Group,1974,2354,active,awesome_companies
@@ -235,11 +459,16 @@ oaknorth,OakNorth Bank,neobank,GB,London,https://oaknorth.com,,,,,active,seeds/n
 recognise-bank,Recognise Bank,neobank,GB,London,https://www.recognisebank.co.uk,,,,,active,seeds/neobanks.yaml
 redwood-bank,Redwood Bank,neobank,GB,Stevenage,https://www.redwoodbank.co.uk,,,,,active,seeds/neobanks.yaml
 revolut,Revolut,neobank,GB,London,https://www.revolut.com,,,,,active,seeds/neobanks.yaml
+royal-bank-of-scotland,Royal Bank of Scotland,commercial,GB,Edinburgh,https://www.rbs.co.uk,,,,,active,seeds/europe_banks.yaml
+santander-uk,Santander UK,commercial,GB,London,https://www.santander.co.uk,,,,,active,seeds/europe_banks.yaml
+shawbrook-bank,Shawbrook Bank,commercial,GB,London,https://www.shawbrook.co.uk,,,,,active,seeds/europe_banks.yaml
 st-jamess-place,St. James's Place,investment-bank,GB,Cirencester,http://www1.sjp.co.uk,LSE:STJ,https://en.wikipedia.org/wiki/St._James's_Place_plc,1991,,active,awesome_companies
 standard-chartered,Standard Chartered,commercial,GB,London,https://www.sc.com,LSE:STAN,https://en.wikipedia.org/wiki/Standard_Chartered,1853,83000,active,awesome_companies
 starling,Starling Bank,neobank,GB,London,https://www.starlingbank.com,,,,,active,seeds/neobanks.yaml
 co-operative-bank,The Co-operative Bank,commercial,GB,Manchester,https://www.co-operativebank.co.uk,,,,,active,seeds/europe_banks.yaml
+triodos-bank-uk,Triodos Bank UK,commercial,GB,Bristol,https://www.triodos.co.uk,,,,,active,seeds/europe_banks.yaml
 tsb-bank,TSB Bank,commercial,GB,Edinburgh,https://www.tsb.co.uk,,,,,active,seeds/europe_banks.yaml
+ulster-bank,Ulster Bank,commercial,GB,Belfast,https://www.ulsterbank.co.uk,,,,,active,seeds/europe_banks.yaml
 virgin-money,Virgin Money UK,commercial,GB,Newcastle upon Tyne,https://www.virginmoney.com,,,,,active,seeds/europe_banks.yaml
 weatherbys,Weatherbys Bank,private-bank,GB,Wellingborough,https://www.weatherbys.bank,,,,,active,seeds/private_banks.yaml
 zopa-bank,Zopa Bank,neobank,GB,London,https://www.zopa.com,,,,,active,seeds/neobanks.yaml
@@ -251,133 +480,288 @@ lion-finance-group,Lion Finance Group,commercial,GE,Tbilisi,https://lionfinanceg
 national-bank-of-georgia,National Bank of Georgia,central-bank,GE,Tbilisi,https://www.nbg.gov.ge/en,,,,,active,seeds/central_banks.yaml
 tbc-bank,TBC Bank,commercial,GE,Tbilisi,https://www.tbcbank.ge,,,,,active,seeds/regional_banks.yaml
 terabank,TeraBank,commercial,GE,Tbilisi,https://www.terabank.ge,,,,,active,seeds/regional_banks.yaml
+bank-of-ghana,Bank of Ghana,central-bank,GH,Accra,https://www.bog.gov.gh,,,,,active,seeds/central_banks.yaml
+calbank,CalBank,commercial,GH,Accra,https://www.calbank.net,,,,,active,seeds/middle_east_africa_banks.yaml
+ecobank-ghana,Ecobank Ghana,commercial,GH,Accra,https://www.ecobank.com/gh,,,,,active,seeds/middle_east_africa_banks.yaml
+fidelity-bank-ghana,Fidelity Bank Ghana,commercial,GH,Accra,https://www.fidelitybank.com.gh,,,,,active,seeds/middle_east_africa_banks.yaml
+gcb-bank,GCB Bank,commercial,GH,Accra,https://www.gcbbank.com.gh,,,,,active,seeds/middle_east_africa_banks.yaml
+stanbic-bank-ghana,Stanbic Bank Ghana,commercial,GH,Accra,https://www.stanbicbank.com.gh,,,,,active,seeds/middle_east_africa_banks.yaml
+central-bank-of-the-gambia,Central Bank of The Gambia,central-bank,GM,Banjul,https://www.cbg.gm,,,,,active,seeds/central_banks.yaml
+central-bank-of-guinea,Central Bank of the Republic of Guinea,central-bank,GN,Conakry,https://www.bcrg.gov.gn,,,,,active,seeds/central_banks.yaml
 alpha-bank,Alpha Bank,commercial,GR,Athens,https://www.alpha.gr,,,,,active,seeds/regional_banks.yaml
+attica-bank,Attica Bank,commercial,GR,Athens,https://www.atticabank.gr,,,,,active,seeds/regional_banks.yaml
 bank-of-greece,Bank of Greece,central-bank,GR,Athens,https://www.bankofgreece.gr,,,,,active,seeds/central_banks.yaml
 eurobank,Eurobank,commercial,GR,Athens,https://www.eurobank.gr,,,,,active,seeds/regional_banks.yaml
 national-bank-of-greece,National Bank of Greece,commercial,GR,Athens,https://www.nbg.gr,,,,,active,seeds/regional_banks.yaml
+optima-bank-greece,Optima Bank Greece,commercial,GR,Athens,https://www.optima.gr,,,,,active,seeds/regional_banks.yaml
+pancreta-bank,Pancreta Bank,commercial,GR,Heraklion,https://www.pancretabank.gr,,,,,active,seeds/regional_banks.yaml
 piraeus-bank,Piraeus Bank,commercial,GR,Athens,https://www.piraeusbank.gr,,,,,active,seeds/regional_banks.yaml
 banco-industrial,Banco Industrial,commercial,GT,Guatemala City,https://www.bi.com.gt,,,,,active,seeds/americas_banks.yaml
+banco-de-guatemala,Bank of Guatemala,central-bank,GT,Guatemala City,https://www.banguat.gob.gt,,,,,active,seeds/central_banks.yaml
+banrural,Banrural,commercial,GT,Guatemala City,https://www.banrural.com.gt,,,,,active,seeds/americas_banks.yaml
+bank-of-guyana,Bank of Guyana,central-bank,GY,Georgetown,https://www.bankofguyana.org.gy,,,,,active,seeds/central_banks.yaml
 bank-of-east-asia,Bank of East Asia,commercial,HK,Hong Kong,https://www.hkbea.com,,,,,active,seeds/asia_pacific_banks.yaml
 boc-hong-kong-holdings-ltd,BOC Hong Kong (Holdings) Ltd,commercial,HK,Hong Kong,https://www.bochk.com,HKEX:2388,https://en.wikipedia.org/wiki/Bank_of_China_(Hong_Kong),2001,15585,active,awesome_companies
+dah-sing-bank,Dah Sing Bank,commercial,HK,Hong Kong,https://www.dahsing.com,,,,,active,seeds/asia_pacific_banks.yaml
 hang-seng-bank,Hang Seng Bank,commercial,HK,Hong Kong,https://www.hangseng.com,,,,,active,seeds/asia_pacific_banks.yaml
 hkma,Hong Kong Monetary Authority,central-bank,HK,Hong Kong,https://www.hkma.gov.hk,,,,,active,seeds/central_banks.yaml
+hsbc-hong-kong,HSBC Hong Kong,commercial,HK,Hong Kong,https://www.hsbc.com.hk,,,,,active,seeds/asia_pacific_banks.yaml
 mox-bank,Mox Bank,neobank,HK,Hong Kong,https://mox.com,,,,,active,seeds/neobanks.yaml
+shanghai-commercial-bank,Shanghai Commercial Bank,commercial,HK,Hong Kong,https://www.shacombank.com.hk,,,,,active,seeds/asia_pacific_banks.yaml
+standard-chartered-hong-kong,Standard Chartered Hong Kong,commercial,HK,Hong Kong,https://www.sc.com/hk/,,,,,active,seeds/asia_pacific_banks.yaml
 welab-bank,WeLab Bank,neobank,HK,Hong Kong,https://www.welab.bank,,,,,active,seeds/neobanks.yaml
 za-bank,ZA Bank,neobank,HK,Hong Kong,https://www.zabank.com,,,,,active,seeds/neobanks.yaml
+banco-atlantida,Banco Atlantida,commercial,HN,Tegucigalpa,https://www.bancoatlantida.com,,,,,active,seeds/americas_banks.yaml
+banco-central-de-honduras,Central Bank of Honduras,central-bank,HN,Tegucigalpa,https://www.bch.hn,,,,,active,seeds/central_banks.yaml
+croatia-banka,Croatia banka,commercial,HR,Zagreb,https://www.croatia-banka.hr,,,,,active,seeds/regional_banks.yaml
 hnb,Croatian National Bank,central-bank,HR,Zagreb,https://www.hnb.hr,,,,,active,seeds/central_banks.yaml
 erste-bank-croatia,Erste Bank Croatia,commercial,HR,Zagreb,https://www.erstebank.hr,,,,,active,seeds/regional_banks.yaml
+hpb,Hrvatska postanska banka (HPB),commercial,HR,Zagreb,https://www.hpb.hr,,,,,active,seeds/regional_banks.yaml
+istarska-kreditna-banka,Istarska kreditna banka,commercial,HR,Pazin,https://www.ikb.hr,,,,,active,seeds/regional_banks.yaml
+kentbank,KentBank,commercial,HR,Zagreb,https://www.kentbank.hr,,,,,active,seeds/regional_banks.yaml
 otp-banka-hrvatska,OTP banka Hrvatska,commercial,HR,Split,https://www.otpbanka.hr,,,,,active,seeds/regional_banks.yaml
 pbz,Privredna banka Zagreb,commercial,HR,Zagreb,https://www.pbz.hr,,,,,active,seeds/regional_banks.yaml
+raiffeisenbank-croatia,Raiffeisenbank Austria,commercial,HR,Zagreb,https://www.rba.hr,,,,,active,seeds/regional_banks.yaml
 zaba,Zagrebacka banka,commercial,HR,Zagreb,https://www.zaba.hr,,,,,active,seeds/regional_banks.yaml
+banque-de-la-republique-d-haiti,Bank of the Republic of Haiti,central-bank,HT,Port-au-Prince,https://www.brh.ht,,,,,active,seeds/central_banks.yaml
 cib-bank,CIB Bank,commercial,HU,Budapest,https://www.cib.hu,,,,,active,seeds/europe_banks.yaml
 erste-bank-hungary,Erste Bank Hungary,commercial,HU,Budapest,https://www.erstebank.hu,,,,,active,seeds/europe_banks.yaml
+eximbank-hungary,Eximbank Hungary,commercial,HU,Budapest,https://www.eximbank.hu,,,,,active,seeds/europe_banks.yaml
+granit-bank,Granit Bank,commercial,HU,Budapest,https://www.granitbank.hu,,,,,active,seeds/europe_banks.yaml
+mfb-hungary,Hungarian Development Bank (MFB),commercial,HU,Budapest,https://www.mfb.hu,,,,,active,seeds/europe_banks.yaml
 hungarian-national-bank,Hungarian National Bank (MNB),central-bank,HU,Budapest,https://www.mnb.hu/en,,,,,active,seeds/central_banks.yaml
 kh-bank,K&H Bank,commercial,HU,Budapest,https://www.kh.hu,,,,,active,seeds/europe_banks.yaml
+magnet-hungarian-bank,MagNet Hungarian Community Bank,commercial,HU,Budapest,https://www.magnetbank.hu,,,,,active,seeds/europe_banks.yaml
 mbh-bank,MBH Bank,commercial,HU,Budapest,https://www.mbhbank.hu,,,,,active,seeds/europe_banks.yaml
 otp-bank,OTP Bank,commercial,HU,Budapest,https://www.otpbank.hu,,,,,active,seeds/europe_banks.yaml
 raiffeisen-bank-hungary,Raiffeisen Bank Hungary,commercial,HU,Budapest,https://www.raiffeisen.hu,,,,,active,seeds/europe_banks.yaml
+unicredit-bank-hungary,UniCredit Bank Hungary,commercial,HU,Budapest,https://www.unicreditbank.hu,,,,,active,seeds/europe_banks.yaml
+bank-bjb,Bank BJB,commercial,ID,Bandung,https://www.bankbjb.co.id,,,,,active,seeds/asia_pacific_banks.yaml
 bca,Bank Central Asia (BCA),commercial,ID,Jakarta,https://www.bca.co.id,,,,,active,seeds/asia_pacific_banks.yaml
 danamon,Bank Danamon,commercial,ID,Jakarta,https://www.danamon.co.id,,,,,active,seeds/asia_pacific_banks.yaml
+bank-dki,Bank DKI,commercial,ID,Jakarta,https://www.bankdki.co.id,,,,,active,seeds/asia_pacific_banks.yaml
 bank-indonesia,Bank Indonesia,central-bank,ID,Jakarta,https://www.bi.go.id,,,,,active,seeds/central_banks.yaml
 bank-jago,Bank Jago,neobank,ID,Jakarta,https://www.jago.com,,,,,active,seeds/neobanks.yaml
+bank-mandiri,Bank Mandiri,commercial,ID,Jakarta,https://www.bankmandiri.co.id,,,,,active,seeds/asia_pacific_banks.yaml
+bank-mega,Bank Mega,commercial,ID,Jakarta,https://www.bankmega.com,,,,,active,seeds/asia_pacific_banks.yaml
+bank-muamalat,Bank Muamalat Indonesia,commercial,ID,Jakarta,https://www.bankmuamalat.co.id,,,,,active,seeds/asia_pacific_banks.yaml
 bni,Bank Negara Indonesia (BNI),commercial,ID,Jakarta,https://www.bni.co.id,,,,,active,seeds/asia_pacific_banks.yaml
+bank-permata,Bank Permata,commercial,ID,Jakarta,https://www.permatabank.com,,,,,active,seeds/asia_pacific_banks.yaml
 bri,Bank Rakyat Indonesia (BRI),commercial,ID,Jakarta,https://www.bri.co.id,,,,,active,seeds/asia_pacific_banks.yaml
 bank-syariah-indonesia,Bank Syariah Indonesia,commercial,ID,Jakarta,https://www.bankbsi.co.id,,,,,active,seeds/islamic_banks.yaml
 btn,Bank Tabungan Negara (BTN),commercial,ID,Jakarta,https://www.btn.co.id,,,,,active,seeds/asia_pacific_banks.yaml
+bank-btpn,BTPN,commercial,ID,Jakarta,https://www.btpn.com,,,,,active,seeds/asia_pacific_banks.yaml
 cimb-niaga,CIMB Niaga,commercial,ID,Jakarta,https://www.cimbniaga.co.id,,,,,active,seeds/asia_pacific_banks.yaml
+maybank-indonesia,Maybank Indonesia,commercial,ID,Jakarta,https://www.maybank.co.id,,,,,active,seeds/asia_pacific_banks.yaml
+ocbc-indonesia,OCBC Indonesia,commercial,ID,Jakarta,https://www.ocbc.id,,,,,active,seeds/asia_pacific_banks.yaml
+panin-bank,Panin Bank,commercial,ID,Jakarta,https://www.panin.co.id,,,,,active,seeds/asia_pacific_banks.yaml
 seabank,SeaBank Indonesia,neobank,ID,Jakarta,https://www.seabank.co.id,,,,,active,seeds/neobanks.yaml
 aib-group,AIB Group,commercial,IE,Dublin,https://www.aib.ie,,,,,active,seeds/europe_banks.yaml
+an-post-money,An Post Money,commercial,IE,Dublin,https://www.anpost.com/Money,,,,,active,seeds/europe_banks.yaml
+avant-money,Avant Money,commercial,IE,Dublin,https://www.avantmoney.ie,,,,,active,seeds/europe_banks.yaml
 bank-of-ireland,Bank of Ireland,commercial,IE,Dublin,https://www.bankofireland.com,,,,,active,seeds/europe_banks.yaml
 central-bank-of-ireland,Central Bank of Ireland,central-bank,IE,Dublin,https://www.centralbank.ie,,,,,active,seeds/central_banks.yaml
+ebs-dac,EBS,commercial,IE,Dublin,https://www.ebs.ie,,,,,active,seeds/europe_banks.yaml
 permanent-tsb,Permanent TSB,commercial,IE,Dublin,https://www.permanenttsb.ie,,,,,active,seeds/europe_banks.yaml
 bank-hapoalim,Bank Hapoalim,commercial,IL,Tel Aviv,https://www.bankhapoalim.co.il,,,,,active,seeds/middle_east_africa_banks.yaml
 bank-leumi,Bank Leumi,commercial,IL,Tel Aviv,https://www.leumi.co.il,,,,,active,seeds/middle_east_africa_banks.yaml
 bank-of-israel,Bank of Israel,central-bank,IL,Jerusalem,https://www.boi.org.il/en/,,,,,active,seeds/central_banks.yaml
+bank-of-jerusalem,Bank of Jerusalem,commercial,IL,Jerusalem,https://www.bankjerusalem.co.il,,,,,active,seeds/middle_east_africa_banks.yaml
+first-international-bank-of-israel,First International Bank of Israel (FIBI),commercial,IL,Tel Aviv,https://www.fibi.co.il,,,,,active,seeds/middle_east_africa_banks.yaml
 israel-discount-bank,Israel Discount Bank,commercial,IL,Tel Aviv,https://www.discountbank.co.il,,,,,active,seeds/middle_east_africa_banks.yaml
+mercantile-bank,Mercantile Bank,commercial,IL,Tel Aviv,https://www.mercantile.co.il,,,,,active,seeds/middle_east_africa_banks.yaml
 mizrahi-tefahot-bank,Mizrahi-Tefahot Bank,commercial,IL,Ramat Gan,https://www.mizrahi-tefahot.co.il,,,,,active,seeds/middle_east_africa_banks.yaml
 au-small-finance-bank,AU Small Finance Bank,commercial,IN,Jaipur,https://www.aubank.in,,,,,active,seeds/asia_pacific_banks.yaml
 axis-bank,Axis Bank,commercial,IN,Mumbai,https://www.axisbank.com,,,,,active,seeds/asia_pacific_banks.yaml
 bandhan-bank,Bandhan Bank,commercial,IN,Kolkata,https://www.bandhanbank.com,,,,,active,seeds/asia_pacific_banks.yaml
+bank-of-baroda,Bank of Baroda,commercial,IN,Mumbai,https://www.bankofbaroda.in,,,,,active,seeds/asia_pacific_banks.yaml
+bank-of-india,Bank of India,commercial,IN,Mumbai,https://www.bankofindia.co.in,,,,,active,seeds/asia_pacific_banks.yaml
+bank-of-maharashtra,Bank of Maharashtra,commercial,IN,Pune,https://www.bankofmaharashtra.in,,,,,active,seeds/asia_pacific_banks.yaml
 canara-bank,Canara Bank,commercial,IN,Bengaluru,https://canarabank.com,,,,,active,seeds/asia_pacific_banks.yaml
+central-bank-of-india,Central Bank of India,commercial,IN,Mumbai,https://www.centralbankofindia.co.in,,,,,active,seeds/asia_pacific_banks.yaml
 federal-bank,Federal Bank,commercial,IN,Aluva,https://www.federalbank.co.in,,,,,active,seeds/asia_pacific_banks.yaml
 hdfc-bank,HDFC Bank,commercial,IN,Mumbai,https://hdfc.bank.in/,NSE:HDFCBANK,https://en.wikipedia.org/wiki/HDFC_Bank,1994,177000,active,awesome_companies
 icici-bank,ICICI Bank,commercial,IN,Mumbai City district,https://www.icici.bank.in/,NSE:ICICIBANK,https://en.wikipedia.org/wiki/ICICI_Bank,1994,,active,awesome_companies
 idbi-bank,IDBI Bank,commercial,IN,Mumbai,https://www.idbibank.in,,,,,active,seeds/asia_pacific_banks.yaml
 idfc-first-bank,IDFC First Bank,commercial,IN,Mumbai,https://www.idfcfirstbank.com,,,,,active,seeds/asia_pacific_banks.yaml
+indian-bank,Indian Bank,commercial,IN,Chennai,https://www.indianbank.in,,,,,active,seeds/asia_pacific_banks.yaml
+indusind-bank,IndusInd Bank,commercial,IN,Mumbai,https://www.indusind.com,,,,,active,seeds/asia_pacific_banks.yaml
 kotak-mahindra-bank,Kotak Mahindra Bank,commercial,IN,Mumbai,https://www.kotak.bank.in/,NSE:KOTAKBANK,https://en.wikipedia.org/wiki/Kotak_Mahindra_Bank,1985,,active,awesome_companies
 punjab-national-bank,Punjab National Bank,commercial,IN,New Delhi,https://www.pnbindia.in,,,,,active,seeds/asia_pacific_banks.yaml
+rbl-bank,RBL Bank,commercial,IN,Mumbai,https://www.rblbank.com,,,,,active,seeds/asia_pacific_banks.yaml
 reserve-bank-of-india,Reserve Bank of India,central-bank,IN,Mumbai,https://www.rbi.org.in,,,,,active,seeds/central_banks.yaml
+south-indian-bank,South Indian Bank,commercial,IN,Thrissur,https://www.southindianbank.com,,,,,active,seeds/asia_pacific_banks.yaml
 state-bank-of-india,State Bank of India,commercial,IN,Mumbai,https://sbi.bank.in,NSE:SBIN,https://en.wikipedia.org/wiki/State_Bank_of_India,1806,209567,active,awesome_companies
+uco-bank,UCO Bank,commercial,IN,Kolkata,https://www.ucobank.com,,,,,active,seeds/asia_pacific_banks.yaml
+union-bank-of-india,Union Bank of India,commercial,IN,Mumbai,https://www.unionbankofindia.co.in,,,,,active,seeds/asia_pacific_banks.yaml
+yes-bank,Yes Bank,commercial,IN,Mumbai,https://www.yesbank.in,,,,,active,seeds/asia_pacific_banks.yaml
+central-bank-of-iraq,Central Bank of Iraq,central-bank,IQ,Baghdad,https://cbi.iq,,,,,active,seeds/central_banks.yaml
+rafidain-bank,Rafidain Bank,commercial,IQ,Baghdad,https://www.rafidain-bank.gov.iq,,,,,active,seeds/middle_east_africa_banks.yaml
+rashid-bank,Rashid Bank,commercial,IQ,Baghdad,https://www.rashidbank.com,,,,,active,seeds/middle_east_africa_banks.yaml
+trade-bank-of-iraq,Trade Bank of Iraq (TBI),commercial,IQ,Baghdad,https://www.tbi.com.iq,,,,,active,seeds/middle_east_africa_banks.yaml
+bank-mellat,Bank Mellat,commercial,IR,Tehran,https://www.bankmellat.ir,,,,,active,seeds/middle_east_africa_banks.yaml
+bank-melli-iran,Bank Melli Iran,commercial,IR,Tehran,https://www.bankmelli.ir,,,,,active,seeds/middle_east_africa_banks.yaml
+bank-saderat-iran,Bank Saderat Iran,commercial,IR,Tehran,https://www.bank-saderat.ir,,,,,active,seeds/middle_east_africa_banks.yaml
+bank-tejarat,Bank Tejarat,commercial,IR,Tehran,https://www.tejaratbank.ir,,,,,active,seeds/middle_east_africa_banks.yaml
+central-bank-of-iran,Central Bank of Iran,central-bank,IR,Tehran,https://www.cbi.ir,,,,,active,seeds/central_banks.yaml
+arion-bank,Arion Bank,commercial,IS,Reykjavik,https://www.arionbanki.is,,,,,active,seeds/europe_banks.yaml
+central-bank-iceland,Central Bank of Iceland,central-bank,IS,Reykjavik,https://www.cb.is,,,,,active,seeds/central_banks.yaml
+islandsbanki,Islandsbanki,commercial,IS,Reykjavik,https://www.islandsbanki.is,,,,,active,seeds/europe_banks.yaml
+kvika-bank,Kvika Bank,commercial,IS,Reykjavik,https://www.kvika.is,,,,,active,seeds/europe_banks.yaml
+landsbankinn,Landsbankinn,commercial,IS,Reykjavik,https://www.landsbankinn.is,,,,,active,seeds/europe_banks.yaml
 banca-ditalia,Banca d'Italia,central-bank,IT,Rome,https://www.bancaditalia.it,,,,,active,seeds/central_banks.yaml
+banca-generali,Banca Generali,commercial,IT,Trieste,https://www.bancagenerali.it,,,,,active,seeds/europe_banks.yaml
+banca-ifis,Banca Ifis,commercial,IT,Mestre,https://www.bancaifis.it,,,,,active,seeds/europe_banks.yaml
+banca-mediolanum,Banca Mediolanum,commercial,IT,Milan,https://www.bancamediolanum.it,,,,,active,seeds/europe_banks.yaml
 banco-mps,Banca Monte dei Paschi di Siena,commercial,IT,Siena,https://www.gruppomps.it,,,,,active,seeds/europe_banks.yaml
+banca-popolare-di-bari,Banca Popolare di Bari,commercial,IT,Bari,https://www.bancapopolaredibari.it,,,,,active,seeds/europe_banks.yaml
+popolare-di-sondrio,Banca Popolare di Sondrio,commercial,IT,Sondrio,https://www.popso.it,,,,,active,seeds/europe_banks.yaml
+banca-progetto,Banca Progetto,commercial,IT,Milan,https://www.bancaprogetto.it,,,,,active,seeds/europe_banks.yaml
 banca-sella,Banca Sella,commercial,IT,Biella,https://www.sella.it,,,,,active,seeds/europe_banks.yaml
 banco-bpm,Banco BPM,commercial,IT,Verona,https://www.bancobpm.it,,,,,active,seeds/europe_banks.yaml
 bper-banca,BPER Banca,commercial,IT,Modena,https://www.bper.it,,,,,active,seeds/europe_banks.yaml
+cdp-italy,Cassa Depositi e Prestiti (CDP),commercial,IT,Rome,https://www.cdp.it,,,,,active,seeds/europe_banks.yaml
 credem,Credem,commercial,IT,Reggio Emilia,https://www.credem.it,,,,,active,seeds/europe_banks.yaml
+fineco-bank,FinecoBank,commercial,IT,Milan,https://www.finecobank.com,,,,,active,seeds/europe_banks.yaml
 hype,Hype,neobank,IT,Milan,https://www.hype.it,,,,,active,seeds/neobanks.yaml
 illimity-bank,illimity Bank,neobank,IT,Milan,https://www.illimity.com,,,,,active,seeds/neobanks.yaml
 intesa-sanpaolo,Intesa Sanpaolo,commercial,IT,Turin,https://www.intesasanpaolo.com,,,,,active,seeds/global_banks.yaml
 mediobanca,Mediobanca,investment-bank,IT,Milan,https://www.mediobanca.com,,,,,active,seeds/investment_banks.yaml
 unicredit,UniCredit,commercial,IT,Milan,https://www.unicredit.it,,,,,active,seeds/global_banks.yaml
+bank-of-jamaica,Bank of Jamaica,central-bank,JM,Kingston,https://boj.org.jm,,,,,active,seeds/central_banks.yaml
+ncb-jamaica,National Commercial Bank Jamaica,commercial,JM,Kingston,https://www.jncb.com,,,,,active,seeds/americas_banks.yaml
 arab-bank,Arab Bank,commercial,JO,Amman,https://www.arabbank.com,,,,,active,seeds/middle_east_africa_banks.yaml
+bank-of-jordan,Bank of Jordan,commercial,JO,Amman,https://www.bankofjordan.com,,,,,active,seeds/middle_east_africa_banks.yaml
+capital-bank-jordan,Capital Bank of Jordan,commercial,JO,Amman,https://www.capitalbank.jo,,,,,active,seeds/middle_east_africa_banks.yaml
+central-bank-of-jordan,Central Bank of Jordan,central-bank,JO,Amman,https://www.cbj.gov.jo,,,,,active,seeds/central_banks.yaml
+housing-bank-for-trade-and-finance,Housing Bank,commercial,JO,Amman,https://www.hbtf.com,,,,,active,seeds/middle_east_africa_banks.yaml
+jordan-ahli-bank,Jordan Ahli Bank,commercial,JO,Amman,https://www.ahli.com.jo,,,,,active,seeds/middle_east_africa_banks.yaml
+77-bank,77 Bank,commercial,JP,Sendai,https://www.77bank.co.jp,,,,,active,seeds/asia_pacific_banks.yaml
 aozora-bank,Aozora Bank,commercial,JP,Chiyoda,https://www.aozorabank.co.jp/,TSE:8304,https://en.wikipedia.org/wiki/Aozora_Bank,1957,1359,active,awesome_companies
 bank-of-japan,Bank of Japan,central-bank,JP,Tokyo,https://www.boj.or.jp,,,,,active,seeds/central_banks.yaml
+bank-of-kyoto,Bank of Kyoto,commercial,JP,Kyoto,https://www.kyotobank.co.jp,,,,,active,seeds/asia_pacific_banks.yaml
 daiwa-securities,Daiwa Securities Group,investment-bank,JP,Tokyo,https://www.daiwa-grp.jp,,,,,active,seeds/investment_banks.yaml
 fukuoka-financial-group,Fukuoka Financial Group,commercial,JP,Fukuoka Prefecture,http://www.fukuoka-fg.com/,TSE:8354,https://en.wikipedia.org/wiki/Fukuoka_Financial_Group,2007,,active,awesome_companies
+hachijuni-bank,Hachijuni Bank,commercial,JP,Nagano,https://www.82bank.co.jp,,,,,active,seeds/asia_pacific_banks.yaml
+iyo-bank,Iyo Bank,commercial,JP,Matsuyama,https://www.iyobank.co.jp,,,,,active,seeds/asia_pacific_banks.yaml
 japan-post-bank,Japan Post Bank,commercial,JP,Tokyo,https://www.jp-bank.japanpost.jp,,,,,active,seeds/asia_pacific_banks.yaml
 mitsubishi-ufj-financial-group,Mitsubishi Ufj Financial Group,commercial,JP,Unknown,http://www.mufg.jp/,TSE:8306,https://en.wikipedia.org/wiki/MUFG,2005,150800,active,awesome_companies
 mizuho-financial-group,Mizuho Financial Group,commercial,JP,Otemachi Tower,http://www.mizuho-fg.co.jp/,TSE:8411,https://en.wikipedia.org/wiki/Mizuho_Financial_Group,2003,52400,active,awesome_companies
 nomura,Nomura,investment-bank,JP,Tokyo,https://www.nomura.com,,,,,active,seeds/investment_banks.yaml
+norinchukin-bank,Norinchukin Bank,commercial,JP,Tokyo,https://www.nochubank.or.jp,,,,,active,seeds/asia_pacific_banks.yaml
 resona,Resona,commercial,JP,Unknown,https://resonair.net/,TSE:8308,,,,active,awesome_companies
 seven-bank,Seven Bank,commercial,JP,Tokyo,https://www.sevenbank.co.jp,,,,,active,seeds/asia_pacific_banks.yaml
+shinkin-central-bank,Shinkin Central Bank,commercial,JP,Tokyo,https://www.shinkin-central-bank.jp,,,,,active,seeds/asia_pacific_banks.yaml
 shizuoka-financial-group,Shizuoka Financial Group,commercial,JP,Aoi-ku,https://www.shizuoka-fg.co.jp/,TSE:5831,,2022,,active,awesome_companies
 sumitomo-mitsui-financial-group,Sumitomo Mitsui Financial Group,commercial,JP,Sumitomo Mitsui Banking Corporation Head Office Building,http://www.smfg.co.jp/,TSE:8316,https://en.wikipedia.org/wiki/SMBC_Group,2002,112800,active,awesome_companies
 sumitomo-mitsui-trust-group,Sumitomo Mitsui Trust Group,commercial,JP,Tokyo,https://www.smth.jp/,TSE:8309,https://en.wikipedia.org/wiki/Sumitomo_Mitsui_Trust_Holdings,2002,21113,active,awesome_companies
 the-chiba-bank,The Chiba Bank,commercial,JP,Chiba,http://www.chibabank.co.jp,TSE:8331,https://en.wikipedia.org/wiki/Chiba_Bank,1943,4394,active,awesome_companies
 yokohama-financial-group,Yokohama Financial Group,commercial,JP,Tokyo Nihombashi Tower,http://www.concordia-fg.jp/,TSE:7186,,2016,,active,awesome_companies
 absa-bank-kenya,Absa Bank Kenya,commercial,KE,Nairobi,https://www.absabank.co.ke,,,,,active,seeds/middle_east_africa_banks.yaml
+central-bank-of-kenya,Central Bank of Kenya,central-bank,KE,Nairobi,https://www.centralbank.go.ke,,,,,active,seeds/central_banks.yaml
 co-operative-bank-kenya,Co-operative Bank of Kenya,commercial,KE,Nairobi,https://www.co-opbank.co.ke,,,,,active,seeds/middle_east_africa_banks.yaml
+diamond-trust-bank-kenya,Diamond Trust Bank Kenya,commercial,KE,Nairobi,https://www.dtbafrica.com,,,,,active,seeds/middle_east_africa_banks.yaml
 equity-bank,Equity Bank,commercial,KE,Nairobi,https://equitygroupholdings.com,,,,,active,seeds/middle_east_africa_banks.yaml
+family-bank-kenya,Family Bank,commercial,KE,Nairobi,https://www.familybank.co.ke,,,,,active,seeds/middle_east_africa_banks.yaml
+i-and-m-bank-kenya,I&M Bank Kenya,commercial,KE,Nairobi,https://www.imbankgroup.com,,,,,active,seeds/middle_east_africa_banks.yaml
 kcb-group,KCB Group,commercial,KE,Nairobi,https://kcbgroup.com,,,,,active,seeds/middle_east_africa_banks.yaml
 ncba-bank,NCBA Bank,commercial,KE,Nairobi,https://ncbagroup.com,,,,,active,seeds/middle_east_africa_banks.yaml
+stanbic-bank-kenya,Stanbic Bank Kenya,commercial,KE,Nairobi,https://www.stanbicbank.co.ke,,,,,active,seeds/middle_east_africa_banks.yaml
+standard-chartered-kenya,Standard Chartered Kenya,commercial,KE,Nairobi,https://www.sc.com/ke/,,,,,active,seeds/middle_east_africa_banks.yaml
+bakai-bank,Bakai Bank,commercial,KG,Bishkek,https://www.bakai.kg,,,,,active,seeds/regional_banks.yaml
+keremet-bank,Keremet Bank,commercial,KG,Bishkek,https://www.keremetbank.kg,,,,,active,seeds/regional_banks.yaml
 kicb,Kyrgyz Investment and Credit Bank (KICB),commercial,KG,Bishkek,https://www.kicb.net,,,,,active,seeds/regional_banks.yaml
+mbank-kyrgyzstan,MBank Kyrgyzstan,commercial,KG,Bishkek,https://www.mbank.kg,,,,,active,seeds/regional_banks.yaml
+national-bank-of-the-kyrgyz-republic,National Bank of the Kyrgyz Republic,central-bank,KG,Bishkek,https://www.nbkr.kg,,,,,active,seeds/central_banks.yaml
 optima-bank,Optima Bank,commercial,KG,Bishkek,https://www.optimabank.kg,,,,,active,seeds/regional_banks.yaml
+national-bank-of-cambodia,National Bank of Cambodia,central-bank,KH,Phnom Penh,https://www.nbc.gov.kh,,,,,active,seeds/central_banks.yaml
+central-bank-of-comoros,Central Bank of Comoros,central-bank,KM,Moroni,https://www.bcc.km,,,,,active,seeds/central_banks.yaml
+eastern-caribbean-central-bank,Eastern Caribbean Central Bank,central-bank,KN,Basseterre,https://www.eccb-centralbank.org,,,,,active,seeds/central_banks.yaml
 bank-of-korea,Bank of Korea,central-bank,KR,Seoul,https://www.bok.or.kr,,,,,active,seeds/central_banks.yaml
 bnk-financial,BNK Financial Group,commercial,KR,Busan,https://www.bnkfg.com,,,,,active,seeds/global_banks.yaml
+citibank-korea,Citibank Korea,commercial,KR,Seoul,https://www.citibank.co.kr,,,,,active,seeds/asia_pacific_banks.yaml
+export-import-bank-of-korea,Export-Import Bank of Korea,commercial,KR,Seoul,https://www.koreaexim.go.kr,,,,,active,seeds/asia_pacific_banks.yaml
 hana-bank,Hana Bank,commercial,KR,Seoul,https://www.hanabank.com,,,,,active,seeds/asia_pacific_banks.yaml
 im-financial,IM Financial,commercial,KR,Daegu,https://www.imfngroup.com/,KRX:139130,https://en.wikipedia.org/wiki/IM_Financial_Group,2011,,active,awesome_companies
 industrial-bank-of-korea,Industrial Bank of Korea,commercial,KR,Seoul,https://www.ibk.co.kr/,KRX:024110,https://en.wikipedia.org/wiki/Industrial_Bank_of_Korea,1961,,active,awesome_companies
 k-bank,K bank,neobank,KR,Seoul,https://www.kbanknow.com,,,,,active,seeds/neobanks.yaml
 kakaobank,KakaoBank,neobank,KR,Seongnam,https://www.kakaobank.com,,,,,active,seeds/neobanks.yaml
 kb-kookmin-bank,KB Kookmin Bank,commercial,KR,Seoul,https://www.kbstar.com,,,,,active,seeds/asia_pacific_banks.yaml
+korea-development-bank,Korea Development Bank (KDB),commercial,KR,Seoul,https://www.kdb.co.kr,,,,,active,seeds/asia_pacific_banks.yaml
 nonghyup-bank,NH NongHyup Bank,commercial,KR,Seoul,https://www.nonghyup.com,,,,,active,seeds/asia_pacific_banks.yaml
 samsung-securities,Samsung Securities,investment-bank,KR,Seoul,http://www.samsungpop.com,KRX:016360,https://en.wikipedia.org/wiki/Samsung_Securities,1982,,active,awesome_companies
 shinhan-bank,Shinhan Bank,commercial,KR,Seoul,https://www.shinhan.com,,,,,active,seeds/asia_pacific_banks.yaml
+standard-chartered-korea,Standard Chartered Korea,commercial,KR,Seoul,https://www.sc.co.kr,,,,,active,seeds/asia_pacific_banks.yaml
+suhyup-bank,Suhyup Bank,commercial,KR,Seoul,https://www.suhyup-bank.com,,,,,active,seeds/asia_pacific_banks.yaml
 toss-bank,Toss Bank,neobank,KR,Seoul,https://www.tossbank.com,,,,,active,seeds/neobanks.yaml
 woori-financial,Woori Financial,commercial,KR,Seoul,https://www.woorifg.com/eng/main/index.do,KRX:316140,https://en.wikipedia.org/wiki/Woori_Financial_Group,2001,,active,awesome_companies
+al-ahli-bank-of-kuwait,Al Ahli Bank of Kuwait,commercial,KW,Kuwait City,https://www.ahli.com,,,,,active,seeds/middle_east_africa_banks.yaml
+boubyan-bank,Boubyan Bank,commercial,KW,Kuwait City,https://www.boubyan.com,,,,,active,seeds/middle_east_africa_banks.yaml
 burgan-bank,Burgan Bank,commercial,KW,Kuwait City,https://www.burgan.com,,,,,active,seeds/middle_east_africa_banks.yaml
+central-bank-of-kuwait,Central Bank of Kuwait,central-bank,KW,Kuwait City,https://www.cbk.gov.kw,,,,,active,seeds/central_banks.yaml
+commercial-bank-of-kuwait,Commercial Bank of Kuwait,commercial,KW,Kuwait City,https://www.cbk.com,,,,,active,seeds/middle_east_africa_banks.yaml
+gulf-bank,Gulf Bank,commercial,KW,Kuwait City,https://www.e-gulfbank.com,,,,,active,seeds/middle_east_africa_banks.yaml
 kuwait-finance-house,Kuwait Finance House,commercial,KW,Kuwait City,https://www.kfh.com,,,,,active,seeds/islamic_banks.yaml
+kuwait-international-bank,Kuwait International Bank,commercial,KW,Kuwait City,https://www.kib.com.kw,,,,,active,seeds/middle_east_africa_banks.yaml
 national-bank-of-kuwait,National Bank of Kuwait,commercial,KW,Kuwait City,https://www.nbk.com,,,,,active,seeds/middle_east_africa_banks.yaml
+warba-bank,Warba Bank,commercial,KW,Kuwait City,https://www.warbabank.com,,,,,active,seeds/middle_east_africa_banks.yaml
+cayman-islands-monetary-authority,Cayman Islands Monetary Authority,central-bank,KY,George Town,https://www.cima.ky,,,,,active,seeds/central_banks.yaml
+altyn-bank,Altyn Bank,commercial,KZ,Almaty,https://www.altyn-bank.kz,,,,,active,seeds/regional_banks.yaml
 bank-centercredit,Bank CenterCredit,commercial,KZ,Almaty,https://www.bcc.kz,,,,,active,seeds/regional_banks.yaml
+bank-rbk,Bank RBK,commercial,KZ,Almaty,https://www.bankrbk.kz,,,,,active,seeds/regional_banks.yaml
 bereke-bank,Bereke Bank,commercial,KZ,Almaty,https://www.berekebank.kz,,,,,active,seeds/regional_banks.yaml
+eurasian-bank,Eurasian Bank,commercial,KZ,Almaty,https://www.eubank.kz,,,,,active,seeds/regional_banks.yaml
 fortebank,ForteBank,commercial,KZ,Astana,https://www.fortebank.com,,,,,active,seeds/regional_banks.yaml
 freedom-bank,Freedom Bank Kazakhstan,commercial,KZ,Almaty,https://freedombank.kz,,,,,active,seeds/regional_banks.yaml
 halyk-bank,Halyk Bank,commercial,KZ,Almaty,https://halykbank.kz,,,,,active,seeds/regional_banks.yaml
+jusan-bank,Jusan Bank,commercial,KZ,Almaty,https://jusan.kz,,,,,active,seeds/regional_banks.yaml
 kaspi-bank,Kaspi Bank,commercial,KZ,Almaty,https://kaspi.kz,,,,,active,seeds/regional_banks.yaml
 national-bank-of-kazakhstan,National Bank of Kazakhstan,central-bank,KZ,Almaty,https://www.nationalbank.kz/en,,,,,active,seeds/central_banks.yaml
+nurbank,Nurbank,commercial,KZ,Almaty,https://www.nurbank.kz,,,,,active,seeds/regional_banks.yaml
+bank-of-the-lao-pdr,Bank of the Lao PDR,central-bank,LA,Vientiane,https://www.bol.gov.lp,,,,,active,seeds/central_banks.yaml
+bank-audi,Bank Audi,commercial,LB,Beirut,https://www.bankaudigroup.com,,,,,active,seeds/middle_east_africa_banks.yaml
+bank-of-beirut,Bank of Beirut,commercial,LB,Beirut,https://www.bankofbeirut.com,,,,,active,seeds/middle_east_africa_banks.yaml
+banque-du-liban,Banque du Liban,central-bank,LB,Beirut,https://www.bdl.gov.lb,,,,,active,seeds/central_banks.yaml
+blom-bank,Blom Bank,commercial,LB,Beirut,https://www.blom.com.lb,,,,,active,seeds/middle_east_africa_banks.yaml
 byblos-bank,Byblos Bank,commercial,LB,Beirut,https://www.byblosbank.com,,,,,active,seeds/middle_east_africa_banks.yaml
+fransabank,Fransabank,commercial,LB,Beirut,https://www.fransabank.com,,,,,active,seeds/middle_east_africa_banks.yaml
 lgt,LGT,private-bank,LI,Vaduz,https://www.lgt.com,,,,,active,seeds/private_banks.yaml
 bank-of-ceylon,Bank of Ceylon,commercial,LK,Colombo,https://www.boc.lk,,,,,active,seeds/asia_pacific_banks.yaml
+central-bank-of-sri-lanka,Central Bank of Sri Lanka,central-bank,LK,Colombo,https://www.cbsl.gov.lk,,,,,active,seeds/central_banks.yaml
 commercial-bank-of-ceylon,Commercial Bank of Ceylon,commercial,LK,Colombo,https://www.combank.lk,,,,,active,seeds/asia_pacific_banks.yaml
+dfcc-bank,DFCC Bank,commercial,LK,Colombo,https://www.dfcc.lk,,,,,active,seeds/asia_pacific_banks.yaml
 hatton-national-bank,Hatton National Bank,commercial,LK,Colombo,https://www.hnb.lk,,,,,active,seeds/asia_pacific_banks.yaml
+ndb-bank,National Development Bank (NDB),commercial,LK,Colombo,https://www.ndbbank.com,,,,,active,seeds/asia_pacific_banks.yaml
+nations-trust-bank,Nations Trust Bank,commercial,LK,Colombo,https://www.nationstrust.com,,,,,active,seeds/asia_pacific_banks.yaml
+peoples-bank,People's Bank,commercial,LK,Colombo,https://www.peoplesbank.lk,,,,,active,seeds/asia_pacific_banks.yaml
+sampath-bank,Sampath Bank,commercial,LK,Colombo,https://www.sampath.lk,,,,,active,seeds/asia_pacific_banks.yaml
+seylan-bank,Seylan Bank,commercial,LK,Colombo,https://www.seylan.lk,,,,,active,seeds/asia_pacific_banks.yaml
+central-bank-of-liberia,Central Bank of Liberia,central-bank,LR,Monrovia,https://www.cbl.org.lr,,,,,active,seeds/central_banks.yaml
+central-bank-of-lesotho,Central Bank of Lesotho,central-bank,LS,Maseru,https://www.centralbank.org.ls,,,,,active,seeds/central_banks.yaml
 bank-of-lithuania,Bank of Lithuania,central-bank,LT,Vilnius,https://www.lb.lt,,,,,active,seeds/central_banks.yaml
+medicinos-bankas,Medicinos Bankas,commercial,LT,Vilnius,https://www.medbank.lt,,,,,active,seeds/europe_banks.yaml
+siauliu-bankas,Siauliu Bankas,commercial,LT,Siauliai,https://www.sb.lt,,,,,active,seeds/europe_banks.yaml
+urbo-bankas,Urbo Bankas,commercial,LT,Vilnius,https://www.urbo.lt,,,,,active,seeds/europe_banks.yaml
 bcl,Banque centrale du Luxembourg,central-bank,LU,Luxembourg City,https://www.bcl.lu/en,,,,,active,seeds/central_banks.yaml
+banque-de-luxembourg,Banque de Luxembourg,private-bank,LU,Luxembourg City,https://www.banquedeluxembourg.com,,,,,active,seeds/private_banks.yaml
+bil,Banque Internationale a Luxembourg,commercial,LU,Luxembourg City,https://www.bil.com,,,,,active,seeds/europe_banks.yaml
 eib,European Investment Bank,supranational,LU,Luxembourg City,https://www.eib.org/en/index.htm,,,,,active,seeds/supranational_banks.yaml
+ing-luxembourg,ING Luxembourg,commercial,LU,Luxembourg City,https://www.ing.lu,,,,,active,seeds/europe_banks.yaml
 quintet,Quintet Private Bank,private-bank,LU,Luxembourg City,https://www.quintet.com,,,,,active,seeds/private_banks.yaml
+spuerkeess,Spuerkeess,commercial,LU,Luxembourg City,https://www.spuerkeess.lu,,,,,active,seeds/europe_banks.yaml
+citadele-bank,Citadele Banka,commercial,LV,Riga,https://www.citadele.lv,,,,,active,seeds/europe_banks.yaml
 latvijas-banka,Latvijas Banka,central-bank,LV,Riga,https://www.bank.lv/en,,,,,active,seeds/central_banks.yaml
+rietumu-banka,Rietumu Banka,commercial,LV,Riga,https://www.rietumu.com,,,,,active,seeds/europe_banks.yaml
+central-bank-of-libya,Central Bank of Libya,central-bank,LY,Tripoli,https://cbl.gov.ly,,,,,active,seeds/central_banks.yaml
+jumhouria-bank,Jumhouria Bank,commercial,LY,Tripoli,https://www.jbank.ly,,,,,active,seeds/middle_east_africa_banks.yaml
+al-barid-bank,Al Barid Bank,commercial,MA,Rabat,https://www.albaridbank.ma,,,,,active,seeds/middle_east_africa_banks.yaml
 attijariwafa-bank,Attijariwafa Bank,commercial,MA,Casablanca,https://www.attijariwafabank.com,,,,,active,seeds/middle_east_africa_banks.yaml
+bank-al-maghrib,Bank Al-Maghrib,central-bank,MA,Rabat,https://www.bkam.ma,,,,,active,seeds/central_banks.yaml
 bank-of-africa,Bank of Africa,commercial,MA,Casablanca,https://www.bankofafrica.ma,,,,,active,seeds/middle_east_africa_banks.yaml
+banque-populaire-maroc,Banque Populaire du Maroc,commercial,MA,Casablanca,https://www.banquepopulaire.ma,,,,,active,seeds/middle_east_africa_banks.yaml
 cih-bank,CIH Bank,commercial,MA,Casablanca,https://www.cihbank.ma,,,,,active,seeds/middle_east_africa_banks.yaml
+credit-agricole-maroc,Credit Agricole du Maroc,commercial,MA,Rabat,https://www.creditagricole.ma,,,,,active,seeds/middle_east_africa_banks.yaml
+societe-generale-maroc,Societe Generale Maroc,commercial,MA,Casablanca,https://www.societegenerale.ma,,,,,active,seeds/middle_east_africa_banks.yaml
 agroindustriabank,Agroindustriabank,commercial,MD,Chisinau,https://www.aib.md,,,,,active,seeds/moldova_banks.yaml
 comertbank,Comertbank,commercial,MD,Chisinau,https://comertbank.md,,,,,active,seeds/moldova_banks.yaml
 energiabank,Energbank,commercial,MD,Chisinau,https://www.energbank.com,,,,,active,seeds/moldova_banks.yaml
@@ -391,89 +775,216 @@ procredit-bank-moldova,ProCredit Bank Moldova,commercial,MD,Chisinau,https://pro
 victoriabank,Victoriabank,commercial,MD,Chisinau,https://www.victoriabank.md,,,,,active,seeds/moldova_banks.yaml
 central-bank-of-montenegro,Central Bank of Montenegro,central-bank,ME,Podgorica,https://www.cbcg.me,,,,,active,seeds/central_banks.yaml
 crnogorska-komercijalna-banka,Crnogorska komercijalna banka (CKB),commercial,ME,Podgorica,https://www.ckb.me,,,,,active,seeds/regional_banks.yaml
+erste-bank-montenegro,Erste Bank Montenegro,commercial,ME,Podgorica,https://www.erstebank.me,,,,,active,seeds/regional_banks.yaml
 hipotekarna-banka,Hipotekarna Banka,commercial,ME,Podgorica,https://www.hipotekarnabanka.com,,,,,active,seeds/regional_banks.yaml
+lovcen-banka,Lovcen banka,commercial,ME,Podgorica,https://www.lovcenbanka.me,,,,,active,seeds/regional_banks.yaml
 nlb-banka-podgorica,NLB Banka Podgorica,commercial,ME,Podgorica,https://www.nlb.me,,,,,active,seeds/regional_banks.yaml
+ziraat-bank-montenegro,Ziraat Bank Montenegro,commercial,ME,Podgorica,https://www.ziraatbank.me,,,,,active,seeds/regional_banks.yaml
+bni-madagascar,BNI Madagascar,commercial,MG,Antananarivo,https://www.bni.mg,,,,,active,seeds/middle_east_africa_banks.yaml
+central-bank-of-madagascar,Central Bank of Madagascar,central-bank,MG,Antananarivo,https://www.banky-foibe.mg,,,,,active,seeds/central_banks.yaml
+halkbank-macedonia,Halkbank Macedonia,commercial,MK,Skopje,https://www.halkbank.com.mk,,,,,active,seeds/regional_banks.yaml
 komercijalna-banka,Komercijalna banka,commercial,MK,Skopje,https://www.kb.com.mk,,,,,active,seeds/regional_banks.yaml
 national-bank-of-north-macedonia,National Bank of the Republic of North Macedonia,central-bank,MK,Skopje,https://www.nbrm.mk,,,,,active,seeds/central_banks.yaml
 nlb-banka-skopje,NLB Banka Skopje,commercial,MK,Skopje,https://www.nlb.mk,,,,,active,seeds/regional_banks.yaml
 procredit-bank-macedonia,ProCredit Bank Macedonia,commercial,MK,Skopje,https://www.procreditbank.com.mk,,,,,active,seeds/regional_banks.yaml
+sparkasse-bank-macedonia,Sparkasse Bank Macedonia,commercial,MK,Skopje,https://www.sparkasse.com.mk,,,,,active,seeds/regional_banks.yaml
 stopanska-banka,Stopanska banka,commercial,MK,Skopje,https://www.stb.com.mk,,,,,active,seeds/regional_banks.yaml
+central-bank-of-myanmar,Central Bank of Myanmar,central-bank,MM,Naypyidaw,https://www.cbm.gov.mm,,,,,active,seeds/central_banks.yaml
+bank-of-mongolia,Bank of Mongolia,central-bank,MN,Ulaanbaatar,https://www.mongolbank.mn,,,,,active,seeds/central_banks.yaml
 golomt-bank,Golomt Bank,commercial,MN,Ulaanbaatar,https://www.golomtbank.com,,,,,active,seeds/regional_banks.yaml
 khan-bank,Khan Bank,commercial,MN,Ulaanbaatar,https://www.khanbank.com,,,,,active,seeds/regional_banks.yaml
 tdb-mongolia,Trade and Development Bank of Mongolia,commercial,MN,Ulaanbaatar,https://www.tdbm.mn,,,,,active,seeds/regional_banks.yaml
+xacbank,XacBank,commercial,MN,Ulaanbaatar,https://www.xacbank.mn,,,,,active,seeds/regional_banks.yaml
+monetary-authority-of-macao,Monetary Authority of Macao,central-bank,MO,Macau,https://www.amcm.gov.mo,,,,,active,seeds/central_banks.yaml
+central-bank-of-mauritania,Central Bank of Mauritania,central-bank,MR,Nouakchott,https://www.bcm.mr,,,,,active,seeds/central_banks.yaml
+aps-bank,APS Bank,commercial,MT,Birkirkara,https://www.apsbank.com.mt,,,,,active,seeds/europe_banks.yaml
+bank-of-valletta,Bank of Valletta,commercial,MT,Valletta,https://www.bov.com,,,,,active,seeds/europe_banks.yaml
 central-bank-of-malta,Central Bank of Malta,central-bank,MT,Valletta,https://centralbankmalta.org,,,,,active,seeds/central_banks.yaml
+fimbank,FIMBank,commercial,MT,St Julian's,https://www.fimbank.com,,,,,active,seeds/europe_banks.yaml
+hsbc-malta,HSBC Malta,commercial,MT,Valletta,https://www.hsbc.com.mt,,,,,active,seeds/europe_banks.yaml
+lombard-bank,Lombard Bank,commercial,MT,Valletta,https://www.lombardmalta.com,,,,,active,seeds/europe_banks.yaml
+medirect-bank,MeDirect Bank,neobank,MT,Valletta,https://www.medirect.com.mt,,,,,active,seeds/neobanks.yaml
+bank-of-mauritius,Bank of Mauritius,central-bank,MU,Port Louis,https://www.bom.mu,,,,,active,seeds/central_banks.yaml
 mcb-mauritius,Mauritius Commercial Bank (MCB),commercial,MU,Port Louis,https://www.mcb.mu,,,,,active,seeds/middle_east_africa_banks.yaml
 sbm-bank,SBM Bank (Mauritius),commercial,MU,Port Louis,https://www.sbmgroup.mu,,,,,active,seeds/middle_east_africa_banks.yaml
+maldives-monetary-authority,Maldives Monetary Authority,central-bank,MV,Male,https://www.mma.gov.mv,,,,,active,seeds/central_banks.yaml
+reserve-bank-of-malawi,Reserve Bank of Malawi,central-bank,MW,Lilongwe,https://www.rbm.mw,,,,,active,seeds/central_banks.yaml
+banca-mifel,Banca Mifel,commercial,MX,Mexico City,https://www.mifel.com.mx,,,,,active,seeds/americas_banks.yaml
+banco-actinver,Banco Actinver,commercial,MX,Mexico City,https://www.actinver.com.mx,,,,,active,seeds/americas_banks.yaml
+banco-afirme,Banco Afirme,commercial,MX,Monterrey,https://www.afirme.com,,,,,active,seeds/americas_banks.yaml
+banco-azteca,Banco Azteca,commercial,MX,Mexico City,https://www.bancoazteca.com.mx,,,,,active,seeds/americas_banks.yaml
+banco-compartamos,Banco Compartamos,commercial,MX,Mexico City,https://www.compartamos.com.mx,,,,,active,seeds/americas_banks.yaml
 banco-de-mexico,Banco de Mexico,central-bank,MX,Mexico City,https://www.banxico.org.mx,,,,,active,seeds/central_banks.yaml
+banco-del-bajio,Banco del Bajio,commercial,MX,Leon,https://www.bajio.com,,,,,active,seeds/americas_banks.yaml
 inbursa,Banco Inbursa,commercial,MX,Mexico City,https://www.inbursa.com,,,,,active,seeds/americas_banks.yaml
+banco-multiva,Banco Multiva,commercial,MX,Mexico City,https://www.multiva.com.mx,,,,,active,seeds/americas_banks.yaml
+banca-ve-por-mas,Banco Ve por Mas,commercial,MX,Mexico City,https://www.bancovepormas.com.mx,,,,,active,seeds/americas_banks.yaml
+banorte,Banorte,commercial,MX,Monterrey,https://www.banorte.com,,,,,active,seeds/americas_banks.yaml
+banregio,Banregio,commercial,MX,Monterrey,https://www.banregio.com,,,,,active,seeds/americas_banks.yaml
 bbva-mexico,BBVA Mexico,commercial,MX,Mexico City,https://www.bbva.mx,,,,,active,seeds/americas_banks.yaml
+citibanamex,Citibanamex,commercial,MX,Mexico City,https://www.citibanamex.com,,,,,active,seeds/americas_banks.yaml
+hsbc-mexico,HSBC Mexico,commercial,MX,Mexico City,https://www.hsbc.com.mx,,,,,active,seeds/americas_banks.yaml
+santander-mexico,Santander Mexico,commercial,MX,Mexico City,https://www.santander.com.mx,,,,,active,seeds/americas_banks.yaml
+affin-bank,Affin Bank,commercial,MY,Kuala Lumpur,https://www.affinbank.com.my,,,,,active,seeds/asia_pacific_banks.yaml
+alliance-bank-malaysia,Alliance Bank Malaysia,commercial,MY,Kuala Lumpur,https://www.alliancebank.com.my,,,,,active,seeds/asia_pacific_banks.yaml
 ambank,AmBank,commercial,MY,Kuala Lumpur,https://www.ambank.com.my,,,,,active,seeds/asia_pacific_banks.yaml
+bank-islam-malaysia,Bank Islam Malaysia,commercial,MY,Kuala Lumpur,https://www.bankislam.com,,,,,active,seeds/asia_pacific_banks.yaml
+bank-muamalat-malaysia,Bank Muamalat Malaysia,commercial,MY,Kuala Lumpur,https://www.muamalat.com.my,,,,,active,seeds/asia_pacific_banks.yaml
 bank-negara-malaysia,Bank Negara Malaysia,central-bank,MY,Kuala Lumpur,https://www.bnm.gov.my,,,,,active,seeds/central_banks.yaml
+bank-rakyat,Bank Rakyat,commercial,MY,Kuala Lumpur,https://www.bankrakyat.com.my,,,,,active,seeds/asia_pacific_banks.yaml
 cimb-group,CIMB Group,commercial,MY,Kuala Lumpur,https://www.cimb.com,,,,,active,seeds/asia_pacific_banks.yaml
 gxbank,GXBank,neobank,MY,Petaling Jaya,https://www.gxbank.my,,,,,active,seeds/neobanks.yaml
 hong-leong-bank,Hong Leong Bank,commercial,MY,Kuala Lumpur,https://www.hlb.com.my,,,,,active,seeds/asia_pacific_banks.yaml
 maybank,Maybank,commercial,MY,Kuala Lumpur,https://www.maybank.com,,,,,active,seeds/asia_pacific_banks.yaml
+mbsb-bank,MBSB Bank,commercial,MY,Kuala Lumpur,https://www.mbsb.com.my,,,,,active,seeds/asia_pacific_banks.yaml
+ocbc-malaysia,OCBC Malaysia,commercial,MY,Kuala Lumpur,https://www.ocbc.com.my,,,,,active,seeds/asia_pacific_banks.yaml
 public-bank,Public Bank,commercial,MY,Kuala Lumpur,https://www.pbebank.com,,,,,active,seeds/asia_pacific_banks.yaml
 rhb-bank,RHB Bank,commercial,MY,Kuala Lumpur,https://www.rhbgroup.com,,,,,active,seeds/asia_pacific_banks.yaml
+uob-malaysia,UOB Malaysia,commercial,MY,Kuala Lumpur,https://www.uob.com.my,,,,,active,seeds/asia_pacific_banks.yaml
+banco-de-mocambique,Banco de Mocambique,central-bank,MZ,Maputo,https://www.bancomoc.mz,,,,,active,seeds/central_banks.yaml
+bci-mozambique,BCI Mozambique,commercial,MZ,Maputo,https://www.bci.co.mz,,,,,active,seeds/middle_east_africa_banks.yaml
+millennium-bim,Millennium bim,commercial,MZ,Maputo,https://www.millenniumbim.co.mz,,,,,active,seeds/middle_east_africa_banks.yaml
+bank-of-namibia,Bank of Namibia,central-bank,NA,Windhoek,https://www.bon.com.na,,,,,active,seeds/central_banks.yaml
+bank-windhoek,Bank Windhoek,commercial,NA,Windhoek,https://www.bankwindhoek.com.na,,,,,active,seeds/middle_east_africa_banks.yaml
+fnb-namibia,FNB Namibia,commercial,NA,Windhoek,https://www.fnbnamibia.com.na,,,,,active,seeds/middle_east_africa_banks.yaml
 access-bank,Access Bank,commercial,NG,Lagos,https://www.accessbankplc.com,,,,,active,seeds/middle_east_africa_banks.yaml
 central-bank-of-nigeria,Central Bank of Nigeria,central-bank,NG,Abuja,https://www.cbn.gov.ng/,,,,,active,seeds/central_banks.yaml
+fidelity-bank-nigeria,Fidelity Bank,commercial,NG,Lagos,https://www.fidelitybank.ng,,,,,active,seeds/middle_east_africa_banks.yaml
 first-bank-nigeria,First Bank of Nigeria,commercial,NG,Lagos,https://www.firstbanknigeria.com,,,,,active,seeds/middle_east_africa_banks.yaml
+first-city-monument-bank,First City Monument Bank (FCMB),commercial,NG,Lagos,https://www.fcmb.com,,,,,active,seeds/middle_east_africa_banks.yaml
 gtbank,Guaranty Trust Bank (GTBank),commercial,NG,Lagos,https://www.gtbank.com,,,,,active,seeds/middle_east_africa_banks.yaml
+jaiz-bank,Jaiz Bank,commercial,NG,Abuja,https://www.jaizbankplc.com,,,,,active,seeds/middle_east_africa_banks.yaml
+providus-bank,Providus Bank,commercial,NG,Lagos,https://www.providusbank.com,,,,,active,seeds/middle_east_africa_banks.yaml
 stanbic-ibtc,Stanbic IBTC Bank,commercial,NG,Lagos,https://www.stanbicibtcbank.com,,,,,active,seeds/middle_east_africa_banks.yaml
+standard-chartered-nigeria,Standard Chartered Nigeria,commercial,NG,Lagos,https://www.sc.com/ng/,,,,,active,seeds/middle_east_africa_banks.yaml
+sterling-bank-nigeria,Sterling Bank,commercial,NG,Lagos,https://www.sterling.ng,,,,,active,seeds/middle_east_africa_banks.yaml
+union-bank-nigeria,Union Bank of Nigeria,commercial,NG,Lagos,https://www.unionbankng.com,,,,,active,seeds/middle_east_africa_banks.yaml
 uba,United Bank for Africa (UBA),commercial,NG,Lagos,https://www.ubagroup.com,,,,,active,seeds/middle_east_africa_banks.yaml
+wema-bank,Wema Bank,commercial,NG,Lagos,https://www.wemabank.com,,,,,active,seeds/middle_east_africa_banks.yaml
 zenith-bank,Zenith Bank,commercial,NG,Lagos,https://www.zenithbank.com,,,,,active,seeds/middle_east_africa_banks.yaml
+banpro,Banpro,commercial,NI,Managua,https://www.banpro.com.ni,,,,,active,seeds/americas_banks.yaml
+banco-central-de-nicaragua,Central Bank of Nicaragua,central-bank,NI,Managua,https://www.bcn.gob.ni,,,,,active,seeds/central_banks.yaml
 abn-amro,ABN AMRO,commercial,NL,Amsterdam,https://www.abnamro.com,,,,,active,seeds/europe_banks.yaml
+aegon-bank,Aegon Bank,commercial,NL,The Hague,https://www.aegonbank.nl,,,,,active,seeds/europe_banks.yaml
 bunq,bunq,neobank,NL,Amsterdam,https://www.bunq.com,,,,,active,seeds/neobanks.yaml
 dnb-nl,De Nederlandsche Bank,central-bank,NL,Amsterdam,https://www.dnb.nl/en,,,,,active,seeds/central_banks.yaml
+de-volksbank,de Volksbank,commercial,NL,Utrecht,https://www.devolksbank.nl,,,,,active,seeds/europe_banks.yaml
 ing,ING Group,commercial,NL,Amsterdam,https://www.ing.com,,,,,active,seeds/global_banks.yaml
 knab,Knab,neobank,NL,Amsterdam,https://www.knab.nl,,,,,active,seeds/neobanks.yaml
+leaseplan-bank,LeasePlan Bank,commercial,NL,Amsterdam,https://www.leaseplanbank.nl,,,,,active,seeds/europe_banks.yaml
+nibc,NIBC Bank,commercial,NL,The Hague,https://www.nibc.com,,,,,active,seeds/europe_banks.yaml
 rabobank,Rabobank,commercial,NL,Utrecht,https://www.rabobank.com,,,,,active,seeds/europe_banks.yaml
+regiobank,RegioBank,commercial,NL,Amsterdam,https://www.regiobank.nl,,,,,active,seeds/europe_banks.yaml
+triodos-bank,Triodos Bank,commercial,NL,Driebergen,https://www.triodos.com,,,,,active,seeds/europe_banks.yaml
 van-lanschot-kempen,Van Lanschot Kempen,private-bank,NL,s-Hertogenbosch,https://www.vanlanschotkempen.com,,,,,active,seeds/private_banks.yaml
 dnb-bank,DNB Bank,commercial,NO,Oslo,https://www.dnb.no,,,,,active,seeds/europe_banks.yaml
 norges-bank,Norges Bank,central-bank,NO,Oslo,https://www.norges-bank.no/en,,,,,active,seeds/central_banks.yaml
+obos-banken,OBOS-banken,commercial,NO,Oslo,https://www.obosbanken.no,,,,,active,seeds/europe_banks.yaml
+sbanken,Sbanken,commercial,NO,Bergen,https://www.sbanken.no,,,,,active,seeds/europe_banks.yaml
 sparebank1,SpareBank 1,commercial,NO,Oslo,https://www.sparebank1.no,,,,,active,seeds/europe_banks.yaml
+sparebank-1-smn,SpareBank 1 SMN,commercial,NO,Trondheim,https://www.smn.no,,,,,active,seeds/europe_banks.yaml
+sparebank-1-sr-bank,SpareBank 1 SR-Bank,commercial,NO,Stavanger,https://www.srbank.no,,,,,active,seeds/europe_banks.yaml
+sparebanken-vest,Sparebanken Vest,commercial,NO,Bergen,https://www.spv.no,,,,,active,seeds/europe_banks.yaml
+agricultural-development-bank,Agricultural Development Bank,commercial,NP,Kathmandu,https://www.adbl.gov.np,,,,,active,seeds/asia_pacific_banks.yaml
+himalayan-bank,Himalayan Bank,commercial,NP,Kathmandu,https://www.himalayanbank.com,,,,,active,seeds/asia_pacific_banks.yaml
 nabil-bank,Nabil Bank,commercial,NP,Kathmandu,https://www.nabilbank.com,,,,,active,seeds/asia_pacific_banks.yaml
+nepal-rastra-bank,Nepal Rastra Bank,central-bank,NP,Kathmandu,https://www.nrb.org.np,,,,,active,seeds/central_banks.yaml
 rastriya-banijya-bank,Rastriya Banijya Bank,commercial,NP,Kathmandu,https://www.rbb.com.np,,,,,active,seeds/asia_pacific_banks.yaml
 anz-new-zealand,ANZ New Zealand,commercial,NZ,Auckland,https://www.anz.co.nz,,,,,active,seeds/asia_pacific_banks.yaml
 asb-bank,ASB Bank,commercial,NZ,Auckland,https://www.asb.co.nz,,,,,active,seeds/asia_pacific_banks.yaml
 bnz,Bank of New Zealand (BNZ),commercial,NZ,Auckland,https://www.bnz.co.nz,,,,,active,seeds/asia_pacific_banks.yaml
+heartland-bank,Heartland Bank,commercial,NZ,Auckland,https://www.heartland.co.nz,,,,,active,seeds/asia_pacific_banks.yaml
+kiwibank,Kiwibank,commercial,NZ,Wellington,https://www.kiwibank.co.nz,,,,,active,seeds/asia_pacific_banks.yaml
 reserve-bank-of-new-zealand,Reserve Bank of New Zealand,central-bank,NZ,Wellington,https://www.rbnz.govt.nz,,,,,active,seeds/central_banks.yaml
+co-operative-bank-nz,The Co-operative Bank New Zealand,commercial,NZ,Wellington,https://www.co-operativebank.co.nz,,,,,active,seeds/asia_pacific_banks.yaml
 tsb-new-zealand,TSB New Zealand,commercial,NZ,New Plymouth,https://www.tsb.co.nz,,,,,active,seeds/asia_pacific_banks.yaml
+westpac-new-zealand,Westpac New Zealand,commercial,NZ,Auckland,https://www.westpac.co.nz,,,,,active,seeds/asia_pacific_banks.yaml
+ahli-bank-oman,Ahli Bank Oman,commercial,OM,Muscat,https://www.ahlibank.om,,,,,active,seeds/middle_east_africa_banks.yaml
+bank-dhofar,Bank Dhofar,commercial,OM,Muscat,https://www.bankdhofar.com,,,,,active,seeds/middle_east_africa_banks.yaml
 bank-muscat,Bank Muscat,commercial,OM,Muscat,https://www.bankmuscat.com,,,,,active,seeds/middle_east_africa_banks.yaml
+bank-nizwa,Bank Nizwa,commercial,OM,Muscat,https://www.banknizwa.om,,,,,active,seeds/middle_east_africa_banks.yaml
+central-bank-of-oman,Central Bank of Oman,central-bank,OM,Muscat,https://www.cbo.gov.om,,,,,active,seeds/central_banks.yaml
 national-bank-of-oman,National Bank of Oman,commercial,OM,Muscat,https://www.nbo.om,,,,,active,seeds/middle_east_africa_banks.yaml
+oman-arab-bank,Oman Arab Bank,commercial,OM,Muscat,https://www.oman-arabbank.com,,,,,active,seeds/middle_east_africa_banks.yaml
+sohar-international-bank,Sohar International,commercial,OM,Sohar,https://www.soharinternational.com,,,,,active,seeds/middle_east_africa_banks.yaml
 banco-general,Banco General,commercial,PA,Panama City,https://www.bgeneral.com,,,,,active,seeds/americas_banks.yaml
+banco-nacional-de-panama,Banco Nacional de Panama,commercial,PA,Panama City,https://www.banconal.com.pa,,,,,active,seeds/americas_banks.yaml
+banistmo,Banistmo,commercial,PA,Panama City,https://www.banistmo.com,,,,,active,seeds/americas_banks.yaml
 bcp-peru,Banco de Credito del Peru (BCP),commercial,PE,Lima,https://www.viabcp.com,,,,,active,seeds/americas_banks.yaml
 banco-de-la-nacion-peru,Banco de la Nacion,commercial,PE,Lima,https://www.bn.com.pe,,,,,active,seeds/americas_banks.yaml
+banco-pichincha-peru,Banco Pichincha Peru,commercial,PE,Lima,https://www.pichincha.pe,,,,,active,seeds/americas_banks.yaml
+bbva-peru,BBVA Peru,commercial,PE,Lima,https://www.bbva.pe,,,,,active,seeds/americas_banks.yaml
+banco-central-de-reserva-del-peru,Central Reserve Bank of Peru,central-bank,PE,Lima,https://www.bcrp.gob.pe,,,,,active,seeds/central_banks.yaml
+interbank,Interbank,commercial,PE,Lima,https://interbank.pe,,,,,active,seeds/americas_banks.yaml
+mibanco,Mibanco,commercial,PE,Lima,https://www.mibanco.com.pe,,,,,active,seeds/americas_banks.yaml
+scotiabank-peru,Scotiabank Peru,commercial,PE,Lima,https://www.scotiabank.com.pe,,,,,active,seeds/americas_banks.yaml
+bank-of-papua-new-guinea,Bank of Papua New Guinea,central-bank,PG,Port Moresby,https://www.bankpng.gov.pg,,,,,active,seeds/central_banks.yaml
+asia-united-bank,Asia United Bank,commercial,PH,Manila,https://www.aub.com.ph,,,,,active,seeds/asia_pacific_banks.yaml
 asian-development-bank,Asian Development Bank,supranational,PH,Manila,https://www.adb.org,,,,,active,seeds/supranational_banks.yaml
 bangko-sentral,Bangko Sentral ng Pilipinas,central-bank,PH,Manila,https://www.bsp.gov.ph,,,,,active,seeds/central_banks.yaml
 bpi,Bank of the Philippine Islands (BPI),commercial,PH,Manila,https://www.bpi.com.ph,,,,,active,seeds/asia_pacific_banks.yaml
 bdo-unibank,BDO Unibank,commercial,PH,Manila,https://www.bdo.com.ph,,,,,active,seeds/asia_pacific_banks.yaml
+chinabank,Chinabank,commercial,PH,Manila,https://www.chinabank.ph,,,,,active,seeds/asia_pacific_banks.yaml
+development-bank-of-the-philippines,Development Bank of the Philippines,commercial,PH,Manila,https://www.dbp.ph,,,,,active,seeds/asia_pacific_banks.yaml
+eastwest-bank,EastWest Bank,commercial,PH,Manila,https://www.eastwestbanker.com,,,,,active,seeds/asia_pacific_banks.yaml
+gotyme-bank,GoTyme Bank,neobank,PH,Manila,https://www.gotyme.com.ph,,,,,active,seeds/neobanks.yaml
 landbank,Land Bank of the Philippines,commercial,PH,Manila,https://www.landbank.com,,,,,active,seeds/asia_pacific_banks.yaml
 maya-bank,Maya Bank,neobank,PH,Manila,https://www.mayabank.ph,,,,,active,seeds/neobanks.yaml
 metrobank,Metrobank,commercial,PH,Manila,https://www.metrobank.com.ph,,,,,active,seeds/asia_pacific_banks.yaml
+philippine-national-bank,Philippine National Bank,commercial,PH,Manila,https://www.pnb.com.ph,,,,,active,seeds/asia_pacific_banks.yaml
+rcbc,Rizal Commercial Banking Corporation (RCBC),commercial,PH,Makati,https://www.rcbc.com,,,,,active,seeds/asia_pacific_banks.yaml
 security-bank,Security Bank,commercial,PH,Makati,https://www.securitybank.com,,,,,active,seeds/asia_pacific_banks.yaml
 tonik-bank,Tonik Bank,neobank,PH,Manila,https://tonikbank.com,,,,,active,seeds/neobanks.yaml
+unionbank-philippines,UnionBank of the Philippines,commercial,PH,Manila,https://www.unionbankph.com,,,,,active,seeds/asia_pacific_banks.yaml
+allied-bank,Allied Bank,commercial,PK,Lahore,https://www.abl.com,,,,,active,seeds/asia_pacific_banks.yaml
+askari-bank,Askari Bank,commercial,PK,Rawalpindi,https://www.askaribank.com,,,,,active,seeds/asia_pacific_banks.yaml
+bank-al-habib,Bank Al Habib,commercial,PK,Karachi,https://www.bankalhabib.com,,,,,active,seeds/asia_pacific_banks.yaml
 bank-alfalah,Bank Alfalah,commercial,PK,Karachi,https://www.bankalfalah.com,,,,,active,seeds/asia_pacific_banks.yaml
+bank-of-punjab,Bank of Punjab,commercial,PK,Lahore,https://www.bop.com.pk,,,,,active,seeds/asia_pacific_banks.yaml
+faysal-bank,Faysal Bank,commercial,PK,Karachi,https://www.faysalbank.com,,,,,active,seeds/asia_pacific_banks.yaml
 habib-bank,Habib Bank (HBL),commercial,PK,Karachi,https://www.hbl.com,,,,,active,seeds/asia_pacific_banks.yaml
 mcb-bank,MCB Bank,commercial,PK,Lahore,https://www.mcb.com.pk,,,,,active,seeds/asia_pacific_banks.yaml
 meezan-bank,Meezan Bank,commercial,PK,Karachi,https://www.meezanbank.com,,,,,active,seeds/islamic_banks.yaml
+state-bank-of-pakistan,State Bank of Pakistan,central-bank,PK,Karachi,https://www.sbp.org.pk,,,,,active,seeds/central_banks.yaml
+united-bank-limited,United Bank Limited (UBL),commercial,PK,Karachi,https://www.ubldigital.com,,,,,active,seeds/asia_pacific_banks.yaml
 alior-bank,Alior Bank,commercial,PL,Warsaw,https://www.aliorbank.pl,,,,,active,seeds/europe_banks.yaml
+bank-millennium,Bank Millennium,commercial,PL,Warsaw,https://www.bankmillennium.pl,,,,,active,seeds/europe_banks.yaml
+bank-ochrony-srodowiska,Bank Ochrony Srodowiska (BOS),commercial,PL,Warsaw,https://www.bosbank.pl,,,,,active,seeds/europe_banks.yaml
 bank-pekao,Bank Pekao,commercial,PL,Warsaw,https://www.pekao.com.pl,,,,,active,seeds/europe_banks.yaml
 bnp-paribas-polska,BNP Paribas Bank Polska,commercial,PL,Warsaw,https://www.bnpparibas.pl,,,,,active,seeds/europe_banks.yaml
+citi-handlowy,Citi Handlowy,commercial,PL,Warsaw,https://www.citihandlowy.pl,,,,,active,seeds/europe_banks.yaml
+credit-agricole-polska,Credit Agricole Bank Polska,commercial,PL,Wroclaw,https://www.credit-agricole.pl,,,,,active,seeds/europe_banks.yaml
 ing-bank-slaski,ING Bank Slaski,commercial,PL,Katowice,https://www.ing.pl,,,,,active,seeds/europe_banks.yaml
 mbank,mBank,commercial,PL,Warsaw,https://www.mbank.pl,,,,,active,seeds/europe_banks.yaml
 national-bank-of-poland,National Bank of Poland,central-bank,PL,Warsaw,https://www.nbp.pl,,,,,active,seeds/central_banks.yaml
 pko-bp,PKO Bank Polski,commercial,PL,Warsaw,https://www.pkobp.pl,,,,,active,seeds/europe_banks.yaml
 santander-bank-polska,Santander Bank Polska,commercial,PL,Warsaw,https://www.santander.pl,,,,,active,seeds/europe_banks.yaml
+velobank,VeloBank,commercial,PL,Warsaw,https://www.velobank.pl,,,,,active,seeds/europe_banks.yaml
+arab-islamic-bank,Arab Islamic Bank,commercial,PS,Ramallah,https://www.aib.ps,,,,,active,seeds/middle_east_africa_banks.yaml
+bank-of-palestine,Bank of Palestine,commercial,PS,Ramallah,https://www.bankofpalestine.com,,,,,active,seeds/middle_east_africa_banks.yaml
+palestine-monetary-authority,Palestine Monetary Authority,central-bank,PS,Ramallah,https://www.pma.ps,,,,,active,seeds/central_banks.yaml
+activobank,ActivoBank,commercial,PT,Lisbon,https://www.activobank.pt,,,,,active,seeds/europe_banks.yaml
+banco-bpi,Banco BPI,commercial,PT,Porto,https://www.bpi.pt,,,,,active,seeds/europe_banks.yaml
 banco-de-portugal,Banco de Portugal,central-bank,PT,Lisbon,https://www.bportugal.pt/en,,,,,active,seeds/central_banks.yaml
+santander-totta,Banco Santander Totta,commercial,PT,Lisbon,https://www.santandertotta.pt,,,,,active,seeds/europe_banks.yaml
 cgd,Caixa Geral de Depositos,commercial,PT,Lisbon,https://www.cgd.pt,,,,,active,seeds/europe_banks.yaml
+credito-agricola,Credito Agricola,commercial,PT,Lisbon,https://www.creditoagricola.pt,,,,,active,seeds/europe_banks.yaml
+eurobic,EuroBic,commercial,PT,Lisbon,https://www.eurobic.pt,,,,,active,seeds/europe_banks.yaml
 millennium-bcp,Millennium bcp,commercial,PT,Lisbon,https://www.millenniumbcp.pt,,,,,active,seeds/europe_banks.yaml
+montepio,Montepio,commercial,PT,Lisbon,https://www.montepio.org,,,,,active,seeds/europe_banks.yaml
 novo-banco,Novo Banco,commercial,PT,Lisbon,https://www.novobanco.pt,,,,,active,seeds/europe_banks.yaml
+banco-continental,Banco Continental,commercial,PY,Asuncion,https://www.continental.com.py,,,,,active,seeds/americas_banks.yaml
+banco-itau-paraguay,Banco Itau Paraguay,commercial,PY,Asuncion,https://www.itau.com.py,,,,,active,seeds/americas_banks.yaml
+banco-central-del-paraguay,Central Bank of Paraguay,central-bank,PY,Asuncion,https://www.bcp.gov.py,,,,,active,seeds/central_banks.yaml
+ahli-bank-qatar,Ahli Bank Qatar,commercial,QA,Doha,https://www.ahlibank.com.qa,,,,,active,seeds/middle_east_africa_banks.yaml
 commercial-bank-of-qatar,Commercial Bank of Qatar,commercial,QA,Doha,https://www.cbq.qa,,,,,active,seeds/middle_east_africa_banks.yaml
+doha-bank,Doha Bank,commercial,QA,Doha,https://www.dohabank.com.qa,,,,,active,seeds/middle_east_africa_banks.yaml
 masraf-al-rayan,Masraf Al Rayan,commercial,QA,Doha,https://www.alrayan.com,,,,,active,seeds/islamic_banks.yaml
 qatar-central-bank,Qatar Central Bank,central-bank,QA,Doha,https://www.qcb.gov.qa,,,,,active,seeds/central_banks.yaml
+qatar-international-islamic-bank,Qatar International Islamic Bank,commercial,QA,Doha,https://www.qiib.com.qa,,,,,active,seeds/middle_east_africa_banks.yaml
 qatar-islamic-bank,Qatar Islamic Bank,commercial,QA,Doha,https://www.qib.com.qa,,,,,active,seeds/islamic_banks.yaml
 qatar-national-bank,Qatar National Bank (QNB),commercial,QA,Doha,https://www.qnb.com,,,,,active,seeds/middle_east_africa_banks.yaml
+alpha-bank-romania,Alpha Bank Romania,commercial,RO,Bucharest,https://www.alphabank.ro,,,,,active,seeds/europe_banks.yaml
 bcr,Banca Comerciala Romana (BCR),commercial,RO,Bucharest,https://www.bcr.ro,,,,,active,seeds/regional_banks.yaml
 national-bank-of-romania,Banca Nationala a Romaniei,central-bank,RO,Bucharest,https://www.bnr.ro/en,,,,,active,seeds/central_banks.yaml
 banca-transilvania,Banca Transilvania,commercial,RO,Cluj-Napoca,https://www.bancatransilvania.ro,,,,,active,seeds/regional_banks.yaml
@@ -489,87 +1000,188 @@ procredit-bank-romania,ProCredit Bank Romania,commercial,RO,Bucharest,https://ww
 raiffeisen-romania,Raiffeisen Bank Romania,commercial,RO,Bucharest,https://www.raiffeisen.ro,,,,,active,seeds/regional_banks.yaml
 salt-bank,Salt Bank,neobank,RO,Bucharest,https://www.salt.bank,,,,,active,seeds/neobanks.yaml
 unicredit-bank-romania,UniCredit Bank Romania,commercial,RO,Bucharest,https://www.unicredit.ro,,,,,active,seeds/regional_banks.yaml
+vista-bank-romania,Vista Bank Romania,commercial,RO,Bucharest,https://www.vistabank.ro,,,,,active,seeds/europe_banks.yaml
+addiko-serbia,Addiko Bank Serbia,commercial,RS,Belgrade,https://www.addiko.rs,,,,,active,seeds/regional_banks.yaml
+api-bank-serbia,API Bank,commercial,RS,Belgrade,https://www.apibank.rs,,,,,active,seeds/regional_banks.yaml
 banca-intesa-serbia,Banca Intesa Beograd,commercial,RS,Belgrade,https://www.bancaintesa.rs,,,,,active,seeds/regional_banks.yaml
 banka-postanska-stedionica,Banka Postanska stedionica,commercial,RS,Belgrade,https://www.posted.co.rs,,,,,active,seeds/regional_banks.yaml
 erste-bank-serbia,Erste Bank Serbia,commercial,RS,Belgrade,https://www.erstebank.rs,,,,,active,seeds/regional_banks.yaml
+halkbank-serbia,Halkbank Serbia,commercial,RS,Belgrade,https://www.halkbank.rs,,,,,active,seeds/regional_banks.yaml
+mobi-banka,Mobi Banka,neobank,RS,Belgrade,https://www.mobibanka.rs,,,,,active,seeds/neobanks.yaml
 national-bank-of-serbia,National Bank of Serbia,central-bank,RS,Belgrade,https://www.nbs.rs,,,,,active,seeds/central_banks.yaml
 nlb-serbia,NLB Komercijalna banka,commercial,RS,Belgrade,https://www.nlb.rs,,,,,active,seeds/regional_banks.yaml
 otp-banka-serbia,OTP banka Srbija,commercial,RS,Novi Sad,https://www.otpbanka.rs,,,,,active,seeds/regional_banks.yaml
 raiffeisen-bank-serbia,Raiffeisen Banka,commercial,RS,Belgrade,https://www.raiffeisenbank.rs,,,,,active,seeds/regional_banks.yaml
 unicredit-bank-serbia,UniCredit Bank Serbia,commercial,RS,Belgrade,https://www.unicreditbank.rs,,,,,active,seeds/regional_banks.yaml
+alfa-bank,Alfa-Bank,commercial,RU,Moscow,https://alfabank.ru,,,,,active,seeds/regional_banks.yaml
 bank-of-russia,Bank of Russia,central-bank,RU,Moscow,https://www.cbr.ru,,,,,active,seeds/central_banks.yaml
+bank-saint-petersburg,Bank Saint Petersburg,commercial,RU,Saint Petersburg,https://www.bspb.ru,,,,,active,seeds/regional_banks.yaml
+gazprombank,Gazprombank,commercial,RU,Moscow,https://www.gazprombank.ru,,,,,active,seeds/regional_banks.yaml
+moscow-credit-bank,Moscow Credit Bank,commercial,RU,Moscow,https://www.mkb.ru,,,,,active,seeds/regional_banks.yaml
+promsvyazbank,Promsvyazbank,commercial,RU,Moscow,https://www.psbank.ru,,,,,active,seeds/regional_banks.yaml
+rosbank,Rosbank,commercial,RU,Moscow,https://www.rosbank.ru,,,,,active,seeds/regional_banks.yaml
+russian-agricultural-bank,Russian Agricultural Bank,commercial,RU,Moscow,https://www.rshb.ru,,,,,active,seeds/regional_banks.yaml
 sberbank,Sberbank of Russia,commercial,RU,Moscow,https://www.sberbank.com,,,,,active,seeds/global_banks.yaml
+sovcombank,Sovcombank,commercial,RU,Kostroma,https://sovcombank.ru,,,,,active,seeds/regional_banks.yaml
+tbank,T-Bank (Tinkoff),commercial,RU,Moscow,https://www.tbank.ru,,,,,active,seeds/regional_banks.yaml
+vtb-bank,VTB Bank,commercial,RU,Moscow,https://www.vtb.ru,,,,,active,seeds/regional_banks.yaml
+bank-of-kigali,Bank of Kigali,commercial,RW,Kigali,https://www.bk.rw,,,,,active,seeds/middle_east_africa_banks.yaml
+national-bank-of-rwanda,National Bank of Rwanda,central-bank,RW,Kigali,https://www.bnr.rw,,,,,active,seeds/central_banks.yaml
 al-rajhi-bank,Al Rajhi Bank,commercial,SA,Riyadh,https://www.alrajhibank.com.sa,,,,,active,seeds/islamic_banks.yaml
 alinma-bank,Alinma Bank,commercial,SA,Riyadh,https://www.alinma.com,,,,,active,seeds/islamic_banks.yaml
+arab-national-bank,Arab National Bank,commercial,SA,Riyadh,https://www.anb.com.sa,,,,,active,seeds/middle_east_africa_banks.yaml
+bank-albilad,Bank Albilad,commercial,SA,Riyadh,https://www.bankalbilad.com,,,,,active,seeds/middle_east_africa_banks.yaml
+bank-aljazira,Bank AlJazira,commercial,SA,Jeddah,https://www.bankaljazira.com,,,,,active,seeds/middle_east_africa_banks.yaml
+banque-saudi-fransi,Banque Saudi Fransi,commercial,SA,Riyadh,https://www.alfransi.com.sa,,,,,active,seeds/middle_east_africa_banks.yaml
 isdb,Islamic Development Bank,supranational,SA,Jeddah,https://www.isdb.org,,,,,active,seeds/supranational_banks.yaml
+riyad-bank,Riyad Bank,commercial,SA,Riyadh,https://www.riyadbank.com,,,,,active,seeds/middle_east_africa_banks.yaml
 saudi-awwal-bank,Saudi Awwal Bank (SAB),commercial,SA,Riyadh,https://www.sab.com,,,,,active,seeds/middle_east_africa_banks.yaml
 sama,Saudi Central Bank (SAMA),central-bank,SA,Riyadh,https://www.sama.gov.sa/en-us/Pages/default.aspx,,,,,active,seeds/central_banks.yaml
 saudi-national-bank,Saudi National Bank (SNB),commercial,SA,Riyadh,https://www.alahli.com,,,,,active,seeds/middle_east_africa_banks.yaml
+saudi-investment-bank,The Saudi Investment Bank,commercial,SA,Riyadh,https://www.saib.com.sa,,,,,active,seeds/middle_east_africa_banks.yaml
+central-bank-of-solomon-islands,Central Bank of Solomon Islands,central-bank,SB,Honiara,https://www.cbsi.com.sb,,,,,active,seeds/central_banks.yaml
+central-bank-of-seychelles,Central Bank of Seychelles,central-bank,SC,Victoria,https://www.cbs.sc,,,,,active,seeds/central_banks.yaml
+bank-of-khartoum,Bank of Khartoum,commercial,SD,Khartoum,https://www.bankofkhartoum.com,,,,,active,seeds/middle_east_africa_banks.yaml
+bank-of-sudan,Bank of Sudan,central-bank,SD,Khartoum,https://www.bankofsudan.sd,,,,,active,seeds/central_banks.yaml
+avanza-bank,Avanza Bank,commercial,SE,Stockholm,https://www.avanza.se,,,,,active,seeds/europe_banks.yaml
+collector-bank,Collector Bank,commercial,SE,Gothenburg,https://www.collector.se,,,,,active,seeds/europe_banks.yaml
 handelsbanken,Handelsbanken,commercial,SE,Stockholm,https://www.handelsbanken.com,,,,,active,seeds/europe_banks.yaml
+ica-banken,ICA Banken,commercial,SE,Stockholm,https://www.icabanken.se,,,,,active,seeds/europe_banks.yaml
 klarna,Klarna Bank,neobank,SE,Stockholm,https://www.klarna.com,,,,,active,seeds/neobanks.yaml
+lansforsakringar-bank,Lansforsakringar Bank,commercial,SE,Stockholm,https://www.lansforsakringar.se,,,,,active,seeds/europe_banks.yaml
+nordnet-bank,Nordnet Bank,commercial,SE,Stockholm,https://www.nordnet.se,,,,,active,seeds/europe_banks.yaml
+resurs-bank,Resurs Bank,commercial,SE,Helsingborg,https://www.resursbank.se,,,,,active,seeds/europe_banks.yaml
+sbab,SBAB,commercial,SE,Stockholm,https://www.sbab.se,,,,,active,seeds/europe_banks.yaml
 seb,SEB,commercial,SE,Stockholm,https://sebgroup.com,,,,,active,seeds/europe_banks.yaml
 sveriges-riksbank,Sveriges Riksbank,central-bank,SE,Stockholm,https://www.riksbank.se,,,,,active,seeds/central_banks.yaml
 swedbank,Swedbank,commercial,SE,Stockholm,https://www.swedbank.com,,,,,active,seeds/europe_banks.yaml
 tink,Tink,neobank,SE,Stockholm,https://tink.com,,,,,active,seeds/neobanks.yaml
+cimb-singapore,CIMB Singapore,commercial,SG,Singapore,https://www.cimb.com.sg,,,,,active,seeds/asia_pacific_banks.yaml
 dbs,DBS Bank,commercial,SG,Singapore,https://www.dbs.com,,,,,active,seeds/global_banks.yaml
 gxs-bank,GXS Bank,neobank,SG,Singapore,https://www.gxs.com.sg,,,,,active,seeds/neobanks.yaml
+hsbc-singapore,HSBC Singapore,commercial,SG,Singapore,https://www.hsbc.com.sg,,,,,active,seeds/asia_pacific_banks.yaml
+maybank-singapore,Maybank Singapore,commercial,SG,Singapore,https://www.maybank.com.sg,,,,,active,seeds/asia_pacific_banks.yaml
 monetary-authority-of-singapore,Monetary Authority of Singapore,central-bank,SG,Singapore,https://www.mas.gov.sg/,,,,,active,seeds/central_banks.yaml
 ocbc,OCBC,commercial,SG,Singapore,https://www.ocbc.com,,,,,active,seeds/asia_pacific_banks.yaml
+standard-chartered-singapore,Standard Chartered Singapore,commercial,SG,Singapore,https://www.sc.com/sg/,,,,,active,seeds/asia_pacific_banks.yaml
 trust-bank,Trust Bank,neobank,SG,Singapore,https://www.trustbank.sg,,,,,active,seeds/neobanks.yaml
 uob,UOB,commercial,SG,Singapore,https://www.uobgroup.com,,,,,active,seeds/asia_pacific_banks.yaml
 banka-slovenije,Banka Slovenije,central-bank,SI,Ljubljana,https://www.bsi.si/en,,,,,active,seeds/central_banks.yaml
+delavska-hranilnica,Delavska hranilnica,commercial,SI,Ljubljana,https://www.delavska-hranilnica.si,,,,,active,seeds/regional_banks.yaml
+intesa-sanpaolo-slovenia,Intesa Sanpaolo Bank Slovenia,commercial,SI,Ljubljana,https://www.intesasanpaolobank.si,,,,,active,seeds/regional_banks.yaml
 nlb,NLB,commercial,SI,Ljubljana,https://www.nlb.si,,,,,active,seeds/regional_banks.yaml
+skb-banka,SKB Banka,commercial,SI,Ljubljana,https://www.skb.si,,,,,active,seeds/regional_banks.yaml
+365-bank,365.bank,commercial,SK,Bratislava,https://www.365.bank,,,,,active,seeds/europe_banks.yaml
+csob-slovensko,CSOB Slovakia,commercial,SK,Bratislava,https://www.csob.sk,,,,,active,seeds/europe_banks.yaml
+mbank-slovakia,mBank Slovakia,commercial,SK,Bratislava,https://www.mbank.sk,,,,,active,seeds/europe_banks.yaml
 nbs-sk,Narodna banka Slovenska,central-bank,SK,Bratislava,https://nbs.sk/en,,,,,active,seeds/central_banks.yaml
+otp-banka-slovensko,OTP Banka Slovensko,commercial,SK,Bratislava,https://www.otpbanka.sk,,,,,active,seeds/europe_banks.yaml
 postova-banka,Postova banka,commercial,SK,Bratislava,https://www.postovabanka.sk,,,,,active,seeds/europe_banks.yaml
+prima-banka,Prima banka,commercial,SK,Zilina,https://www.primabanka.sk,,,,,active,seeds/europe_banks.yaml
 slovenska-sporitelna,Slovenska sporitelna,commercial,SK,Bratislava,https://www.slsp.sk,,,,,active,seeds/europe_banks.yaml
 tatra-banka,Tatra banka,commercial,SK,Bratislava,https://www.tatrabanka.sk,,,,,active,seeds/europe_banks.yaml
 vub-banka,VUB Banka,commercial,SK,Bratislava,https://www.vub.sk,,,,,active,seeds/europe_banks.yaml
+bank-of-sierra-leone,Bank of Sierra Leone,central-bank,SL,Freetown,https://www.bsl.gov.sl,,,,,active,seeds/central_banks.yaml
+banca-centrale-di-san-marino,Banca Centrale della Repubblica di San Marino,central-bank,SM,San Marino,https://www.bcsm.sm,,,,,active,seeds/central_banks.yaml
+cbao,CBAO Groupe Attijariwafa Bank,commercial,SN,Dakar,https://www.cbao.sn,,,,,active,seeds/middle_east_africa_banks.yaml
+bceao,Central Bank of West African States (BCEAO),central-bank,SN,Dakar,https://www.bceao.int,,,,,active,seeds/central_banks.yaml
+ecobank-senegal,Ecobank Senegal,commercial,SN,Dakar,https://www.ecobank.com/sn,,,,,active,seeds/middle_east_africa_banks.yaml
+central-bank-of-somalia,Central Bank of Somalia,central-bank,SO,Mogadishu,https://www.centralbank.gov.so,,,,,active,seeds/central_banks.yaml
+central-bank-of-suriname,Central Bank of Suriname,central-bank,SR,Paramaribo,https://www.cbvs.sr,,,,,active,seeds/central_banks.yaml
+bank-of-south-sudan,Bank of South Sudan,central-bank,SS,Juba,https://www.boss.gov.ss,,,,,active,seeds/central_banks.yaml
+central-bank-of-sao-tome-and-principe,Central Bank of Sao Tome and Principe,central-bank,ST,Sao Tome,https://www.bcstp.st,,,,,active,seeds/central_banks.yaml
+banco-agricola,Banco Agricola,commercial,SV,San Salvador,https://www.bancoagricola.com,,,,,active,seeds/americas_banks.yaml
+banco-central-de-reserva-de-el-salvador,Central Reserve Bank of El Salvador,central-bank,SV,San Salvador,https://www.bcr.gob.sv,,,,,active,seeds/central_banks.yaml
+central-bank-of-syria,Central Bank of Syria,central-bank,SY,Damascus,https://www.cb.gov.sy,,,,,active,seeds/central_banks.yaml
+central-bank-of-eswatini,Central Bank of Eswatini,central-bank,SZ,Mbabane,https://www.centralbankofeswatini.co.sz,,,,,active,seeds/central_banks.yaml
 ecobank,Ecobank,commercial,TG,Lome,https://www.ecobank.com,,,,,active,seeds/middle_east_africa_banks.yaml
 bangkok-bank,Bangkok Bank,commercial,TH,Bangkok,https://www.bangkokbank.com,,,,,active,seeds/asia_pacific_banks.yaml
 krungsri,Bank of Ayudhya (Krungsri),commercial,TH,Bangkok,https://www.krungsri.com,,,,,active,seeds/asia_pacific_banks.yaml
 bank-of-thailand,Bank of Thailand,central-bank,TH,Bangkok,https://www.bot.or.th,,,,,active,seeds/central_banks.yaml
+cimb-thai,CIMB Thai Bank,commercial,TH,Bangkok,https://www.cimbthai.com,,,,,active,seeds/asia_pacific_banks.yaml
+government-savings-bank,Government Savings Bank,commercial,TH,Bangkok,https://www.gsb.or.th,,,,,active,seeds/asia_pacific_banks.yaml
 kasikornbank,Kasikornbank,commercial,TH,Bangkok,https://www.kasikornbank.com,,,,,active,seeds/asia_pacific_banks.yaml
+kiatnakin-phatra-bank,Kiatnakin Phatra Bank,commercial,TH,Bangkok,https://www.kkpfg.com,,,,,active,seeds/asia_pacific_banks.yaml
 krungthai-bank,Krungthai Bank,commercial,TH,Bangkok,https://www.krungthai.com,,,,,active,seeds/asia_pacific_banks.yaml
+lh-bank,LH Bank,commercial,TH,Bangkok,https://www.lhbank.co.th,,,,,active,seeds/asia_pacific_banks.yaml
 siam-commercial-bank,Siam Commercial Bank (SCB),commercial,TH,Bangkok,https://www.scb.co.th,,,,,active,seeds/asia_pacific_banks.yaml
+tisco-bank,TISCO Bank,commercial,TH,Bangkok,https://www.tisco.co.th,,,,,active,seeds/asia_pacific_banks.yaml
 ttb,TMBThanachart Bank (ttb),commercial,TH,Bangkok,https://www.ttbbank.com,,,,,active,seeds/asia_pacific_banks.yaml
+uob-thailand,UOB Thailand,commercial,TH,Bangkok,https://www.uob.co.th,,,,,active,seeds/asia_pacific_banks.yaml
+amonatbank,Amonatbank,commercial,TJ,Dushanbe,https://www.amonatbank.tj,,,,,active,seeds/regional_banks.yaml
+bank-eskhata,Bank Eskhata,commercial,TJ,Khujand,https://www.eskhata.tj,,,,,active,seeds/regional_banks.yaml
+national-bank-of-tajikistan,National Bank of Tajikistan,central-bank,TJ,Dushanbe,https://www.nbt.tj,,,,,active,seeds/central_banks.yaml
+central-bank-of-timor-leste,Central Bank of Timor-Leste,central-bank,TL,Dili,https://www.bcm.gov.tl,,,,,active,seeds/central_banks.yaml
+central-bank-of-turkmenistan,Central Bank of Turkmenistan,central-bank,TM,Ashgabat,https://www.cbt.tm,,,,,active,seeds/central_banks.yaml
+amen-bank,Amen Bank,commercial,TN,Tunis,https://www.amenbank.com.tn,,,,,active,seeds/middle_east_africa_banks.yaml
+biat,Banque Internationale Arabe de Tunisie (BIAT),commercial,TN,Tunis,https://www.biat.com.tn,,,,,active,seeds/middle_east_africa_banks.yaml
+central-bank-of-tunisia,Central Bank of Tunisia,central-bank,TN,Tunis,https://www.bct.gov.tn,,,,,active,seeds/central_banks.yaml
+national-reserve-bank-of-tonga,National Reserve Bank of Tonga,central-bank,TO,Nuku'alofa,https://www.reservebank.to,,,,,active,seeds/central_banks.yaml
 akbank,Akbank,commercial,TR,Istanbul,https://www.akbank.com,,,,,active,seeds/middle_east_africa_banks.yaml
+albaraka-turk,Albaraka Turk,commercial,TR,Istanbul,https://www.albarakaturk.com.tr,,,,,active,seeds/middle_east_africa_banks.yaml
+alternatifbank,Alternatif Bank,commercial,TR,Istanbul,https://www.alternatifbank.com.tr,,,,,active,seeds/middle_east_africa_banks.yaml
 central-bank-of-turkiye,Central Bank of the Republic of Turkiye,central-bank,TR,Ankara,https://www.cbrt.gov.tr,,,,,active,seeds/central_banks.yaml
 denizbank,DenizBank,commercial,TR,Istanbul,https://www.denizbank.com,,,,,active,seeds/middle_east_africa_banks.yaml
+fibabanka,Fibabanka,commercial,TR,Istanbul,https://www.fibabanka.com.tr,,,,,active,seeds/middle_east_africa_banks.yaml
 garanti-bbva,Garanti BBVA,commercial,TR,Istanbul,https://www.garantibbva.com.tr,,,,,active,seeds/middle_east_africa_banks.yaml
 halkbank,Halkbank,commercial,TR,Ankara,https://www.halkbank.com.tr,,,,,active,seeds/middle_east_africa_banks.yaml
 hsbc-turkey,HSBC Turkey,commercial,TR,Istanbul,https://www.hsbc.com.tr,,,,,active,seeds/middle_east_africa_banks.yaml
 ing-turkey,ING Bank Turkey,commercial,TR,Istanbul,https://www.ingbank.com.tr,,,,,active,seeds/middle_east_africa_banks.yaml
 kuveyt-turk,Kuveyt Turk,commercial,TR,Istanbul,https://www.kuveytturk.com.tr,,,,,active,seeds/islamic_banks.yaml
+odeabank,Odeabank,commercial,TR,Istanbul,https://www.odeabank.com.tr,,,,,active,seeds/middle_east_africa_banks.yaml
 qnb-finansbank,QNB Finansbank,commercial,TR,Istanbul,https://www.qnbfinansbank.com,,,,,active,seeds/middle_east_africa_banks.yaml
+sekerbank,Sekerbank,commercial,TR,Istanbul,https://www.sekerbank.com.tr,,,,,active,seeds/middle_east_africa_banks.yaml
 teb,Turk Ekonomi Bankasi (TEB),commercial,TR,Istanbul,https://www.teb.com.tr,,,,,active,seeds/middle_east_africa_banks.yaml
+turkiye-finans,Turkiye Finans,commercial,TR,Istanbul,https://www.turkiyefinans.com.tr,,,,,active,seeds/middle_east_africa_banks.yaml
 turkiye-is-bankasi,Turkiye Is Bankasi,commercial,TR,Istanbul,https://www.isbank.com.tr,,,,,active,seeds/middle_east_africa_banks.yaml
+vakif-katilim,Vakif Katilim,commercial,TR,Istanbul,https://www.vakifkatilim.com.tr,,,,,active,seeds/middle_east_africa_banks.yaml
 vakifbank,VakifBank,commercial,TR,Istanbul,https://www.vakifbank.com.tr,,,,,active,seeds/middle_east_africa_banks.yaml
 yapi-kredi,Yapi Kredi,commercial,TR,Istanbul,https://www.yapikredi.com.tr,,,,,active,seeds/middle_east_africa_banks.yaml
 ziraat-bankasi,Ziraat Bankasi,commercial,TR,Ankara,https://www.ziraatbank.com.tr,,,,,active,seeds/middle_east_africa_banks.yaml
+ziraat-katilim,Ziraat Katilim,commercial,TR,Istanbul,https://www.ziraatkatilim.com.tr,,,,,active,seeds/middle_east_africa_banks.yaml
+central-bank-of-trinidad-and-tobago,Central Bank of Trinidad and Tobago,central-bank,TT,Port of Spain,https://www.central-bank.org.tt,,,,,active,seeds/central_banks.yaml
+bank-of-taiwan,Bank of Taiwan,commercial,TW,Taipei,https://www.bot.com.tw,,,,,active,seeds/asia_pacific_banks.yaml
 cathay-united-bank,Cathay United Bank,commercial,TW,Taipei,https://www.cathaybk.com.tw,,,,,active,seeds/asia_pacific_banks.yaml
+central-bank-of-taiwan,Central Bank of Taiwan,central-bank,TW,Taipei,https://www.cbc.gov.tw,,,,,active,seeds/central_banks.yaml
+chang-hwa-bank,Chang Hwa Bank,commercial,TW,Taichung,https://www.chb.com.tw,,,,,active,seeds/asia_pacific_banks.yaml
 ctbc-bank,CTBC Bank,commercial,TW,Taipei,https://www.ctbcbank.com,,,,,active,seeds/asia_pacific_banks.yaml
 esun-bank,E.SUN Bank,commercial,TW,Taipei,https://www.esunbank.com,,,,,active,seeds/asia_pacific_banks.yaml
 first-commercial-bank,First Commercial Bank,commercial,TW,Taipei,https://www.firstbank.com.tw,,,,,active,seeds/asia_pacific_banks.yaml
 fubon-financial,Fubon Financial Holding,commercial,TW,Taipei,https://www.fubon.com,,,,,active,seeds/asia_pacific_banks.yaml
+hua-nan-bank,Hua Nan Bank,commercial,TW,Taipei,https://www.hncb.com.tw,,,,,active,seeds/asia_pacific_banks.yaml
+land-bank-of-taiwan,Land Bank of Taiwan,commercial,TW,Taipei,https://www.landbank.com.tw,,,,,active,seeds/asia_pacific_banks.yaml
 mega-bank,Mega Bank,commercial,TW,Taipei,https://www.megabank.com.tw,,,,,active,seeds/asia_pacific_banks.yaml
+shanghai-commercial-savings-bank,Shanghai Commercial & Savings Bank,commercial,TW,Taipei,https://www.scsb.com.tw,,,,,active,seeds/asia_pacific_banks.yaml
+taiwan-cooperative-bank,Taiwan Cooperative Bank,commercial,TW,Taipei,https://www.tcb-bank.com.tw,,,,,active,seeds/asia_pacific_banks.yaml
+bank-of-tanzania,Bank of Tanzania,central-bank,TZ,Dar es Salaam,https://www.bot.go.tz,,,,,active,seeds/central_banks.yaml
 crdb-bank,CRDB Bank,commercial,TZ,Dar es Salaam,https://www.crdbbank.co.tz,,,,,active,seeds/middle_east_africa_banks.yaml
 nmb-bank,NMB Bank,commercial,TZ,Dar es Salaam,https://www.nmbbank.co.tz,,,,,active,seeds/middle_east_africa_banks.yaml
+pumb,First Ukrainian International Bank (PUMB),commercial,UA,Kyiv,https://www.pumb.ua,,,,,active,seeds/regional_banks.yaml
+kredobank,Kredobank,commercial,UA,Lviv,https://www.kredobank.com.ua,,,,,active,seeds/regional_banks.yaml
 monobank,Monobank,commercial,UA,Kyiv,https://www.monobank.ua,,,,,active,seeds/regional_banks.yaml
 national-bank-of-ukraine,National Bank of Ukraine,central-bank,UA,Kyiv,https://bank.gov.ua/en,,,,,active,seeds/central_banks.yaml
 oschadbank,Oschadbank,commercial,UA,Kyiv,https://www.oschadbank.ua,,,,,active,seeds/regional_banks.yaml
 otp-bank-ukraine,OTP Bank Ukraine,commercial,UA,Kyiv,https://www.otpbank.com.ua,,,,,active,seeds/regional_banks.yaml
+pivdenny-bank,Pivdenny Bank,commercial,UA,Odesa,https://bank.com.ua,,,,,active,seeds/regional_banks.yaml
 privatbank,PrivatBank,commercial,UA,Kyiv,https://privatbank.ua,,,,,active,seeds/regional_banks.yaml
+raiffeisen-bank-ukraine,Raiffeisen Bank Ukraine,commercial,UA,Kyiv,https://www.raiffeisen.ua,,,,,active,seeds/regional_banks.yaml
 sense-bank,Sense Bank,commercial,UA,Kyiv,https://sensebank.ua,,,,,active,seeds/regional_banks.yaml
+taskombank,Taskombank,commercial,UA,Kyiv,https://www.taskombank.com.ua,,,,,active,seeds/regional_banks.yaml
 ukreximbank,Ukreximbank,commercial,UA,Kyiv,https://www.eximb.com,,,,,active,seeds/regional_banks.yaml
 ukrgasbank,Ukrgasbank,commercial,UA,Kyiv,https://www.ukrgasbank.com,,,,,active,seeds/regional_banks.yaml
 ukrsibbank,Ukrsibbank,commercial,UA,Kyiv,https://ukrsibbank.com,,,,,active,seeds/regional_banks.yaml
 universal-bank,Universal Bank,commercial,UA,Kyiv,https://www.universalbank.com.ua,,,,,active,seeds/regional_banks.yaml
+bank-of-uganda,Bank of Uganda,central-bank,UG,Kampala,https://www.bou.or.ug,,,,,active,seeds/central_banks.yaml
 centenary-bank,Centenary Bank,commercial,UG,Kampala,https://www.centenarybank.co.ug,,,,,active,seeds/middle_east_africa_banks.yaml
 stanbic-bank-uganda,Stanbic Bank Uganda,commercial,UG,Kampala,https://www.stanbicbank.co.ug,,,,,active,seeds/middle_east_africa_banks.yaml
+ally-bank,Ally Financial,commercial,US,Detroit,https://www.ally.com,,,,,active,seeds/americas_banks.yaml
+american-express,American Express,commercial,US,New York,https://www.americanexpress.com,,,,,active,seeds/americas_banks.yaml
 associated-bank,Associated Bank,commercial,US,Green Bay,https://www.associatedbank.com/,NYSE:ASB,https://en.wikipedia.org/wiki/Associated_Bank,1861,4200,active,awesome_companies
 bank-of-america,Bank of America,commercial,US,Charlotte,https://www.bankofamerica.com/,NYSE:BAC,https://en.wikipedia.org/wiki/Bank_of_America,1998,213000,active,awesome_companies
 bank-ozk,Bank OZK,commercial,US,Little Rock,https://www.ozk.com,NASDAQ:OZK,https://en.wikipedia.org/wiki/Bank_OZK,1903,2744,active,awesome_companies
 bdt-msd-partners,BDT & MSD Partners,investment-bank,US,Chicago,https://www.bdtmsd.com,,,,,active,seeds/investment_banks.yaml
+bny-mellon,BNY Mellon,commercial,US,New York,https://www.bnymellon.com,,,,,active,seeds/americas_banks.yaml
+bok-financial,BOK Financial,commercial,US,Tulsa,https://www.bokf.com,,,,,active,seeds/americas_banks.yaml
 capital-one,Capital One,commercial,US,McLean,https://www.capitalone.com,,,,,active,seeds/americas_banks.yaml
 centerview-partners,Centerview Partners,investment-bank,US,New York,https://www.centerviewpartners.com,,,,,active,seeds/investment_banks.yaml
 charles-schwab-corporation,Charles Schwab Corporation,investment-bank,US,Westlake,https://www.schwab.com/,NYSE:SCHW,https://en.wikipedia.org/wiki/Charles_Schwab_Corporation,1971,33000,active,awesome_companies
@@ -577,12 +1189,15 @@ chime,Chime,neobank,US,San Francisco,https://www.chime.com,,,,,active,seeds/neob
 citigroup,Citigroup,investment-bank,US,New York,https://www.citi.com/,NYSE:C,https://en.wikipedia.org/wiki/Citigroup,1998,229000,active,awesome_companies
 citizens-financial-group,Citizens Financial Group,commercial,US,Providence,https://www.citizensbank.com/,NYSE:CFG,https://en.wikipedia.org/wiki/Citizens_Financial_Group,1828,17570,active,awesome_companies
 columbia-banking-system,Columbia Banking System,commercial,US,Tacoma,https://www.columbiabank.com,,,,,active,seeds/global_banks.yaml
+comerica,Comerica,commercial,US,Dallas,https://www.comerica.com,,,,,active,seeds/americas_banks.yaml
 commerce-bancshares,Commerce Bancshares,commercial,US,Kansas City,https://www.commercebank.com/,NASDAQ:CBSH,https://en.wikipedia.org/wiki/Commerce_Bancshares,1865,4693,active,awesome_companies
 current,Current,neobank,US,New York,https://current.com,,,,,active,seeds/neobanks.yaml
+discover-bank,Discover Bank,commercial,US,Greenwood,https://www.discover.com,,,,,active,seeds/americas_banks.yaml
 east-west-bancorp,East West Bancorp,commercial,US,Pasadena,https://www.eastwestbank.com,NASDAQ:EWBC,https://en.wikipedia.org/wiki/East_West_Bancorp,1998,,active,awesome_companies
 evercore,Evercore,investment-bank,US,New York City,https://www.evercore.com,NYSE:EVR,https://en.wikipedia.org/wiki/Evercore,1995,2570,active,awesome_companies
 federal-reserve,Federal Reserve,central-bank,US,"Washington, D.C.",https://www.federalreserve.gov,,,,,active,seeds/central_banks.yaml
 fifth-third-bancorp,Fifth Third Bancorp,commercial,US,Cincinnati,https://www.53.com/,NYSE:FITB,https://en.wikipedia.org/wiki/Fifth_Third_Bancorp,1858,18724,active,awesome_companies
+first-citizens-bancshares,First Citizens BancShares,commercial,US,Raleigh,https://www.firstcitizens.com,,,,,active,seeds/americas_banks.yaml
 first-financial-bankshares,First Financial Bankshares,commercial,US,Abilene,https://www.ffbtexas.com,,,,,active,seeds/global_banks.yaml
 first-horizon,First Horizon,commercial,US,Memphis,http://www.firsttennessee.com,NYSE:FHN,https://en.wikipedia.org/wiki/First_Horizon_Corporation,1864,7600,active,awesome_companies
 flagstar-bank,Flagstar Bank,commercial,US,Hicksville,https://www.flagstar.com/,NYSE:FLG,https://en.wikipedia.org/wiki/Flagstar_Bank,1993,6993,active,awesome_companies
@@ -607,6 +1222,7 @@ lincoln-international,Lincoln International,investment-bank,US,Chicago,https://w
 liontree,LionTree,investment-bank,US,New York,https://www.liontree.com,,,,,active,seeds/investment_banks.yaml
 m-and-t-bank,M&T Bank,commercial,US,Buffalo,https://www3.mtb.com/,NYSE:MTB,https://en.wikipedia.org/wiki/M&T_Bank,1856,21839,active,awesome_companies
 morgan-stanley,Morgan Stanley,investment-bank,US,New York,https://www.morganstanley.com/,NYSE:MS,https://en.wikipedia.org/wiki/Morgan_Stanley,1935,83000,active,awesome_companies
+northern-trust,Northern Trust,commercial,US,Chicago,https://www.northerntrust.com,,,,,active,seeds/americas_banks.yaml
 old-national-bank,Old National Bank,commercial,US,Evansville,https://www.oldnational.com/,NASDAQ:ONB,https://en.wikipedia.org/wiki/Old_National_Bank,1834,2900,active,awesome_companies
 pinnacle-financial-partners,Pinnacle Financial Partners,commercial,US,Nashville,https://www.pnfp.com,NASDAQ:PNFP,https://en.wikipedia.org/wiki/Pinnacle_Financial_Partners,2000,8433,active,awesome_companies
 pjt-partners,PJT Partners,investment-bank,US,New York,https://www.pjtpartners.com,,,,,active,seeds/investment_banks.yaml
@@ -618,42 +1234,89 @@ regions-financial-corporation,Regions Financial Corporation,commercial,US,Birmin
 rw-baird,Robert W. Baird,investment-bank,US,Milwaukee,https://www.rwbaird.com,,,,,active,seeds/investment_banks.yaml
 robinhood-markets,Robinhood Markets,investment-bank,US,Menlo Park,https://www.robinhood.com,NASDAQ:HOOD,https://en.wikipedia.org/wiki/Robinhood_(company),2013,2900,active,awesome_companies
 south-state-bank,South State Bank,commercial,US,Winter Haven,https://www.southstatebank.com/,NASDAQ:SSB,https://en.wikipedia.org/wiki/South_State_Bank,1934,5100,active,awesome_companies
+state-street,State Street,commercial,US,Boston,https://www.statestreet.com,,,,,active,seeds/americas_banks.yaml
 stifel,Stifel,investment-bank,US,St. Louis,http://www.stifel.com/,NYSE:SF,https://en.wikipedia.org/wiki/Stifel,1890,9000,active,awesome_companies
+synchrony-financial,Synchrony Financial,commercial,US,Stamford,https://www.synchrony.com,,,,,active,seeds/americas_banks.yaml
 texas-capital-bancshares,Texas Capital Bancshares,commercial,US,Dallas,https://www.texascapitalbank.com/,NASDAQ:TCBI,https://en.wikipedia.org/wiki/Texas_Capital_Bancshares,1998,2200,active,awesome_companies
 truist-financial,Truist Financial,commercial,US,Charlotte,https://www.truist.com/,NYSE:TFC,https://en.wikipedia.org/wiki/Truist_Financial,1872,38335,active,awesome_companies
 us-bancorp,U.S. Bancorp,commercial,US,Minneapolis,https://ir.usbank.com/,NYSE:USB,https://en.wikipedia.org/wiki/U.S._Bancorp,1968,70000,active,awesome_companies
 umb-financial-corp,UMB Financial Corp.,commercial,US,Kansas City,https://www.umb.com/,NASDAQ:UMBF,https://en.wikipedia.org/wiki/UMB_Financial_Corporation,1913,3804,active,awesome_companies
 united-bankshares,United Bankshares,commercial,US,Charleston,https://ubsi-inc.com/,NASDAQ:UBSI,https://en.wikipedia.org/wiki/United_Bankshares,1982,3000,active,awesome_companies
+usaa,USAA,commercial,US,San Antonio,https://www.usaa.com,,,,,active,seeds/americas_banks.yaml
 valley-bank,Valley Bank,commercial,US,Morristown,https://www.valley.com/,NYSE:VLY,https://en.wikipedia.org/wiki/Valley_Bank,1927,3826,active,awesome_companies
 varo-bank,Varo Bank,neobank,US,San Francisco,https://www.varo.com,,,,,active,seeds/neobanks.yaml
+webster-bank,Webster Bank,commercial,US,Stamford,https://www.websterbank.com,,,,,active,seeds/americas_banks.yaml
 wells-fargo,Wells Fargo,commercial,US,San Francisco,https://www.wellsfargo.com/,NYSE:WFC,https://en.wikipedia.org/wiki/Wells_Fargo,1852,205000,active,awesome_companies
 western-alliance-bancorporation,Western Alliance Bancorporation,commercial,US,Phoenix,https://www.westernalliancebancorporation.com/,NYSE:WAL,https://en.wikipedia.org/wiki/Western_Alliance_Bancorporation,1994,3260,active,awesome_companies
 william-blair,William Blair,investment-bank,US,Chicago,https://www.williamblair.com,,,,,active,seeds/investment_banks.yaml
 wintrust-financial,Wintrust Financial,commercial,US,Rosemont,http://www.wintrust.com,NASDAQ:WTFC,https://en.wikipedia.org/wiki/Wintrust_Financial,1991,5521,active,awesome_companies
 zions-bancorporation,Zions Bancorporation,commercial,US,Salt Lake City,http://www.zionsbancorporation.com/,NASDAQ:ZION,https://en.wikipedia.org/wiki/Zions_Bancorporation,1873,9989,active,awesome_companies
+banco-hipotecario-uruguay,Banco Hipotecario del Uruguay,commercial,UY,Montevideo,https://www.bhu.com.uy,,,,,active,seeds/americas_banks.yaml
+brou,Bank of the Oriental Republic of Uruguay (BROU),commercial,UY,Montevideo,https://www.brou.com.uy,,,,,active,seeds/americas_banks.yaml
+banco-central-del-uruguay,Central Bank of Uruguay,central-bank,UY,Montevideo,https://www.bcu.gob.uy,,,,,active,seeds/central_banks.yaml
+santander-uruguay,Santander Uruguay,commercial,UY,Montevideo,https://www.santander.com.uy,,,,,active,seeds/americas_banks.yaml
+anor-bank,Anor Bank,commercial,UZ,Tashkent,https://www.anorbank.uz,,,,,active,seeds/regional_banks.yaml
 asakabank,Asakabank,commercial,UZ,Tashkent,https://asakabank.uz,,,,,active,seeds/regional_banks.yaml
+central-bank-of-uzbekistan,Central Bank of Uzbekistan,central-bank,UZ,Tashkent,https://cbu.uz,,,,,active,seeds/central_banks.yaml
 hamkorbank,Hamkorbank,commercial,UZ,Andijan,https://hamkorbank.uz,,,,,active,seeds/regional_banks.yaml
+ipak-yuli-bank,Ipak Yuli Bank,commercial,UZ,Tashkent,https://www.ipakyulibank.uz,,,,,active,seeds/regional_banks.yaml
 ipoteka-bank,Ipoteka Bank,commercial,UZ,Tashkent,https://www.ipotekabank.uz,,,,,active,seeds/regional_banks.yaml
+kapitalbank-uzbekistan,Kapitalbank,commercial,UZ,Tashkent,https://kapitalbank.uz,,,,,active,seeds/regional_banks.yaml
 nbu-uzbekistan,National Bank of Uzbekistan (NBU),commercial,UZ,Tashkent,https://www.nbu.uz,,,,,active,seeds/regional_banks.yaml
+sqb-bank,SQB Bank,commercial,UZ,Tashkent,https://www.sqb.uz,,,,,active,seeds/regional_banks.yaml
+tbc-bank-uzbekistan,TBC Bank Uzbekistan,neobank,UZ,Tashkent,https://tbcbank.uz,,,,,active,seeds/neobanks.yaml
+trastbank,Trastbank,commercial,UZ,Tashkent,https://www.trastbank.uz,,,,,active,seeds/regional_banks.yaml
+uzum-bank,Uzum Bank,commercial,UZ,Tashkent,https://uzumbank.uz,,,,,active,seeds/regional_banks.yaml
+banco-de-venezuela,Banco de Venezuela,commercial,VE,Caracas,https://www.bancodevenezuela.com,,,,,active,seeds/americas_banks.yaml
+banesco,Banesco,commercial,VE,Caracas,https://www.banesco.com,,,,,active,seeds/americas_banks.yaml
+banco-central-de-venezuela,Central Bank of Venezuela,central-bank,VE,Caracas,https://www.bcv.org.ve,,,,,active,seeds/central_banks.yaml
+mercantil-banco,Mercantil Banco,commercial,VE,Caracas,https://www.mercantil.com,,,,,active,seeds/americas_banks.yaml
 acb-vietnam,ACB,commercial,VN,Hanoi,https://www.acb.com.vn,,,,,active,seeds/asia_pacific_banks.yaml
+agribank,Agribank,commercial,VN,Hanoi,https://www.agribank.com.vn,,,,,active,seeds/asia_pacific_banks.yaml
 bidv,BIDV,commercial,VN,Hanoi,https://www.bidv.com.vn,,,,,active,seeds/asia_pacific_banks.yaml
 cake,Cake by VPBank,neobank,VN,Ho Chi Minh City,https://cake.vn,,,,,active,seeds/neobanks.yaml
+eximbank-vietnam,Eximbank Vietnam,commercial,VN,Ho Chi Minh City,https://www.eximbank.com.vn,,,,,active,seeds/asia_pacific_banks.yaml
+hdbank,HDBank,commercial,VN,Ho Chi Minh City,https://www.hdbank.com.vn,,,,,active,seeds/asia_pacific_banks.yaml
+lpbank,LPBank,commercial,VN,Hanoi,https://www.lpbank.com.vn,,,,,active,seeds/asia_pacific_banks.yaml
+military-commercial-bank,Military Commercial Joint Stock Bank (MB),commercial,VN,Hanoi,https://www.mbbank.com.vn,,,,,active,seeds/asia_pacific_banks.yaml
+msb-vietnam,MSB,commercial,VN,Hanoi,https://www.msb.com.vn,,,,,active,seeds/asia_pacific_banks.yaml
+nam-a-bank,Nam A Bank,commercial,VN,Ho Chi Minh City,https://www.namabank.com.vn,,,,,active,seeds/asia_pacific_banks.yaml
+ocb-vietnam,OCB,commercial,VN,Ho Chi Minh City,https://www.ocb.com.vn,,,,,active,seeds/asia_pacific_banks.yaml
 sacombank,Sacombank,commercial,VN,Ho Chi Minh City,https://www.sacombank.com.vn,,,,,active,seeds/asia_pacific_banks.yaml
+seabank-vietnam,SeABank,commercial,VN,Hanoi,https://www.seabank.com.vn,,,,,active,seeds/asia_pacific_banks.yaml
+shb-vietnam,SHB,commercial,VN,Hanoi,https://www.shb.com.vn,,,,,active,seeds/asia_pacific_banks.yaml
 state-bank-of-vietnam,State Bank of Vietnam,central-bank,VN,Hanoi,https://www.sbv.gov.vn,,,,,active,seeds/central_banks.yaml
 techcombank,Techcombank,commercial,VN,Hanoi,https://techcombank.com,,,,,active,seeds/asia_pacific_banks.yaml
+tpbank,TPBank,commercial,VN,Hanoi,https://tpb.vn,,,,,active,seeds/asia_pacific_banks.yaml
 vietcombank,Vietcombank,commercial,VN,Hanoi,https://www.vietcombank.com.vn,,,,,active,seeds/asia_pacific_banks.yaml
 vietinbank,VietinBank,commercial,VN,Hanoi,https://www.vietinbank.vn,,,,,active,seeds/asia_pacific_banks.yaml
+vib-vietnam,Vietnam International Bank (VIB),commercial,VN,Hanoi,https://www.vib.com.vn,,,,,active,seeds/asia_pacific_banks.yaml
 vpbank,VPBank,commercial,VN,Hanoi,https://www.vpbank.com.vn,,,,,active,seeds/asia_pacific_banks.yaml
+reserve-bank-of-vanuatu,Reserve Bank of Vanuatu,central-bank,VU,Port Vila,https://www.rbv.gov.vu,,,,,active,seeds/central_banks.yaml
+central-bank-of-samoa,Central Bank of Samoa,central-bank,WS,Apia,https://www.cbs.gov.ws,,,,,active,seeds/central_banks.yaml
 central-bank-of-kosovo,Central Bank of Kosovo,central-bank,XK,Pristina,https://bqk-kosova.org,,,,,active,seeds/central_banks.yaml
+procredit-bank-kosovo,ProCredit Bank Kosovo,commercial,XK,Pristina,https://www.procreditbank-kos.com,,,,,active,seeds/regional_banks.yaml
 raiffeisen-bank-kosovo,Raiffeisen Bank Kosovo,commercial,XK,Pristina,https://www.raiffeisen-kosovo.com,,,,,active,seeds/regional_banks.yaml
+teb-bank-kosovo,TEB Bank Kosovo,commercial,XK,Prishtina,https://www.tebkosova.com,,,,,active,seeds/regional_banks.yaml
+central-bank-of-yemen,Central Bank of Yemen,central-bank,YE,Sanaa,https://www.centralbank.gov.ye,,,,,active,seeds/central_banks.yaml
 absa-group,Absa Group,commercial,ZA,Johannesburg,https://www.absa.africa,,,,,active,seeds/middle_east_africa_banks.yaml
+african-bank,African Bank,commercial,ZA,Midrand,https://www.africanbank.co.za,,,,,active,seeds/middle_east_africa_banks.yaml
+bidvest-bank,Bidvest Bank,commercial,ZA,Johannesburg,https://www.bidvestbank.co.za,,,,,active,seeds/middle_east_africa_banks.yaml
 capitec-bank,Capitec Bank,commercial,ZA,Stellenbosch,https://www.capitecbank.co.za,,,,,active,seeds/middle_east_africa_banks.yaml
 discovery-bank,Discovery Bank,neobank,ZA,Sandton,https://www.discovery.co.za,,,,,active,seeds/neobanks.yaml
 firstrand,FirstRand,commercial,ZA,Johannesburg,https://www.firstrand.co.za,,,,,active,seeds/middle_east_africa_banks.yaml
 investec,Investec,commercial,ZA,Johannesburg,https://www.investec.com,,,,,active,seeds/middle_east_africa_banks.yaml
 nedbank,Nedbank,commercial,ZA,Johannesburg,https://www.nedbank.co.za,,,,,active,seeds/middle_east_africa_banks.yaml
+sasfin-bank,Sasfin Bank,commercial,ZA,Johannesburg,https://www.sasfin.com,,,,,active,seeds/middle_east_africa_banks.yaml
 south-african-reserve-bank,South African Reserve Bank,central-bank,ZA,Pretoria,https://www.resbank.co.za,,,,,active,seeds/central_banks.yaml
 standard-bank,Standard Bank Group,commercial,ZA,Johannesburg,https://www.standardbank.com,,,,,active,seeds/middle_east_africa_banks.yaml
+tymebank,TymeBank,neobank,ZA,Johannesburg,https://www.tymebank.co.za,,,,,active,seeds/neobanks.yaml
+absa-bank-zambia,Absa Bank Zambia,commercial,ZM,Lusaka,https://www.absa.co.zm,,,,,active,seeds/middle_east_africa_banks.yaml
+bank-of-zambia,Bank of Zambia,central-bank,ZM,Lusaka,https://www.boz.zm,,,,,active,seeds/central_banks.yaml
+zanaco,Zanaco,commercial,ZM,Lusaka,https://www.zanaco.co.zm,,,,,active,seeds/middle_east_africa_banks.yaml
+cbz-bank,CBZ Bank,commercial,ZW,Harare,https://www.cbz.co.zw,,,,,active,seeds/middle_east_africa_banks.yaml
+reserve-bank-of-zimbabwe,Reserve Bank of Zimbabwe,central-bank,ZW,Harare,https://www.rbz.co.zw,,,,,active,seeds/central_banks.yaml
+stanbic-bank-zimbabwe,Stanbic Bank Zimbabwe,commercial,ZW,Harare,https://www.stanbicbank.co.zw,,,,,active,seeds/middle_east_africa_banks.yaml
 ecb,European Central Bank,central-bank,euro area,Frankfurt,https://www.ecb.europa.eu,,,,,active,seeds/central_banks.yaml
 international-monetary-fund,International Monetary Fund,supranational,global,"Washington, D.C.",https://www.imf.org/en/Home,,,,,active,seeds/supranational_banks.yaml
 world-bank,World Bank,supranational,global,"Washington, D.C.",https://www.worldbank.org/en/home,,,,,active,seeds/supranational_banks.yaml

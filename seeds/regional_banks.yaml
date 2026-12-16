@@ -578,3 +578,453 @@
   country: BY
   city: Minsk
   website: https://www.priorbank.by
+- id: optima-bank-greece
+  name: Optima Bank Greece
+  type: commercial
+  country: GR
+  city: Athens
+  website: https://www.optima.gr
+- id: ubb
+  name: United Bulgarian Bank (UBB)
+  type: commercial
+  country: BG
+  city: Sofia
+  website: https://www.ubb.bg
+- id: tbi-bank
+  name: TBI Bank
+  type: commercial
+  country: BG
+  city: Sofia
+  website: https://www.tbibank.bg
+- id: raiffeisenbank-croatia
+  name: Raiffeisenbank Austria
+  type: commercial
+  country: HR
+  city: Zagreb
+  website: https://www.rba.hr
+- id: hpb
+  name: Hrvatska postanska banka (HPB)
+  type: commercial
+  country: HR
+  city: Zagreb
+  website: https://www.hpb.hr
+- id: skb-banka
+  name: SKB Banka
+  type: commercial
+  country: SI
+  city: Ljubljana
+  website: https://www.skb.si
+- id: intesa-sanpaolo-slovenia
+  name: Intesa Sanpaolo Bank Slovenia
+  type: commercial
+  country: SI
+  city: Ljubljana
+  website: https://www.intesasanpaolobank.si
+- id: addiko-serbia
+  name: Addiko Bank Serbia
+  type: commercial
+  country: RS
+  city: Belgrade
+  website: https://www.addiko.rs
+- id: asa-banka
+  name: ASA Banka
+  type: commercial
+  country: BA
+  city: Sarajevo
+  website: https://www.asabanka.ba
+- id: bbi-bank
+  name: Bosna Bank International (BBI)
+  type: commercial
+  country: BA
+  city: Sarajevo
+  website: https://www.bbi.ba
+- id: erste-bank-montenegro
+  name: Erste Bank Montenegro
+  type: commercial
+  country: ME
+  city: Podgorica
+  website: https://www.erstebank.me
+- id: sparkasse-bank-macedonia
+  name: Sparkasse Bank Macedonia
+  type: commercial
+  country: MK
+  city: Skopje
+  website: https://www.sparkasse.com.mk
+- id: intesa-sanpaolo-bank-albania
+  name: Intesa Sanpaolo Bank Albania
+  type: commercial
+  country: AL
+  city: Tirana
+  website: https://www.intesasanpaolobank.al
+- id: tirana-bank
+  name: Tirana Bank
+  type: commercial
+  country: AL
+  city: Tirana
+  website: https://www.tiranabank.al
+- id: procredit-bank-kosovo
+  name: ProCredit Bank Kosovo
+  type: commercial
+  country: XK
+  city: Pristina
+  website: https://www.procreditbank-kos.com
+- id: raiffeisen-bank-ukraine
+  name: Raiffeisen Bank Ukraine
+  type: commercial
+  country: UA
+  city: Kyiv
+  website: https://www.raiffeisen.ua
+- id: pumb
+  name: First Ukrainian International Bank (PUMB)
+  type: commercial
+  country: UA
+  city: Kyiv
+  website: https://www.pumb.ua
+- id: belagroprombank
+  name: Belagroprombank
+  type: commercial
+  country: BY
+  city: Minsk
+  website: https://www.belapb.by
+- id: bps-sberbank
+  name: BPS-Sberbank
+  type: commercial
+  country: BY
+  city: Minsk
+  website: https://www.bps-sberbank.by
+- id: vtb-bank
+  name: VTB Bank
+  type: commercial
+  country: RU
+  city: Moscow
+  website: https://www.vtb.ru
+- id: gazprombank
+  name: Gazprombank
+  type: commercial
+  country: RU
+  city: Moscow
+  website: https://www.gazprombank.ru
+- id: alfa-bank
+  name: Alfa-Bank
+  type: commercial
+  country: RU
+  city: Moscow
+  website: https://alfabank.ru
+- id: tbank
+  name: T-Bank (Tinkoff)
+  type: commercial
+  country: RU
+  city: Moscow
+  website: https://www.tbank.ru
+- id: rosbank
+  name: Rosbank
+  type: commercial
+  country: RU
+  city: Moscow
+  website: https://www.rosbank.ru
+- id: promsvyazbank
+  name: Promsvyazbank
+  type: commercial
+  country: RU
+  city: Moscow
+  website: https://www.psbank.ru
+- id: russian-agricultural-bank
+  name: Russian Agricultural Bank
+  type: commercial
+  country: RU
+  city: Moscow
+  website: https://www.rshb.ru
+- id: sovcombank
+  name: Sovcombank
+  type: commercial
+  country: RU
+  city: Kostroma
+  website: https://sovcombank.ru
+- id: moscow-credit-bank
+  name: Moscow Credit Bank
+  type: commercial
+  country: RU
+  city: Moscow
+  website: https://www.mkb.ru
+- id: bank-saint-petersburg
+  name: Bank Saint Petersburg
+  type: commercial
+  country: RU
+  city: Saint Petersburg
+  website: https://www.bspb.ru
+- id: pivdenny-bank
+  name: Pivdenny Bank
+  type: commercial
+  country: UA
+  city: Odesa
+  website: https://bank.com.ua
+- id: kredobank
+  name: Kredobank
+  type: commercial
+  country: UA
+  city: Lviv
+  website: https://www.kredobank.com.ua
+- id: taskombank
+  name: Taskombank
+  type: commercial
+  country: UA
+  city: Kyiv
+  website: https://www.taskombank.com.ua
+- id: dabrabyt-bank
+  name: Bank Dabrabyt
+  type: commercial
+  country: BY
+  city: Minsk
+  website: https://www.dabrabyt.by
+- id: mtbank
+  name: MTBank
+  type: commercial
+  country: BY
+  city: Minsk
+  website: https://www.mtbank.by
+- id: attica-bank
+  name: Attica Bank
+  type: commercial
+  country: GR
+  city: Athens
+  website: https://www.atticabank.gr
+- id: pancreta-bank
+  name: Pancreta Bank
+  type: commercial
+  country: GR
+  city: Heraklion
+  website: https://www.pancretabank.gr
+- id: allianz-bank-bulgaria
+  name: Allianz Bank Bulgaria
+  type: commercial
+  country: BG
+  city: Sofia
+  website: https://www.allianz.bg
+- id: investbank-bulgaria
+  name: Investbank
+  type: commercial
+  country: BG
+  city: Sofia
+  website: https://www.investbank.bg
+- id: municipal-bank-bulgaria
+  name: Municipal Bank
+  type: commercial
+  country: BG
+  city: Sofia
+  website: https://www.obs.bg
+- id: bulgarian-development-bank
+  name: Bulgarian Development Bank
+  type: commercial
+  country: BG
+  city: Sofia
+  website: https://www.bdb.bg
+- id: kentbank
+  name: KentBank
+  type: commercial
+  country: HR
+  city: Zagreb
+  website: https://www.kentbank.hr
+- id: istarska-kreditna-banka
+  name: Istarska kreditna banka
+  type: commercial
+  country: HR
+  city: Pazin
+  website: https://www.ikb.hr
+- id: croatia-banka
+  name: Croatia banka
+  type: commercial
+  country: HR
+  city: Zagreb
+  website: https://www.croatia-banka.hr
+- id: delavska-hranilnica
+  name: Delavska hranilnica
+  type: commercial
+  country: SI
+  city: Ljubljana
+  website: https://www.delavska-hranilnica.si
+- id: halkbank-serbia
+  name: Halkbank Serbia
+  type: commercial
+  country: RS
+  city: Belgrade
+  website: https://www.halkbank.rs
+- id: api-bank-serbia
+  name: API Bank
+  type: commercial
+  country: RS
+  city: Belgrade
+  website: https://www.apibank.rs
+- id: lovcen-banka
+  name: Lovcen banka
+  type: commercial
+  country: ME
+  city: Podgorica
+  website: https://www.lovcenbanka.me
+- id: ziraat-bank-montenegro
+  name: Ziraat Bank Montenegro
+  type: commercial
+  country: ME
+  city: Podgorica
+  website: https://www.ziraatbank.me
+- id: mf-banka
+  name: MF Banka
+  type: commercial
+  country: BA
+  city: Banja Luka
+  website: https://www.mfbanka.com
+- id: union-banka
+  name: Union Banka
+  type: commercial
+  country: BA
+  city: Sarajevo
+  website: https://www.unionbank.ba
+- id: halkbank-macedonia
+  name: Halkbank Macedonia
+  type: commercial
+  country: MK
+  city: Skopje
+  website: https://www.halkbank.com.mk
+- id: american-bank-of-investments
+  name: American Bank of Investments
+  type: commercial
+  country: AL
+  city: Tirana
+  website: https://www.abi.al
+- id: union-bank-albania
+  name: Union Bank
+  type: commercial
+  country: AL
+  city: Tirana
+  website: https://www.unionbank.al
+- id: procredit-bank-albania
+  name: ProCredit Bank Albania
+  type: commercial
+  country: AL
+  city: Tirana
+  website: https://www.procreditbank.al
+- id: teb-bank-kosovo
+  name: TEB Bank Kosovo
+  type: commercial
+  country: XK
+  city: Prishtina
+  website: https://www.tebkosova.com
+- id: armswissbank
+  name: ArmSwissBank
+  type: commercial
+  country: AM
+  city: Yerevan
+  website: https://www.armswissbank.am
+- id: bank-of-baku
+  name: Bank of Baku
+  type: commercial
+  country: AZ
+  city: Baku
+  website: https://www.bankofbaku.com
+- id: expressbank-azerbaijan
+  name: Expressbank
+  type: commercial
+  country: AZ
+  city: Baku
+  website: https://www.expressbank.az
+- id: uzum-bank
+  name: Uzum Bank
+  type: commercial
+  country: UZ
+  city: Tashkent
+  website: https://uzumbank.uz
+- id: anor-bank
+  name: Anor Bank
+  type: commercial
+  country: UZ
+  city: Tashkent
+  website: https://www.anorbank.uz
+- id: kapitalbank-uzbekistan
+  name: Kapitalbank
+  type: commercial
+  country: UZ
+  city: Tashkent
+  website: https://kapitalbank.uz
+- id: sqb-bank
+  name: SQB Bank
+  type: commercial
+  country: UZ
+  city: Tashkent
+  website: https://www.sqb.uz
+- id: ipak-yuli-bank
+  name: Ipak Yuli Bank
+  type: commercial
+  country: UZ
+  city: Tashkent
+  website: https://www.ipakyulibank.uz
+- id: trastbank
+  name: Trastbank
+  type: commercial
+  country: UZ
+  city: Tashkent
+  website: https://www.trastbank.uz
+- id: jusan-bank
+  name: Jusan Bank
+  type: commercial
+  country: KZ
+  city: Almaty
+  website: https://jusan.kz
+- id: bank-rbk
+  name: Bank RBK
+  type: commercial
+  country: KZ
+  city: Almaty
+  website: https://www.bankrbk.kz
+- id: eurasian-bank
+  name: Eurasian Bank
+  type: commercial
+  country: KZ
+  city: Almaty
+  website: https://www.eubank.kz
+- id: altyn-bank
+  name: Altyn Bank
+  type: commercial
+  country: KZ
+  city: Almaty
+  website: https://www.altyn-bank.kz
+- id: nurbank
+  name: Nurbank
+  type: commercial
+  country: KZ
+  city: Almaty
+  website: https://www.nurbank.kz
+- id: xacbank
+  name: XacBank
+  type: commercial
+  country: MN
+  city: Ulaanbaatar
+  website: https://www.xacbank.mn
+- id: amonatbank
+  name: Amonatbank
+  type: commercial
+  country: TJ
+  city: Dushanbe
+  website: https://www.amonatbank.tj
+- id: bank-eskhata
+  name: Bank Eskhata
+  type: commercial
+  country: TJ
+  city: Khujand
+  website: https://www.eskhata.tj
+- id: bakai-bank
+  name: Bakai Bank
+  type: commercial
+  country: KG
+  city: Bishkek
+  website: https://www.bakai.kg
+- id: mbank-kyrgyzstan
+  name: MBank Kyrgyzstan
+  type: commercial
+  country: KG
+  city: Bishkek
+  website: https://www.mbank.kg
+- id: keremet-bank
+  name: Keremet Bank
+  type: commercial
+  country: KG
+  city: Bishkek
+  website: https://www.keremetbank.kg

@@ -131,3 +131,27 @@
   country: GB
   city: Edinburgh
   website: https://www.hampdenandco.com
+- id: andbank
+  name: Andbank
+  type: private-bank
+  country: AD
+  city: Andorra la Vella
+  website: https://www.andbank.com
+- id: banque-de-luxembourg
+  name: Banque de Luxembourg
+  type: private-bank
+  country: LU
+  city: Luxembourg City
+  website: https://www.banquedeluxembourg.com
+- id: vontobel
+  name: Vontobel
+  type: private-bank
+  country: CH
+  city: Zurich
+  website: https://www.vontobel.com
+- id: efg-international
+  name: EFG International
+  type: private-bank
+  country: CH
+  city: Zurich
+  website: https://www.efg.com

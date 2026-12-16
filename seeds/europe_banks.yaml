@@ -449,3 +449,849 @@
   country: HU
   city: Budapest
   website: https://www.cib.hu
+- id: santander-uk
+  name: Santander UK
+  type: commercial
+  country: GB
+  city: London
+  website: https://www.santander.co.uk
+- id: close-brothers
+  name: Close Brothers Group
+  type: commercial
+  country: GB
+  city: London
+  website: https://www.closebrothers.com
+- id: shawbrook-bank
+  name: Shawbrook Bank
+  type: commercial
+  country: GB
+  city: London
+  website: https://www.shawbrook.co.uk
+- id: bpifrance
+  name: Bpifrance
+  type: commercial
+  country: FR
+  city: Paris
+  website: https://www.bpifrance.fr
+- id: caisse-des-depots
+  name: Caisse des Depots
+  type: commercial
+  country: FR
+  city: Paris
+  website: https://www.caissedesdepots.fr
+- id: de-volksbank
+  name: de Volksbank
+  type: commercial
+  country: NL
+  city: Utrecht
+  website: https://www.devolksbank.nl
+- id: triodos-bank
+  name: Triodos Bank
+  type: commercial
+  country: NL
+  city: Driebergen
+  website: https://www.triodos.com
+- id: bnp-paribas-fortis
+  name: BNP Paribas Fortis
+  type: commercial
+  country: BE
+  city: Brussels
+  website: https://www.bnpparibasfortis.be
+- id: ing-belgium
+  name: ING Belgium
+  type: commercial
+  country: BE
+  city: Brussels
+  website: https://www.ing.be
+- id: spuerkeess
+  name: Spuerkeess
+  type: commercial
+  country: LU
+  city: Luxembourg City
+  website: https://www.spuerkeess.lu
+- id: bil
+  name: Banque Internationale a Luxembourg
+  type: commercial
+  country: LU
+  city: Luxembourg City
+  website: https://www.bil.com
+- id: dekabank
+  name: DekaBank
+  type: commercial
+  country: DE
+  city: Frankfurt
+  website: https://www.dekabank.de
+- id: hcob
+  name: Hamburg Commercial Bank
+  type: commercial
+  country: DE
+  city: Hamburg
+  website: https://www.hcob-bank.com
+- id: oldenburgische-landesbank
+  name: Oldenburgische Landesbank
+  type: commercial
+  country: DE
+  city: Oldenburg
+  website: https://www.olb.de
+- id: ing-diba
+  name: ING-DiBa
+  type: commercial
+  country: DE
+  city: Frankfurt
+  website: https://www.ing.de
+- id: oberbank
+  name: Oberbank
+  type: commercial
+  country: AT
+  city: Linz
+  website: https://www.oberbank.at
+- id: bcv
+  name: Banque Cantonale Vaudoise
+  type: commercial
+  country: CH
+  city: Lausanne
+  website: https://www.bcv.ch
+- id: bcge
+  name: Banque Cantonale de Geneve
+  type: commercial
+  country: CH
+  city: Geneva
+  website: https://www.bcge.ch
+- id: bekb
+  name: Berner Kantonalbank
+  type: commercial
+  country: CH
+  city: Bern
+  website: https://www.bekb.ch
+- id: lukb
+  name: Luzerner Kantonalbank
+  type: commercial
+  country: CH
+  city: Lucerne
+  website: https://www.lukb.ch
+- id: fineco-bank
+  name: FinecoBank
+  type: commercial
+  country: IT
+  city: Milan
+  website: https://www.finecobank.com
+- id: banca-mediolanum
+  name: Banca Mediolanum
+  type: commercial
+  country: IT
+  city: Milan
+  website: https://www.bancamediolanum.it
+- id: popolare-di-sondrio
+  name: Banca Popolare di Sondrio
+  type: commercial
+  country: IT
+  city: Sondrio
+  website: https://www.popso.it
+- id: cdp-italy
+  name: Cassa Depositi e Prestiti (CDP)
+  type: commercial
+  country: IT
+  city: Rome
+  website: https://www.cdp.it
+- id: ibercaja
+  name: Ibercaja Banco
+  type: commercial
+  country: ES
+  city: Zaragoza
+  website: https://www.ibercaja.es
+- id: cajamar
+  name: Cajamar Caja Rural
+  type: commercial
+  country: ES
+  city: Almeria
+  website: https://www.cajamar.es
+- id: santander-totta
+  name: Banco Santander Totta
+  type: commercial
+  country: PT
+  city: Lisbon
+  website: https://www.santandertotta.pt
+- id: banco-bpi
+  name: Banco BPI
+  type: commercial
+  country: PT
+  city: Porto
+  website: https://www.bpi.pt
+- id: jyske-bank
+  name: Jyske Bank
+  type: commercial
+  country: DK
+  city: Silkeborg
+  website: https://www.jyskebank.dk
+- id: sydbank
+  name: Sydbank
+  type: commercial
+  country: DK
+  city: Kolding
+  website: https://www.sydbank.dk
+- id: lansforsakringar-bank
+  name: Lansforsakringar Bank
+  type: commercial
+  country: SE
+  city: Stockholm
+  website: https://www.lansforsakringar.se
+- id: avanza-bank
+  name: Avanza Bank
+  type: commercial
+  country: SE
+  city: Stockholm
+  website: https://www.avanza.se
+- id: s-pankki
+  name: S-Pankki
+  type: commercial
+  country: FI
+  city: Helsinki
+  website: https://www.s-pankki.fi
+- id: aktia
+  name: Aktia Bank
+  type: commercial
+  country: FI
+  city: Helsinki
+  website: https://www.aktia.fi
+- id: sparebanken-vest
+  name: Sparebanken Vest
+  type: commercial
+  country: 'NO'
+  city: Bergen
+  website: https://www.spv.no
+- id: bank-millennium
+  name: Bank Millennium
+  type: commercial
+  country: PL
+  city: Warsaw
+  website: https://www.bankmillennium.pl
+- id: credit-agricole-polska
+  name: Credit Agricole Bank Polska
+  type: commercial
+  country: PL
+  city: Wroclaw
+  website: https://www.credit-agricole.pl
+- id: citi-handlowy
+  name: Citi Handlowy
+  type: commercial
+  country: PL
+  city: Warsaw
+  website: https://www.citihandlowy.pl
+- id: raiffeisenbank-cz
+  name: Raiffeisenbank Czech Republic
+  type: commercial
+  country: CZ
+  city: Prague
+  website: https://www.rb.cz
+- id: unicredit-bank-cz
+  name: UniCredit Bank Czech Republic
+  type: commercial
+  country: CZ
+  city: Prague
+  website: https://www.unicreditbank.cz
+- id: csob-slovensko
+  name: CSOB Slovakia
+  type: commercial
+  country: SK
+  city: Bratislava
+  website: https://www.csob.sk
+- id: otp-banka-slovensko
+  name: OTP Banka Slovensko
+  type: commercial
+  country: SK
+  city: Bratislava
+  website: https://www.otpbanka.sk
+- id: unicredit-bank-hungary
+  name: UniCredit Bank Hungary
+  type: commercial
+  country: HU
+  city: Budapest
+  website: https://www.unicreditbank.hu
+- id: granit-bank
+  name: Granit Bank
+  type: commercial
+  country: HU
+  city: Budapest
+  website: https://www.granitbank.hu
+- id: lhv-pank
+  name: LHV Pank
+  type: commercial
+  country: EE
+  city: Tallinn
+  website: https://www.lhv.ee
+- id: coop-pank
+  name: Coop Pank
+  type: commercial
+  country: EE
+  city: Tallinn
+  website: https://www.cooppank.ee
+- id: citadele-bank
+  name: Citadele Banka
+  type: commercial
+  country: LV
+  city: Riga
+  website: https://www.citadele.lv
+- id: rietumu-banka
+  name: Rietumu Banka
+  type: commercial
+  country: LV
+  city: Riga
+  website: https://www.rietumu.com
+- id: siauliu-bankas
+  name: Siauliu Bankas
+  type: commercial
+  country: LT
+  city: Siauliai
+  website: https://www.sb.lt
+- id: medicinos-bankas
+  name: Medicinos Bankas
+  type: commercial
+  country: LT
+  city: Vilnius
+  website: https://www.medbank.lt
+- id: urbo-bankas
+  name: Urbo Bankas
+  type: commercial
+  country: LT
+  city: Vilnius
+  website: https://www.urbo.lt
+- id: landsbankinn
+  name: Landsbankinn
+  type: commercial
+  country: IS
+  city: Reykjavik
+  website: https://www.landsbankinn.is
+- id: islandsbanki
+  name: Islandsbanki
+  type: commercial
+  country: IS
+  city: Reykjavik
+  website: https://www.islandsbanki.is
+- id: arion-bank
+  name: Arion Bank
+  type: commercial
+  country: IS
+  city: Reykjavik
+  website: https://www.arionbanki.is
+- id: kvika-bank
+  name: Kvika Bank
+  type: commercial
+  country: IS
+  city: Reykjavik
+  website: https://www.kvika.is
+- id: sbanken
+  name: Sbanken
+  type: commercial
+  country: 'NO'
+  city: Bergen
+  website: https://www.sbanken.no
+- id: obos-banken
+  name: OBOS-banken
+  type: commercial
+  country: 'NO'
+  city: Oslo
+  website: https://www.obosbanken.no
+- id: sparebank-1-smn
+  name: SpareBank 1 SMN
+  type: commercial
+  country: 'NO'
+  city: Trondheim
+  website: https://www.smn.no
+- id: sparebank-1-sr-bank
+  name: SpareBank 1 SR-Bank
+  type: commercial
+  country: 'NO'
+  city: Stavanger
+  website: https://www.srbank.no
+- id: ica-banken
+  name: ICA Banken
+  type: commercial
+  country: SE
+  city: Stockholm
+  website: https://www.icabanken.se
+- id: sbab
+  name: SBAB
+  type: commercial
+  country: SE
+  city: Stockholm
+  website: https://www.sbab.se
+- id: nordnet-bank
+  name: Nordnet Bank
+  type: commercial
+  country: SE
+  city: Stockholm
+  website: https://www.nordnet.se
+- id: resurs-bank
+  name: Resurs Bank
+  type: commercial
+  country: SE
+  city: Helsingborg
+  website: https://www.resursbank.se
+- id: collector-bank
+  name: Collector Bank
+  type: commercial
+  country: SE
+  city: Gothenburg
+  website: https://www.collector.se
+- id: nykredit
+  name: Nykredit
+  type: commercial
+  country: DK
+  city: Copenhagen
+  website: https://www.nykredit.dk
+- id: arbejdernes-landsbank
+  name: Arbejdernes Landsbank
+  type: commercial
+  country: DK
+  city: Copenhagen
+  website: https://www.al-bank.dk
+- id: ringkjobbing-landbobank
+  name: Ringkjobing Landbobank
+  type: commercial
+  country: DK
+  city: Ringkobing
+  website: https://www.landbobanken.dk
+- id: spar-nord
+  name: Spar Nord
+  type: commercial
+  country: DK
+  city: Aalborg
+  website: https://www.sparnord.dk
+- id: saxo-bank
+  name: Saxo Bank
+  type: commercial
+  country: DK
+  city: Copenhagen
+  website: https://www.home.saxo
+- id: pop-pankki
+  name: POP Pankki
+  type: commercial
+  country: FI
+  city: Helsinki
+  website: https://www.poppankki.fi
+- id: saastopankki
+  name: Saastopankki
+  type: commercial
+  country: FI
+  city: Helsinki
+  website: https://www.saastopankki.fi
+- id: oma-saastopankki
+  name: Oma Saastopankki
+  type: commercial
+  country: FI
+  city: Seinajoki
+  website: https://www.omasp.fi
+- id: dkb
+  name: Deutsche Kreditbank (DKB)
+  type: commercial
+  country: DE
+  city: Berlin
+  website: https://www.dkb.de
+- id: targobank
+  name: Targobank
+  type: commercial
+  country: DE
+  city: Duesseldorf
+  website: https://www.targobank.de
+- id: hypo-vereinsbank
+  name: HypoVereinsbank
+  type: commercial
+  country: DE
+  city: Munich
+  website: https://www.hypovereinsbank.de
+- id: postbank-germany
+  name: Postbank Germany
+  type: commercial
+  country: DE
+  city: Bonn
+  website: https://www.postbank.de
+- id: comdirect
+  name: Comdirect
+  type: commercial
+  country: DE
+  city: Quickborn
+  website: https://www.comdirect.de
+- id: consorsbank
+  name: Consorsbank
+  type: commercial
+  country: DE
+  city: Nuremberg
+  website: https://www.consorsbank.de
+- id: apobank
+  name: Deutsche Apotheker- und Aerztebank (apoBank)
+  type: commercial
+  country: DE
+  city: Duesseldorf
+  website: https://www.apobank.de
+- id: cic
+  name: CIC
+  type: commercial
+  country: FR
+  city: Paris
+  website: https://www.cic.fr
+- id: caisse-depargne
+  name: Caisse d'Epargne
+  type: commercial
+  country: FR
+  city: Paris
+  website: https://www.caisse-epargne.fr
+- id: banque-populaire
+  name: Banque Populaire
+  type: commercial
+  country: FR
+  city: Paris
+  website: https://www.banquepopulaire.fr
+- id: credit-cooperatif
+  name: Credit Cooperatif
+  type: commercial
+  country: FR
+  city: Paris
+  website: https://www.credit-cooperatif.coop
+- id: bank-of-scotland
+  name: Bank of Scotland
+  type: commercial
+  country: GB
+  city: Edinburgh
+  website: https://www.bankofscotland.co.uk
+- id: royal-bank-of-scotland
+  name: Royal Bank of Scotland
+  type: commercial
+  country: GB
+  city: Edinburgh
+  website: https://www.rbs.co.uk
+- id: ulster-bank
+  name: Ulster Bank
+  type: commercial
+  country: GB
+  city: Belfast
+  website: https://www.ulsterbank.co.uk
+- id: handelsbanken-uk
+  name: Handelsbanken UK
+  type: commercial
+  country: GB
+  city: London
+  website: https://www.handelsbanken.co.uk
+- id: triodos-bank-uk
+  name: Triodos Bank UK
+  type: commercial
+  country: GB
+  city: Bristol
+  website: https://www.triodos.co.uk
+- id: cambridge-and-counties-bank
+  name: Cambridge & Counties Bank
+  type: commercial
+  country: GB
+  city: Leicester
+  website: https://www.ccbank.co.uk
+- id: banca-generali
+  name: Banca Generali
+  type: commercial
+  country: IT
+  city: Trieste
+  website: https://www.bancagenerali.it
+- id: banca-ifis
+  name: Banca Ifis
+  type: commercial
+  country: IT
+  city: Mestre
+  website: https://www.bancaifis.it
+- id: banca-progetto
+  name: Banca Progetto
+  type: commercial
+  country: IT
+  city: Milan
+  website: https://www.bancaprogetto.it
+- id: banca-popolare-di-bari
+  name: Banca Popolare di Bari
+  type: commercial
+  country: IT
+  city: Bari
+  website: https://www.bancapopolaredibari.it
+- id: banca-march
+  name: Banca March
+  type: commercial
+  country: ES
+  city: Palma
+  website: https://www.bancamarch.es
+- id: evo-banco
+  name: EVO Banco
+  type: commercial
+  country: ES
+  city: Madrid
+  website: https://www.evobanco.com
+- id: wizink-bank
+  name: WiZink Bank
+  type: commercial
+  country: ES
+  city: Madrid
+  website: https://www.wizink.es
+- id: caja-rural-de-navarra
+  name: Caja Rural de Navarra
+  type: commercial
+  country: ES
+  city: Pamplona
+  website: https://www.ruralnavarra.com
+- id: activobank
+  name: ActivoBank
+  type: commercial
+  country: PT
+  city: Lisbon
+  website: https://www.activobank.pt
+- id: credito-agricola
+  name: Credito Agricola
+  type: commercial
+  country: PT
+  city: Lisbon
+  website: https://www.creditoagricola.pt
+- id: montepio
+  name: Montepio
+  type: commercial
+  country: PT
+  city: Lisbon
+  website: https://www.montepio.org
+- id: eurobic
+  name: EuroBic
+  type: commercial
+  country: PT
+  city: Lisbon
+  website: https://www.eurobic.pt
+- id: nibc
+  name: NIBC Bank
+  type: commercial
+  country: NL
+  city: The Hague
+  website: https://www.nibc.com
+- id: aegon-bank
+  name: Aegon Bank
+  type: commercial
+  country: NL
+  city: The Hague
+  website: https://www.aegonbank.nl
+- id: leaseplan-bank
+  name: LeasePlan Bank
+  type: commercial
+  country: NL
+  city: Amsterdam
+  website: https://www.leaseplanbank.nl
+- id: regiobank
+  name: RegioBank
+  type: commercial
+  country: NL
+  city: Amsterdam
+  website: https://www.regiobank.nl
+- id: beobank
+  name: Beobank
+  type: commercial
+  country: BE
+  city: Brussels
+  website: https://www.beobank.be
+- id: crelan
+  name: Crelan
+  type: commercial
+  country: BE
+  city: Brussels
+  website: https://www.crelan.be
+- id: axa-bank-belgium
+  name: AXA Bank Belgium
+  type: commercial
+  country: BE
+  city: Brussels
+  website: https://www.axa.be
+- id: vdk-bank
+  name: vdk bank
+  type: commercial
+  country: BE
+  city: Ghent
+  website: https://www.vdk.be
+- id: ing-luxembourg
+  name: ING Luxembourg
+  type: commercial
+  country: LU
+  city: Luxembourg City
+  website: https://www.ing.lu
+- id: volksbank-wien
+  name: Volksbank Wien
+  type: commercial
+  country: AT
+  city: Vienna
+  website: https://www.volksbankwien.at
+- id: hypo-tirol
+  name: Hypo Tirol Bank
+  type: commercial
+  country: AT
+  city: Innsbruck
+  website: https://www.hypotirol.com
+- id: swissquote
+  name: Swissquote
+  type: commercial
+  country: CH
+  city: Gland
+  website: https://www.swissquote.com
+- id: cembra
+  name: Cembra Money Bank
+  type: commercial
+  country: CH
+  city: Zurich
+  website: https://www.cembra.ch
+- id: bank-cler
+  name: Bank Cler
+  type: commercial
+  country: CH
+  city: Basel
+  website: https://www.cler.ch
+- id: ebs-dac
+  name: EBS
+  type: commercial
+  country: IE
+  city: Dublin
+  website: https://www.ebs.ie
+- id: an-post-money
+  name: An Post Money
+  type: commercial
+  country: IE
+  city: Dublin
+  website: https://www.anpost.com/Money
+- id: avant-money
+  name: Avant Money
+  type: commercial
+  country: IE
+  city: Dublin
+  website: https://www.avantmoney.ie
+- id: bank-of-cyprus
+  name: Bank of Cyprus
+  type: commercial
+  country: CY
+  city: Nicosia
+  website: https://www.bankofcyprus.com
+- id: hellenic-bank
+  name: Hellenic Bank
+  type: commercial
+  country: CY
+  city: Nicosia
+  website: https://www.hellenicbank.com
+- id: rcb-bank
+  name: RCB Bank
+  type: commercial
+  country: CY
+  city: Limassol
+  website: https://www.rcbcy.com
+- id: astrobank
+  name: Astrobank
+  type: commercial
+  country: CY
+  city: Nicosia
+  website: https://www.astrobank.com
+- id: bank-of-valletta
+  name: Bank of Valletta
+  type: commercial
+  country: MT
+  city: Valletta
+  website: https://www.bov.com
+- id: hsbc-malta
+  name: HSBC Malta
+  type: commercial
+  country: MT
+  city: Valletta
+  website: https://www.hsbc.com.mt
+- id: aps-bank
+  name: APS Bank
+  type: commercial
+  country: MT
+  city: Birkirkara
+  website: https://www.apsbank.com.mt
+- id: lombard-bank
+  name: Lombard Bank
+  type: commercial
+  country: MT
+  city: Valletta
+  website: https://www.lombardmalta.com
+- id: fimbank
+  name: FIMBank
+  type: commercial
+  country: MT
+  city: St Julian's
+  website: https://www.fimbank.com
+- id: velobank
+  name: VeloBank
+  type: commercial
+  country: PL
+  city: Warsaw
+  website: https://www.velobank.pl
+- id: bank-ochrony-srodowiska
+  name: Bank Ochrony Srodowiska (BOS)
+  type: commercial
+  country: PL
+  city: Warsaw
+  website: https://www.bosbank.pl
+- id: bank-creditas
+  name: Bank Creditas
+  type: commercial
+  country: CZ
+  city: Prague
+  website: https://www.creditas.cz
+- id: trinity-bank
+  name: Trinity Bank
+  type: commercial
+  country: CZ
+  city: Prague
+  website: https://www.trinitybank.cz
+- id: ppf-banka
+  name: PPF banka
+  type: commercial
+  country: CZ
+  city: Prague
+  website: https://www.ppfbanka.cz
+- id: ceska-exportni-banka
+  name: Ceska exportni banka
+  type: commercial
+  country: CZ
+  city: Prague
+  website: https://www.ceb.cz
+- id: prima-banka
+  name: Prima banka
+  type: commercial
+  country: SK
+  city: Zilina
+  website: https://www.primabanka.sk
+- id: 365-bank
+  name: 365.bank
+  type: commercial
+  country: SK
+  city: Bratislava
+  website: https://www.365.bank
+- id: mbank-slovakia
+  name: mBank Slovakia
+  type: commercial
+  country: SK
+  city: Bratislava
+  website: https://www.mbank.sk
+- id: mfb-hungary
+  name: Hungarian Development Bank (MFB)
+  type: commercial
+  country: HU
+  city: Budapest
+  website: https://www.mfb.hu
+- id: eximbank-hungary
+  name: Eximbank Hungary
+  type: commercial
+  country: HU
+  city: Budapest
+  website: https://www.eximbank.hu
+- id: magnet-hungarian-bank
+  name: MagNet Hungarian Community Bank
+  type: commercial
+  country: HU
+  city: Budapest
+  website: https://www.magnetbank.hu
+- id: alpha-bank-romania
+  name: Alpha Bank Romania
+  type: commercial
+  country: RO
+  city: Bucharest
+  website: https://www.alphabank.ro
+- id: vista-bank-romania
+  name: Vista Bank Romania
+  type: commercial
+  country: RO
+  city: Bucharest
+  website: https://www.vistabank.ro

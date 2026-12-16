@@ -432,3 +432,609 @@
   country: RS
   city: Belgrade
   website: https://www.nbs.rs
+- id: central-bank-iceland
+  name: Central Bank of Iceland
+  type: central-bank
+  country: IS
+  city: Reykjavik
+  website: https://www.cb.is
+- id: bank-al-maghrib
+  name: Bank Al-Maghrib
+  type: central-bank
+  country: MA
+  city: Rabat
+  website: https://www.bkam.ma
+- id: bank-of-algeria
+  name: Bank of Algeria
+  type: central-bank
+  country: DZ
+  city: Algiers
+  website: https://www.bank-of-algeria.dz
+- id: central-bank-of-tunisia
+  name: Central Bank of Tunisia
+  type: central-bank
+  country: TN
+  city: Tunis
+  website: https://www.bct.gov.tn
+- id: bceao
+  name: Central Bank of West African States (BCEAO)
+  type: central-bank
+  country: SN
+  city: Dakar
+  website: https://www.bceao.int
+- id: beac
+  name: Bank of Central African States (BEAC)
+  type: central-bank
+  country: CM
+  city: Yaounde
+  website: https://www.beac.int
+- id: central-bank-of-kenya
+  name: Central Bank of Kenya
+  type: central-bank
+  country: KE
+  city: Nairobi
+  website: https://www.centralbank.go.ke
+- id: bank-of-ghana
+  name: Bank of Ghana
+  type: central-bank
+  country: GH
+  city: Accra
+  website: https://www.bog.gov.gh
+- id: national-bank-of-ethiopia
+  name: National Bank of Ethiopia
+  type: central-bank
+  country: ET
+  city: Addis Ababa
+  website: https://nbe.gov.et
+- id: bank-of-tanzania
+  name: Bank of Tanzania
+  type: central-bank
+  country: TZ
+  city: Dar es Salaam
+  website: https://www.bot.go.tz
+- id: bank-of-uganda
+  name: Bank of Uganda
+  type: central-bank
+  country: UG
+  city: Kampala
+  website: https://www.bou.or.ug
+- id: national-bank-of-rwanda
+  name: National Bank of Rwanda
+  type: central-bank
+  country: RW
+  city: Kigali
+  website: https://www.bnr.rw
+- id: bank-of-zambia
+  name: Bank of Zambia
+  type: central-bank
+  country: ZM
+  city: Lusaka
+  website: https://www.boz.zm
+- id: reserve-bank-of-zimbabwe
+  name: Reserve Bank of Zimbabwe
+  type: central-bank
+  country: ZW
+  city: Harare
+  website: https://www.rbz.co.zw
+- id: banco-nacional-de-angola
+  name: Banco Nacional de Angola
+  type: central-bank
+  country: AO
+  city: Luanda
+  website: https://www.bna.ao
+- id: banco-de-mocambique
+  name: Banco de Mocambique
+  type: central-bank
+  country: MZ
+  city: Maputo
+  website: https://www.bancomoc.mz
+- id: bank-of-botswana
+  name: Bank of Botswana
+  type: central-bank
+  country: BW
+  city: Gaborone
+  website: https://www.bankofbotswana.bw
+- id: bank-of-namibia
+  name: Bank of Namibia
+  type: central-bank
+  country: NA
+  city: Windhoek
+  website: https://www.bon.com.na
+- id: bank-of-mauritius
+  name: Bank of Mauritius
+  type: central-bank
+  country: MU
+  city: Port Louis
+  website: https://www.bom.mu
+- id: central-bank-of-madagascar
+  name: Central Bank of Madagascar
+  type: central-bank
+  country: MG
+  city: Antananarivo
+  website: https://www.banky-foibe.mg
+- id: central-bank-of-the-congo
+  name: Central Bank of the Congo
+  type: central-bank
+  country: CD
+  city: Kinshasa
+  website: https://www.bcc.cd
+- id: bank-of-sierra-leone
+  name: Bank of Sierra Leone
+  type: central-bank
+  country: SL
+  city: Freetown
+  website: https://www.bsl.gov.sl
+- id: central-bank-of-bahamas
+  name: Central Bank of the Bahamas
+  type: central-bank
+  country: BS
+  city: Nassau
+  website: https://www.centralbankbahamas.com
+- id: central-bank-of-trinidad-and-tobago
+  name: Central Bank of Trinidad and Tobago
+  type: central-bank
+  country: TT
+  city: Port of Spain
+  website: https://www.central-bank.org.tt
+- id: bank-of-jamaica
+  name: Bank of Jamaica
+  type: central-bank
+  country: JM
+  city: Kingston
+  website: https://boj.org.jm
+- id: central-bank-of-barbados
+  name: Central Bank of Barbados
+  type: central-bank
+  country: BB
+  city: Bridgetown
+  website: https://www.centralbank.org.bb
+- id: banco-de-la-republica
+  name: Banco de la Republica (BanRep)
+  type: central-bank
+  country: CO
+  city: Bogota
+  website: https://www.banrep.gov.co
+- id: banco-central-de-reserva-del-peru
+  name: Central Reserve Bank of Peru
+  type: central-bank
+  country: PE
+  city: Lima
+  website: https://www.bcrp.gob.pe
+- id: banco-central-de-bolivia
+  name: Central Bank of Bolivia
+  type: central-bank
+  country: BO
+  city: La Paz
+  website: https://www.bcb.gob.bo
+- id: banco-central-del-paraguay
+  name: Central Bank of Paraguay
+  type: central-bank
+  country: PY
+  city: Asuncion
+  website: https://www.bcp.gov.py
+- id: banco-central-del-uruguay
+  name: Central Bank of Uruguay
+  type: central-bank
+  country: UY
+  city: Montevideo
+  website: https://www.bcu.gob.uy
+- id: banco-central-de-venezuela
+  name: Central Bank of Venezuela
+  type: central-bank
+  country: VE
+  city: Caracas
+  website: https://www.bcv.org.ve
+- id: banco-central-del-ecuador
+  name: Central Bank of Ecuador
+  type: central-bank
+  country: EC
+  city: Quito
+  website: https://www.bce.fin.ec
+- id: banco-central-de-costa-rica
+  name: Central Bank of Costa Rica
+  type: central-bank
+  country: CR
+  city: San Jose
+  website: https://www.bccr.fi.cr
+- id: banco-de-guatemala
+  name: Bank of Guatemala
+  type: central-bank
+  country: GT
+  city: Guatemala City
+  website: https://www.banguat.gob.gt
+- id: banco-central-de-honduras
+  name: Central Bank of Honduras
+  type: central-bank
+  country: HN
+  city: Tegucigalpa
+  website: https://www.bch.hn
+- id: banco-central-de-reserva-de-el-salvador
+  name: Central Reserve Bank of El Salvador
+  type: central-bank
+  country: SV
+  city: San Salvador
+  website: https://www.bcr.gob.sv
+- id: banco-central-de-nicaragua
+  name: Central Bank of Nicaragua
+  type: central-bank
+  country: NI
+  city: Managua
+  website: https://www.bcn.gob.ni
+- id: banco-central-de-la-republica-dominicana
+  name: Central Bank of the Dominican Republic
+  type: central-bank
+  country: DO
+  city: Santo Domingo
+  website: https://www.bancentral.gov.do
+- id: banque-de-la-republique-d-haiti
+  name: Bank of the Republic of Haiti
+  type: central-bank
+  country: HT
+  city: Port-au-Prince
+  website: https://www.brh.ht
+- id: state-bank-of-pakistan
+  name: State Bank of Pakistan
+  type: central-bank
+  country: PK
+  city: Karachi
+  website: https://www.sbp.org.pk
+- id: bangladesh-bank
+  name: Bangladesh Bank
+  type: central-bank
+  country: BD
+  city: Dhaka
+  website: https://www.bb.org.bd
+- id: central-bank-of-sri-lanka
+  name: Central Bank of Sri Lanka
+  type: central-bank
+  country: LK
+  city: Colombo
+  website: https://www.cbsl.gov.lk
+- id: nepal-rastra-bank
+  name: Nepal Rastra Bank
+  type: central-bank
+  country: NP
+  city: Kathmandu
+  website: https://www.nrb.org.np
+- id: bank-of-mongolia
+  name: Bank of Mongolia
+  type: central-bank
+  country: MN
+  city: Ulaanbaatar
+  website: https://www.mongolbank.mn
+- id: central-bank-of-uzbekistan
+  name: Central Bank of Uzbekistan
+  type: central-bank
+  country: UZ
+  city: Tashkent
+  website: https://cbu.uz
+- id: national-bank-of-the-kyrgyz-republic
+  name: National Bank of the Kyrgyz Republic
+  type: central-bank
+  country: KG
+  city: Bishkek
+  website: https://www.nbkr.kg
+- id: national-bank-of-tajikistan
+  name: National Bank of Tajikistan
+  type: central-bank
+  country: TJ
+  city: Dushanbe
+  website: https://www.nbt.tj
+- id: central-bank-of-turkmenistan
+  name: Central Bank of Turkmenistan
+  type: central-bank
+  country: TM
+  city: Ashgabat
+  website: https://www.cbt.tm
+- id: central-bank-of-iraq
+  name: Central Bank of Iraq
+  type: central-bank
+  country: IQ
+  city: Baghdad
+  website: https://cbi.iq
+- id: central-bank-of-jordan
+  name: Central Bank of Jordan
+  type: central-bank
+  country: JO
+  city: Amman
+  website: https://www.cbj.gov.jo
+- id: banque-du-liban
+  name: Banque du Liban
+  type: central-bank
+  country: LB
+  city: Beirut
+  website: https://www.bdl.gov.lb
+- id: central-bank-of-kuwait
+  name: Central Bank of Kuwait
+  type: central-bank
+  country: KW
+  city: Kuwait City
+  website: https://www.cbk.gov.kw
+- id: central-bank-of-bahrain
+  name: Central Bank of Bahrain
+  type: central-bank
+  country: BH
+  city: Manama
+  website: https://www.cbb.bh
+- id: central-bank-of-oman
+  name: Central Bank of Oman
+  type: central-bank
+  country: OM
+  city: Muscat
+  website: https://www.cbo.gov.om
+- id: central-bank-of-myanmar
+  name: Central Bank of Myanmar
+  type: central-bank
+  country: MM
+  city: Naypyidaw
+  website: https://www.cbm.gov.mm
+- id: national-bank-of-cambodia
+  name: National Bank of Cambodia
+  type: central-bank
+  country: KH
+  city: Phnom Penh
+  website: https://www.nbc.gov.kh
+- id: bank-of-the-lao-pdr
+  name: Bank of the Lao PDR
+  type: central-bank
+  country: LA
+  city: Vientiane
+  website: https://www.bol.gov.lp
+- id: central-bank-of-taiwan
+  name: Central Bank of Taiwan
+  type: central-bank
+  country: TW
+  city: Taipei
+  website: https://www.cbc.gov.tw
+- id: monetary-authority-of-macao
+  name: Monetary Authority of Macao
+  type: central-bank
+  country: MO
+  city: Macau
+  website: https://www.amcm.gov.mo
+- id: palestine-monetary-authority
+  name: Palestine Monetary Authority
+  type: central-bank
+  country: PS
+  city: Ramallah
+  website: https://www.pma.ps
+- id: central-bank-of-libya
+  name: Central Bank of Libya
+  type: central-bank
+  country: LY
+  city: Tripoli
+  website: https://cbl.gov.ly
+- id: bank-of-sudan
+  name: Bank of Sudan
+  type: central-bank
+  country: SD
+  city: Khartoum
+  website: https://www.bankofsudan.sd
+- id: ambd
+  name: Autoriti Monetari Brunei Darussalam
+  type: central-bank
+  country: BN
+  city: Bandar Seri Begawan
+  website: https://www.ambd.gov.bn
+- id: bank-of-papua-new-guinea
+  name: Bank of Papua New Guinea
+  type: central-bank
+  country: PG
+  city: Port Moresby
+  website: https://www.bankpng.gov.pg
+- id: reserve-bank-of-fiji
+  name: Reserve Bank of Fiji
+  type: central-bank
+  country: FJ
+  city: Suva
+  website: https://www.rbf.gov.fj
+- id: banca-centrale-di-san-marino
+  name: Banca Centrale della Repubblica di San Marino
+  type: central-bank
+  country: SM
+  city: San Marino
+  website: https://www.bcsm.sm
+- id: dab-afghanistan
+  name: Da Afghanistan Bank
+  type: central-bank
+  country: AF
+  city: Kabul
+  website: https://www.dab.gov.af
+- id: central-bank-of-belize
+  name: Central Bank of Belize
+  type: central-bank
+  country: BZ
+  city: Belize City
+  website: https://www.centralbank.org.bz
+- id: royal-monetary-authority-of-bhutan
+  name: Royal Monetary Authority of Bhutan
+  type: central-bank
+  country: BT
+  city: Thimphu
+  website: https://www.rma.org.bt
+- id: bank-of-the-republic-of-burundi
+  name: Bank of the Republic of Burundi
+  type: central-bank
+  country: BI
+  city: Bujumbura
+  website: https://www.brb.bi
+- id: central-bank-of-comoros
+  name: Central Bank of Comoros
+  type: central-bank
+  country: KM
+  city: Moroni
+  website: https://www.bcc.km
+- id: central-bank-of-cuba
+  name: Central Bank of Cuba
+  type: central-bank
+  country: CU
+  city: Havana
+  website: https://www.bc.gob.cu
+- id: central-bank-of-djibouti
+  name: Central Bank of Djibouti
+  type: central-bank
+  country: DJ
+  city: Djibouti
+  website: https://www.banque-centrale.dj
+- id: central-bank-of-eswatini
+  name: Central Bank of Eswatini
+  type: central-bank
+  country: SZ
+  city: Mbabane
+  website: https://www.centralbankofeswatini.co.sz
+- id: central-bank-of-the-gambia
+  name: Central Bank of The Gambia
+  type: central-bank
+  country: GM
+  city: Banjul
+  website: https://www.cbg.gm
+- id: central-bank-of-guinea
+  name: Central Bank of the Republic of Guinea
+  type: central-bank
+  country: GN
+  city: Conakry
+  website: https://www.bcrg.gov.gn
+- id: bank-of-guyana
+  name: Bank of Guyana
+  type: central-bank
+  country: GY
+  city: Georgetown
+  website: https://www.bankofguyana.org.gy
+- id: central-bank-of-lesotho
+  name: Central Bank of Lesotho
+  type: central-bank
+  country: LS
+  city: Maseru
+  website: https://www.centralbank.org.ls
+- id: central-bank-of-liberia
+  name: Central Bank of Liberia
+  type: central-bank
+  country: LR
+  city: Monrovia
+  website: https://www.cbl.org.lr
+- id: reserve-bank-of-malawi
+  name: Reserve Bank of Malawi
+  type: central-bank
+  country: MW
+  city: Lilongwe
+  website: https://www.rbm.mw
+- id: maldives-monetary-authority
+  name: Maldives Monetary Authority
+  type: central-bank
+  country: MV
+  city: Male
+  website: https://www.mma.gov.mv
+- id: central-bank-of-mauritania
+  name: Central Bank of Mauritania
+  type: central-bank
+  country: MR
+  city: Nouakchott
+  website: https://www.bcm.mr
+- id: central-bank-of-samoa
+  name: Central Bank of Samoa
+  type: central-bank
+  country: WS
+  city: Apia
+  website: https://www.cbs.gov.ws
+- id: central-bank-of-sao-tome-and-principe
+  name: Central Bank of Sao Tome and Principe
+  type: central-bank
+  country: ST
+  city: Sao Tome
+  website: https://www.bcstp.st
+- id: central-bank-of-seychelles
+  name: Central Bank of Seychelles
+  type: central-bank
+  country: SC
+  city: Victoria
+  website: https://www.cbs.sc
+- id: central-bank-of-solomon-islands
+  name: Central Bank of Solomon Islands
+  type: central-bank
+  country: SB
+  city: Honiara
+  website: https://www.cbsi.com.sb
+- id: central-bank-of-somalia
+  name: Central Bank of Somalia
+  type: central-bank
+  country: SO
+  city: Mogadishu
+  website: https://www.centralbank.gov.so
+- id: bank-of-south-sudan
+  name: Bank of South Sudan
+  type: central-bank
+  country: SS
+  city: Juba
+  website: https://www.boss.gov.ss
+- id: central-bank-of-suriname
+  name: Central Bank of Suriname
+  type: central-bank
+  country: SR
+  city: Paramaribo
+  website: https://www.cbvs.sr
+- id: central-bank-of-syria
+  name: Central Bank of Syria
+  type: central-bank
+  country: SY
+  city: Damascus
+  website: https://www.cb.gov.sy
+- id: central-bank-of-timor-leste
+  name: Central Bank of Timor-Leste
+  type: central-bank
+  country: TL
+  city: Dili
+  website: https://www.bcm.gov.tl
+- id: national-reserve-bank-of-tonga
+  name: National Reserve Bank of Tonga
+  type: central-bank
+  country: TO
+  city: Nuku'alofa
+  website: https://www.reservebank.to
+- id: reserve-bank-of-vanuatu
+  name: Reserve Bank of Vanuatu
+  type: central-bank
+  country: VU
+  city: Port Vila
+  website: https://www.rbv.gov.vu
+- id: central-bank-of-yemen
+  name: Central Bank of Yemen
+  type: central-bank
+  country: YE
+  city: Sanaa
+  website: https://www.centralbank.gov.ye
+- id: central-bank-of-iran
+  name: Central Bank of Iran
+  type: central-bank
+  country: IR
+  city: Tehran
+  website: https://www.cbi.ir
+- id: eastern-caribbean-central-bank
+  name: Eastern Caribbean Central Bank
+  type: central-bank
+  country: KN
+  city: Basseterre
+  website: https://www.eccb-centralbank.org
+- id: bermuda-monetary-authority
+  name: Bermuda Monetary Authority
+  type: central-bank
+  country: BM
+  city: Hamilton
+  website: https://www.bma.bm
+- id: cayman-islands-monetary-authority
+  name: Cayman Islands Monetary Authority
+  type: central-bank
+  country: KY
+  city: George Town
+  website: https://www.cima.ky
+- id: centrale-bank-curacao-sint-maarten
+  name: Centrale Bank van Curacao en Sint Maarten
+  type: central-bank
+  country: CW
+  city: Willemstad
+  website: https://www.centralbank.cw
+- id: central-bank-of-aruba
+  name: Central Bank of Aruba
+  type: central-bank
+  country: AW
+  city: Oranjestad
+  website: https://www.cbaruba.org
