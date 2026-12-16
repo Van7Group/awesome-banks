@@ -20,7 +20,7 @@ awesome_banks — awesome-список банков на GitHub (Van7Group/aweso
   Подробности — logs/session-journal.md.
 
 ## Активно
-- check_links: 0 dead; часть зарубежных сайтов даёт no response / 403 / 5xx (Kaspi, BMO, Bank of Beijing, Energobank и др.) — проверить с другого IP при случае.
+- check_links (2026-12-17): 668 ссылок — 574 ok, 63 blocked, 0 dead, 31 errors (Kaspi, BMO, Bank of Beijing, Energobank, Bank of Jiangsu 412 и др. — no response / 5xx / 412, региональные блокировки) — при случае проверить с другого IP.
 - В README не включены намеренно: Samsung Securities (URL отдаёт 410), Raymond James (no response), Kutxabank (404 для UA чекера), дубли Bank of China Ltd, Sumitomo Mitsui Trust Group, Woori Financial.
 - Verify молдавских сайтов: FinComBank и Agroindustriabank добавлены (живые); Moldindconbank / eurocreditbank.md / bcr.md недоступны — не добавлять.
 
