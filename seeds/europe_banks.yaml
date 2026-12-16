@@ -1,0 +1,451 @@
+# Major commercial and universal banks of Europe.
+- id: nordea
+  name: Nordea
+  type: commercial
+  country: FI
+  city: Helsinki
+  website: https://www.nordea.com
+- id: seb
+  name: SEB
+  type: commercial
+  country: SE
+  city: Stockholm
+  website: https://sebgroup.com
+- id: handelsbanken
+  name: Handelsbanken
+  type: commercial
+  country: SE
+  city: Stockholm
+  website: https://www.handelsbanken.com
+- id: swedbank
+  name: Swedbank
+  type: commercial
+  country: SE
+  city: Stockholm
+  website: https://www.swedbank.com
+- id: danske-bank
+  name: Danske Bank
+  type: commercial
+  country: DK
+  city: Copenhagen
+  website: https://danskebank.com
+- id: dnb-bank
+  name: DNB Bank
+  type: commercial
+  country: "NO"
+  city: Oslo
+  website: https://www.dnb.no
+- id: op-financial-group
+  name: OP Financial Group
+  type: commercial
+  country: FI
+  city: Helsinki
+  website: https://www.op.fi
+- id: sparebank1
+  name: SpareBank 1
+  type: commercial
+  country: "NO"
+  city: Oslo
+  website: https://www.sparebank1.no
+- id: abn-amro
+  name: ABN AMRO
+  type: commercial
+  country: NL
+  city: Amsterdam
+  website: https://www.abnamro.com
+- id: rabobank
+  name: Rabobank
+  type: commercial
+  country: NL
+  city: Utrecht
+  website: https://www.rabobank.com
+- id: kbc-group
+  name: KBC Group
+  type: commercial
+  country: BE
+  city: Brussels
+  website: https://www.kbc.com
+- id: belfius
+  name: Belfius
+  type: commercial
+  country: BE
+  city: Brussels
+  website: https://www.belfius.be
+- id: argenta
+  name: Argenta
+  type: commercial
+  country: BE
+  city: Antwerp
+  website: https://www.argenta.be
+- id: bpce
+  name: BPCE
+  type: commercial
+  country: FR
+  city: Paris
+  website: https://www.bpce.fr
+- id: credit-mutuel
+  name: Credit Mutuel
+  type: commercial
+  country: FR
+  city: Paris
+  website: https://www.creditmutuel.fr
+- id: la-banque-postale
+  name: La Banque Postale
+  type: commercial
+  country: FR
+  city: Paris
+  website: https://www.labanquepostale.fr
+- id: lbbw
+  name: LBBW
+  type: commercial
+  country: DE
+  city: Stuttgart
+  website: https://www.lbbw.de
+- id: dz-bank
+  name: DZ Bank
+  type: commercial
+  country: DE
+  city: Frankfurt
+  website: https://www.dzbank.com
+- id: kfw
+  name: KfW
+  type: commercial
+  country: DE
+  city: Frankfurt
+  website: https://www.kfw.de
+- id: bayernlb
+  name: BayernLB
+  type: commercial
+  country: DE
+  city: Munich
+  website: https://www.bayernlb.de
+- id: nordlb
+  name: NORD/LB
+  type: commercial
+  country: DE
+  city: Hanover
+  website: https://www.nordlb.de
+- id: helaba
+  name: Helaba
+  type: commercial
+  country: DE
+  city: Frankfurt
+  website: https://www.helaba.de
+- id: banco-bpm
+  name: Banco BPM
+  type: commercial
+  country: IT
+  city: Verona
+  website: https://www.bancobpm.it
+- id: bper-banca
+  name: BPER Banca
+  type: commercial
+  country: IT
+  city: Modena
+  website: https://www.bper.it
+- id: banco-mps
+  name: Banca Monte dei Paschi di Siena
+  type: commercial
+  country: IT
+  city: Siena
+  website: https://www.gruppomps.it
+- id: credem
+  name: Credem
+  type: commercial
+  country: IT
+  city: Reggio Emilia
+  website: https://www.credem.it
+- id: banca-sella
+  name: Banca Sella
+  type: commercial
+  country: IT
+  city: Biella
+  website: https://www.sella.it
+- id: caixabank
+  name: CaixaBank
+  type: commercial
+  country: ES
+  city: Valencia
+  website: https://www.caixabank.com
+- id: banco-sabadell
+  name: Banco Sabadell
+  type: commercial
+  country: ES
+  city: Alicante
+  website: https://www.bancsabadell.com
+- id: bankinter
+  name: Bankinter
+  type: commercial
+  country: ES
+  city: Madrid
+  website: https://www.bankinter.com
+- id: unicaja
+  name: Unicaja
+  type: commercial
+  country: ES
+  city: Malaga
+  website: https://www.unicaja.es
+- id: abanca
+  name: Abanca
+  type: commercial
+  country: ES
+  city: A Coruna
+  website: https://www.abanca.com
+- id: kutxabank
+  name: Kutxabank
+  type: commercial
+  country: ES
+  city: Bilbao
+  website: https://www.kutxabank.es
+- id: cgd
+  name: Caixa Geral de Depositos
+  type: commercial
+  country: PT
+  city: Lisbon
+  website: https://www.cgd.pt
+- id: millennium-bcp
+  name: Millennium bcp
+  type: commercial
+  country: PT
+  city: Lisbon
+  website: https://www.millenniumbcp.pt
+- id: novo-banco
+  name: Novo Banco
+  type: commercial
+  country: PT
+  city: Lisbon
+  website: https://www.novobanco.pt
+- id: nationwide
+  name: Nationwide Building Society
+  type: commercial
+  country: GB
+  city: Swindon
+  website: https://www.nationwide.co.uk
+- id: virgin-money
+  name: Virgin Money UK
+  type: commercial
+  country: GB
+  city: Newcastle upon Tyne
+  website: https://www.virginmoney.com
+- id: tsb-bank
+  name: TSB Bank
+  type: commercial
+  country: GB
+  city: Edinburgh
+  website: https://www.tsb.co.uk
+- id: co-operative-bank
+  name: The Co-operative Bank
+  type: commercial
+  country: GB
+  city: Manchester
+  website: https://www.co-operativebank.co.uk
+- id: metro-bank
+  name: Metro Bank
+  type: commercial
+  country: GB
+  city: London
+  website: https://www.metrobankonline.co.uk
+- id: bank-of-ireland
+  name: Bank of Ireland
+  type: commercial
+  country: IE
+  city: Dublin
+  website: https://www.bankofireland.com
+- id: aib-group
+  name: AIB Group
+  type: commercial
+  country: IE
+  city: Dublin
+  website: https://www.aib.ie
+- id: permanent-tsb
+  name: Permanent TSB
+  type: commercial
+  country: IE
+  city: Dublin
+  website: https://www.permanenttsb.ie
+- id: zkb
+  name: Zuercher Kantonalbank
+  type: commercial
+  country: CH
+  city: Zurich
+  website: https://www.zkb.ch
+- id: postfinance
+  name: PostFinance
+  type: commercial
+  country: CH
+  city: Bern
+  website: https://www.postfinance.ch
+- id: raiffeisen-switzerland
+  name: Raiffeisen Switzerland
+  type: commercial
+  country: CH
+  city: St. Gallen
+  website: https://www.raiffeisen.ch
+- id: migros-bank
+  name: Migros Bank
+  type: commercial
+  country: CH
+  city: Zurich
+  website: https://www.migrosbank.ch
+- id: erste-group
+  name: Erste Group
+  type: commercial
+  country: AT
+  city: Vienna
+  website: https://www.erstegroup.com
+- id: rbi
+  name: Raiffeisen Bank International
+  type: commercial
+  country: AT
+  city: Vienna
+  website: https://www.rbinternational.com
+- id: bawag
+  name: BAWAG Group
+  type: commercial
+  country: AT
+  city: Vienna
+  website: https://www.bawaggroup.com
+- id: bank-austria
+  name: UniCredit Bank Austria
+  type: commercial
+  country: AT
+  city: Vienna
+  website: https://www.bankaustria.at
+- id: pko-bp
+  name: PKO Bank Polski
+  type: commercial
+  country: PL
+  city: Warsaw
+  website: https://www.pkobp.pl
+- id: bank-pekao
+  name: Bank Pekao
+  type: commercial
+  country: PL
+  city: Warsaw
+  website: https://www.pekao.com.pl
+- id: santander-bank-polska
+  name: Santander Bank Polska
+  type: commercial
+  country: PL
+  city: Warsaw
+  website: https://www.santander.pl
+- id: mbank
+  name: mBank
+  type: commercial
+  country: PL
+  city: Warsaw
+  website: https://www.mbank.pl
+- id: ing-bank-slaski
+  name: ING Bank Slaski
+  type: commercial
+  country: PL
+  city: Katowice
+  website: https://www.ing.pl
+- id: bnp-paribas-polska
+  name: BNP Paribas Bank Polska
+  type: commercial
+  country: PL
+  city: Warsaw
+  website: https://www.bnpparibas.pl
+- id: alior-bank
+  name: Alior Bank
+  type: commercial
+  country: PL
+  city: Warsaw
+  website: https://www.aliorbank.pl
+- id: csob
+  name: CSOB
+  type: commercial
+  country: CZ
+  city: Prague
+  website: https://www.csob.cz
+- id: ceska-sporitelna
+  name: Ceska sporitelna
+  type: commercial
+  country: CZ
+  city: Prague
+  website: https://www.csas.cz
+- id: komercni-banka
+  name: Komercni banka
+  type: commercial
+  country: CZ
+  city: Prague
+  website: https://www.kb.cz
+- id: moneta-money-bank
+  name: Moneta Money Bank
+  type: commercial
+  country: CZ
+  city: Prague
+  website: https://www.moneta.cz
+- id: air-bank
+  name: Air Bank
+  type: commercial
+  country: CZ
+  city: Prague
+  website: https://www.airbank.cz
+- id: fio-banka
+  name: Fio banka
+  type: commercial
+  country: CZ
+  city: Prague
+  website: https://www.fio.cz
+- id: slovenska-sporitelna
+  name: Slovenska sporitelna
+  type: commercial
+  country: SK
+  city: Bratislava
+  website: https://www.slsp.sk
+- id: vub-banka
+  name: VUB Banka
+  type: commercial
+  country: SK
+  city: Bratislava
+  website: https://www.vub.sk
+- id: tatra-banka
+  name: Tatra banka
+  type: commercial
+  country: SK
+  city: Bratislava
+  website: https://www.tatrabanka.sk
+- id: postova-banka
+  name: Postova banka
+  type: commercial
+  country: SK
+  city: Bratislava
+  website: https://www.postovabanka.sk
+- id: otp-bank
+  name: OTP Bank
+  type: commercial
+  country: HU
+  city: Budapest
+  website: https://www.otpbank.hu
+- id: kh-bank
+  name: K&H Bank
+  type: commercial
+  country: HU
+  city: Budapest
+  website: https://www.kh.hu
+- id: erste-bank-hungary
+  name: Erste Bank Hungary
+  type: commercial
+  country: HU
+  city: Budapest
+  website: https://www.erstebank.hu
+- id: mbh-bank
+  name: MBH Bank
+  type: commercial
+  country: HU
+  city: Budapest
+  website: https://www.mbhbank.hu
+- id: raiffeisen-bank-hungary
+  name: Raiffeisen Bank Hungary
+  type: commercial
+  country: HU
+  city: Budapest
+  website: https://www.raiffeisen.hu
+- id: cib-bank
+  name: CIB Bank
+  type: commercial
+  country: HU
+  city: Budapest
+  website: https://www.cib.hu

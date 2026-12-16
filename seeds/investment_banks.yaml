@@ -1,0 +1,109 @@
+# Advisory-focused investment banks, boutiques and universal-bank CIBs.
+- id: jefferies
+  name: Jefferies Financial Group
+  type: investment-bank
+  country: US
+  city: New York
+  website: https://www.jefferies.com
+- id: pjt-partners
+  name: PJT Partners
+  type: investment-bank
+  country: US
+  city: New York
+  website: https://www.pjtpartners.com
+- id: centerview-partners
+  name: Centerview Partners
+  type: investment-bank
+  country: US
+  city: New York
+  website: https://www.centerviewpartners.com
+- id: guggenheim-partners
+  name: Guggenheim Partners
+  type: investment-bank
+  country: US
+  city: New York
+  website: https://www.guggenheimpartners.com
+- id: bdt-msd-partners
+  name: BDT & MSD Partners
+  type: investment-bank
+  country: US
+  city: Chicago
+  website: https://www.bdtmsd.com
+- id: lincoln-international
+  name: Lincoln International
+  type: investment-bank
+  country: US
+  city: Chicago
+  website: https://www.lincolninternational.com
+- id: harris-williams
+  name: Harris Williams
+  type: investment-bank
+  country: US
+  city: Richmond
+  website: https://www.harriswilliams.com
+- id: william-blair
+  name: William Blair
+  type: investment-bank
+  country: US
+  city: Chicago
+  website: https://www.williamblair.com
+- id: rw-baird
+  name: Robert W. Baird
+  type: investment-bank
+  country: US
+  city: Milwaukee
+  website: https://www.rwbaird.com
+- id: qatalyst-partners
+  name: Qatalyst Partners
+  type: investment-bank
+  country: US
+  city: San Francisco
+  website: https://www.qatalyst.com
+- id: liontree
+  name: LionTree
+  type: investment-bank
+  country: US
+  city: New York
+  website: https://www.liontree.com
+- id: nomura
+  name: Nomura
+  type: investment-bank
+  country: JP
+  city: Tokyo
+  website: https://www.nomura.com
+- id: daiwa-securities
+  name: Daiwa Securities Group
+  type: investment-bank
+  country: JP
+  city: Tokyo
+  website: https://www.daiwa-grp.jp
+- id: alantra
+  name: Alantra
+  type: investment-bank
+  country: ES
+  city: Madrid
+  website: https://www.alantra.com
+- id: oddo-bhf
+  name: ODDO BHF
+  type: investment-bank
+  country: FR
+  city: Paris
+  website: https://www.oddo-bhf.com
+- id: mediobanca
+  name: Mediobanca
+  type: investment-bank
+  country: IT
+  city: Milan
+  website: https://www.mediobanca.com
+- id: rothschild-and-co
+  name: Rothschild & Co
+  type: investment-bank
+  country: FR
+  city: Paris
+  website: https://www.rothschildandco.com
+- id: btg-pactual
+  name: BTG Pactual
+  type: investment-bank
+  country: BR
+  city: Sao Paulo
+  website: https://www.btgpactual.com

@@ -1,0 +1,73 @@
+# Islamic and Sharia-compliant banks.
+- id: al-rajhi-bank
+  name: Al Rajhi Bank
+  type: commercial
+  country: SA
+  city: Riyadh
+  website: https://www.alrajhibank.com.sa
+- id: dubai-islamic-bank
+  name: Dubai Islamic Bank
+  type: commercial
+  country: AE
+  city: Dubai
+  website: https://www.dib.ae
+- id: qatar-islamic-bank
+  name: Qatar Islamic Bank
+  type: commercial
+  country: QA
+  city: Doha
+  website: https://www.qib.com.qa
+- id: kuwait-finance-house
+  name: Kuwait Finance House
+  type: commercial
+  country: KW
+  city: Kuwait City
+  website: https://www.kfh.com
+- id: bank-syariah-indonesia
+  name: Bank Syariah Indonesia
+  type: commercial
+  country: ID
+  city: Jakarta
+  website: https://www.bankbsi.co.id
+- id: abu-dhabi-islamic-bank
+  name: Abu Dhabi Islamic Bank
+  type: commercial
+  country: AE
+  city: Abu Dhabi
+  website: https://www.adib.ae
+- id: al-baraka-banking-group
+  name: Al Baraka Banking Group
+  type: commercial
+  country: BH
+  city: Manama
+  website: https://www.albaraka.com
+- id: masraf-al-rayan
+  name: Masraf Al Rayan
+  type: commercial
+  country: QA
+  city: Doha
+  website: https://www.alrayan.com
+- id: alinma-bank
+  name: Alinma Bank
+  type: commercial
+  country: SA
+  city: Riyadh
+  website: https://www.alinma.com
+- id: kuveyt-turk
+  name: Kuveyt Turk
+  type: commercial
+  country: TR
+  city: Istanbul
+  website: https://www.kuveytturk.com.tr
+- id: islami-bank-bangladesh
+  name: Islami Bank Bangladesh
+  type: commercial
+  country: BD
+  city: Dhaka
+  website: https://www.islamibankbd.com
+- id: meezan-bank
+  name: Meezan Bank
+  type: commercial
+  country: PK
+  city: Karachi
+  website: https://www.meezanbank.com

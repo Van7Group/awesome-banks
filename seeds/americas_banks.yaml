@@ -1,0 +1,145 @@
+# Commercial and universal banks of the Americas.
+- id: cibc
+  name: CIBC
+  type: commercial
+  country: CA
+  city: Toronto
+  website: https://www.cibc.com
+- id: national-bank-of-canada
+  name: National Bank of Canada
+  type: commercial
+  country: CA
+  city: Montreal
+  website: https://www.nbc.ca
+- id: desjardins
+  name: Desjardins Group
+  type: commercial
+  country: CA
+  city: Levis
+  website: https://www.desjardins.com
+- id: capital-one
+  name: Capital One
+  type: commercial
+  country: US
+  city: McLean
+  website: https://www.capitalone.com
+- id: bradesco
+  name: Banco Bradesco
+  type: commercial
+  country: BR
+  city: Osasco
+  website: https://banco.bradesco
+- id: caixa-economica-federal
+  name: Caixa Economica Federal
+  type: commercial
+  country: BR
+  city: Brasilia
+  website: https://www.caixa.gov.br
+- id: bbva-mexico
+  name: BBVA Mexico
+  type: commercial
+  country: MX
+  city: Mexico City
+  website: https://www.bbva.mx
+- id: inbursa
+  name: Banco Inbursa
+  type: commercial
+  country: MX
+  city: Mexico City
+  website: https://www.inbursa.com
+- id: bancolombia
+  name: Bancolombia
+  type: commercial
+  country: CO
+  city: Medellin
+  website: https://www.bancolombia.com
+- id: banco-de-bogota
+  name: Banco de Bogota
+  type: commercial
+  country: CO
+  city: Bogota
+  website: https://www.bancodebogota.com
+- id: bcp-peru
+  name: Banco de Credito del Peru (BCP)
+  type: commercial
+  country: PE
+  city: Lima
+  website: https://www.viabcp.com
+- id: banco-de-la-nacion-peru
+  name: Banco de la Nacion
+  type: commercial
+  country: PE
+  city: Lima
+  website: https://www.bn.com.pe
+- id: banco-pichincha
+  name: Banco Pichincha
+  type: commercial
+  country: EC
+  city: Quito
+  website: https://www.pichincha.com
+- id: banco-guayaquil
+  name: Banco Guayaquil
+  type: commercial
+  country: EC
+  city: Guayaquil
+  website: https://www.bancoguayaquil.com
+- id: banco-de-chile
+  name: Banco de Chile
+  type: commercial
+  country: CL
+  city: Santiago
+  website: https://www.bancochile.cl
+- id: banco-estado
+  name: BancoEstado
+  type: commercial
+  country: CL
+  city: Santiago
+  website: https://www.bancoestado.cl
+- id: bci-chile
+  name: BCI
+  type: commercial
+  country: CL
+  city: Santiago
+  website: https://www.bci.cl
+- id: banco-galicia
+  name: Banco Galicia
+  type: commercial
+  country: AR
+  city: Buenos Aires
+  website: https://www.galicia.ar
+- id: banco-nacion-argentina
+  name: Banco Nacion
+  type: commercial
+  country: AR
+  city: Buenos Aires
+  website: https://www.bna.com.ar
+- id: banco-general
+  name: Banco General
+  type: commercial
+  country: PA
+  city: Panama City
+  website: https://www.bgeneral.com
+- id: bac-credomatic
+  name: BAC Credomatic
+  type: commercial
+  country: CR
+  city: San Jose
+  website: https://www.baccredomatic.com
+- id: banco-industrial
+  name: Banco Industrial
+  type: commercial
+  country: GT
+  city: Guatemala City
+  website: https://www.bi.com.gt
+- id: banco-popular-dominicano
+  name: Banco Popular Dominicano
+  type: commercial
+  country: DO
+  city: Santo Domingo
+  website: https://www.popularenlinea.com
+- id: banco-bhd
+  name: Banco BHD
+  type: commercial
+  country: DO
+  city: Santo Domingo
+  website: https://www.bhd.com.do

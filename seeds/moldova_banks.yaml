@@ -28,7 +28,7 @@
   type: commercial
   country: MD
   city: Chisinau
-  website: https://www.comertbank.md
+  website: https://comertbank.md
 - id: micb
   name: MICB
   type: commercial
@@ -53,3 +53,9 @@
   country: MD
   city: Chisinau
   website: https://www.eximbank.md
+- id: fincombank
+  name: FinComBank
+  type: commercial
+  country: MD
+  city: Chisinau
+  website: https://www.fincombank.com

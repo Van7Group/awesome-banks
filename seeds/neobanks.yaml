@@ -65,3 +65,261 @@
   country: GB
   city: London
   website: https://oaknorth.com
+- id: klarna
+  name: Klarna Bank
+  type: neobank
+  country: SE
+  city: Stockholm
+  website: https://www.klarna.com
+- id: trade-republic
+  name: Trade Republic Bank
+  type: neobank
+  country: DE
+  city: Berlin
+  website: https://traderepublic.com
+- id: vivid-money
+  name: Vivid Money
+  type: neobank
+  country: DE
+  city: Berlin
+  website: https://vivid.money
+- id: c24-bank
+  name: C24 Bank
+  type: neobank
+  country: DE
+  city: Frankfurt
+  website: https://www.c24.de
+- id: openbank
+  name: Openbank
+  type: neobank
+  country: ES
+  city: Madrid
+  website: https://www.openbank.es
+- id: imagin
+  name: imagin
+  type: neobank
+  country: ES
+  city: Barcelona
+  website: https://www.imagin.com
+- id: zopa-bank
+  name: Zopa Bank
+  type: neobank
+  country: GB
+  city: London
+  website: https://www.zopa.com
+- id: kroo-bank
+  name: Kroo Bank
+  type: neobank
+  country: GB
+  city: London
+  website: https://www.kroo.com
+- id: atom-bank
+  name: Atom Bank
+  type: neobank
+  country: GB
+  city: Durham
+  website: https://www.atombank.co.uk
+- id: chase-uk
+  name: Chase UK
+  type: neobank
+  country: GB
+  city: London
+  website: https://www.chase.co.uk
+- id: cynergy-bank
+  name: Cynergy Bank
+  type: neobank
+  country: GB
+  city: London
+  website: https://www.cynergybank.co.uk
+- id: recognise-bank
+  name: Recognise Bank
+  type: neobank
+  country: GB
+  city: London
+  website: https://www.recognisebank.co.uk
+- id: redwood-bank
+  name: Redwood Bank
+  type: neobank
+  country: GB
+  city: Stevenage
+  website: https://www.redwoodbank.co.uk
+- id: lunar
+  name: Lunar
+  type: neobank
+  country: DK
+  city: Aarhus
+  website: https://www.lunar.app
+- id: knab
+  name: Knab
+  type: neobank
+  country: NL
+  city: Amsterdam
+  website: https://www.knab.nl
+- id: fortuneo
+  name: Fortuneo
+  type: neobank
+  country: FR
+  city: Brest
+  website: https://www.fortuneo.fr
+- id: boursobank
+  name: BoursoBank
+  type: neobank
+  country: FR
+  city: Boulogne-Billancourt
+  website: https://www.boursobank.com
+- id: illimity-bank
+  name: illimity Bank
+  type: neobank
+  country: IT
+  city: Milan
+  website: https://www.illimity.com
+- id: hype
+  name: Hype
+  type: neobank
+  country: IT
+  city: Milan
+  website: https://www.hype.it
+- id: salt-bank
+  name: Salt Bank
+  type: neobank
+  country: RO
+  city: Bucharest
+  website: https://www.salt.bank
+- id: varo-bank
+  name: Varo Bank
+  type: neobank
+  country: US
+  city: San Francisco
+  website: https://www.varo.com
+- id: current
+  name: Current
+  type: neobank
+  country: US
+  city: New York
+  website: https://current.com
+- id: inter
+  name: Inter
+  type: neobank
+  country: BR
+  city: Belo Horizonte
+  website: https://inter.co
+- id: c6-bank
+  name: C6 Bank
+  type: neobank
+  country: BR
+  city: Sao Paulo
+  website: https://www.c6bank.com.br
+- id: neon
+  name: Neon
+  type: neobank
+  country: BR
+  city: Sao Paulo
+  website: https://neon.com.br
+- id: picpay
+  name: PicPay
+  type: neobank
+  country: BR
+  city: Sao Paulo
+  website: https://www.picpay.com
+- id: k-bank
+  name: K bank
+  type: neobank
+  country: KR
+  city: Seoul
+  website: https://www.kbanknow.com
+- id: toss-bank
+  name: Toss Bank
+  type: neobank
+  country: KR
+  city: Seoul
+  website: https://www.tossbank.com
+- id: za-bank
+  name: ZA Bank
+  type: neobank
+  country: HK
+  city: Hong Kong
+  website: https://www.zabank.com
+- id: mox-bank
+  name: Mox Bank
+  type: neobank
+  country: HK
+  city: Hong Kong
+  website: https://mox.com
+- id: welab-bank
+  name: WeLab Bank
+  type: neobank
+  country: HK
+  city: Hong Kong
+  website: https://www.welab.bank
+- id: trust-bank
+  name: Trust Bank
+  type: neobank
+  country: SG
+  city: Singapore
+  website: https://www.trustbank.sg
+- id: gxs-bank
+  name: GXS Bank
+  type: neobank
+  country: SG
+  city: Singapore
+  website: https://www.gxs.com.sg
+- id: discovery-bank
+  name: Discovery Bank
+  type: neobank
+  country: ZA
+  city: Sandton
+  website: https://www.discovery.co.za
+- id: wio-bank
+  name: Wio Bank
+  type: neobank
+  country: AE
+  city: Abu Dhabi
+  website: https://www.wio.io
+- id: zand
+  name: Zand
+  type: neobank
+  country: AE
+  city: Dubai
+  website: https://www.zand.ae
+- id: liv
+  name: Liv
+  type: neobank
+  country: AE
+  city: Dubai
+  website: https://www.liv.me
+- id: maya-bank
+  name: Maya Bank
+  type: neobank
+  country: PH
+  city: Manila
+  website: https://www.mayabank.ph
+- id: tonik-bank
+  name: Tonik Bank
+  type: neobank
+  country: PH
+  city: Manila
+  website: https://tonikbank.com
+- id: bank-jago
+  name: Bank Jago
+  type: neobank
+  country: ID
+  city: Jakarta
+  website: https://www.jago.com
+- id: seabank
+  name: SeaBank Indonesia
+  type: neobank
+  country: ID
+  city: Jakarta
+  website: https://www.seabank.co.id
+- id: gxbank
+  name: GXBank
+  type: neobank
+  country: MY
+  city: Petaling Jaya
+  website: https://www.gxbank.my
+- id: cake
+  name: Cake by VPBank
+  type: neobank
+  country: VN
+  city: Ho Chi Minh City
+  website: https://cake.vn

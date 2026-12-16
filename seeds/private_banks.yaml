@@ -41,3 +41,93 @@
   country: LU
   city: Luxembourg City
   website: https://www.quintet.com
+- id: mirabau
+  name: Mirabaud
+  type: private-bank
+  country: CH
+  city: Geneva
+  website: https://www.mirabaud.com
+- id: bordier
+  name: Bordier & Cie
+  type: private-bank
+  country: CH
+  city: Geneva
+  website: https://www.bordier.com
+- id: ubp
+  name: Union Bancaire Privee (UBP)
+  type: private-bank
+  country: CH
+  city: Geneva
+  website: https://www.ubp.com
+- id: jsafra-sarasin
+  name: Bank J. Safra Sarasin
+  type: private-bank
+  country: CH
+  city: Basel
+  website: https://www.jsafrasarasin.com
+- id: bank-syz
+  name: Bank Syz
+  type: private-bank
+  country: CH
+  city: Geneva
+  website: https://www.syzgroup.com
+- id: reyl
+  name: REYL & Cie
+  type: private-bank
+  country: CH
+  city: Geneva
+  website: https://www.reyl.com
+- id: banque-heritage
+  name: Banque Heritage
+  type: private-bank
+  country: CH
+  city: Geneva
+  website: https://www.heritage.ch
+- id: berenberg
+  name: Berenberg Bank
+  type: private-bank
+  country: DE
+  city: Hamburg
+  website: https://www.berenberg.de
+- id: delen
+  name: Delen Private Bank
+  type: private-bank
+  country: BE
+  city: Antwerp
+  website: https://www.delen.bank
+- id: van-lanschot-kempen
+  name: Van Lanschot Kempen
+  type: private-bank
+  country: NL
+  city: s-Hertogenbosch
+  website: https://www.vanlanschotkempen.com
+- id: brown-shipley
+  name: Brown Shipley
+  type: private-bank
+  country: GB
+  city: London
+  website: https://www.brownshipley.com
+- id: weatherbys
+  name: Weatherbys Bank
+  type: private-bank
+  country: GB
+  city: Wellingborough
+  website: https://www.weatherbys.bank
+- id: arbuthnot-latham
+  name: Arbuthnot Latham
+  type: private-bank
+  country: GB
+  city: London
+  website: https://www.arbuthnotlatham.co.uk
+- id: c-hoare
+  name: C. Hoare & Co
+  type: private-bank
+  country: GB
+  city: London
+  website: https://www.hoaresbank.co.uk
+- id: hampden-and-co
+  name: Hampden & Co
+  type: private-bank
+  country: GB
+  city: Edinburgh
+  website: https://www.hampdenandco.com

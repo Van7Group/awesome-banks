@@ -12,10 +12,17 @@ awesome_banks — awesome-список банков на GitHub (Van7Group/aweso
   check_links.py (0 мёртвых из 130), seeds (центробанки 72 + 5 supranational, Молдова 9, необанки 11, private 7,
   мировые и региональные), data/banks.csv — 250 банков, 74 страны, + docs/index.md.
   Импорт: finance kind bank/investment-bank из ../awesome_companies.
+- 2026-12-17 — масштабное расширение: 658 банков в data/banks.csv / 102 страны, 668 записей README, 10 секций.
+  Новые секции: Supranational and development banks, Islamic banks; подсекции Global banks: Middle East and Africa,
+  United States regional banks; Eastern Europe and the Caucasus → Emerging Europe and Central Asia.
+  Новые seed-файлы: supranational_banks, investment_banks, islamic_banks, europe_banks, americas_banks,
+  asia_pacific_banks, middle_east_africa_banks; расширены regional_banks, neobanks, private_banks, moldova_banks.
+  Подробности — logs/session-journal.md.
 
 ## Активно
-- 8 ошибок "no response" в check_links (bankcomm, bmo, ccb, energobank, houlihanlokey, woorifg, kaspi, resbank, cbc.gov.cy, bqk-kosova.org) — региональные блоки, проверить с другого IP.
-- Verify молдавских сайтов (часть доменов не проверялась).
+- check_links: 0 dead; часть зарубежных сайтов даёт no response / 403 / 5xx (Kaspi, BMO, Bank of Beijing, Energobank и др.) — проверить с другого IP при случае.
+- В README не включены намеренно: Samsung Securities (URL отдаёт 410), Raymond James (no response), Kutxabank (404 для UA чекера), дубли Bank of China Ltd, Sumitomo Mitsui Trust Group, Woori Financial.
+- Verify молдавских сайтов: FinComBank и Agroindustriabank добавлены (живые); Moldindconbank / eurocreditbank.md / bcr.md недоступны — не добавлять.
 
 ## Чего не делать
 - Не править `data/banks.csv` руками — он генерится, править seeds.

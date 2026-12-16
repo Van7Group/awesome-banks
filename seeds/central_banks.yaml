@@ -1,4 +1,4 @@
-# Central banks and international financial institutions.
+# Central banks and national monetary authorities.
 # type: central-bank | supranational
 - id: federal-reserve
   name: Federal Reserve
@@ -29,7 +29,7 @@
   type: central-bank
   country: CN
   city: Beijing
-  website: http://www.pbc.gov.cn
+  website: https://www.pbc.gov.cn
 - id: national-bank-of-moldova
   name: National Bank of Moldova
   type: central-bank
@@ -144,12 +144,6 @@
   country: LT
   city: Vilnius
   website: https://www.lb.lt
-- id: bis
-  name: Bank for International Settlements
-  type: supranational
-  country: CH
-  city: Basel
-  website: https://www.bis.org
 - id: national-bank-of-romania
   name: Banca Nationala a Romaniei
   type: central-bank
@@ -222,12 +216,6 @@
   country: SA
   city: Riyadh
   website: https://www.sama.gov.sa/en-us/Pages/default.aspx
-- id: international-monetary-fund
-  name: International Monetary Fund
-  type: supranational
-  country: global
-  city: Washington, D.C.
-  website: https://www.imf.org/en/Home
 - id: banco-central-de-chile
   name: Banco Central de Chile
   type: central-bank
@@ -402,18 +390,6 @@
   country: SK
   city: Bratislava
   website: https://nbs.sk/en
-- id: ebrd
-  name: European Bank for Reconstruction and Development
-  type: supranational
-  country: GB
-  city: London
-  website: https://www.ebrd.com/home
-- id: eib
-  name: European Investment Bank
-  type: supranational
-  country: LU
-  city: Luxembourg City
-  website: https://www.eib.org/en/index.htm
 - id: bnb
   name: Bulgarian National Bank
   type: central-bank
@@ -456,9 +432,3 @@
   country: RS
   city: Belgrade
   website: https://www.nbs.rs
-- id: world-bank
-  name: World Bank
-  type: supranational
-  country: global
-  city: Washington, D.C.
-  website: https://www.worldbank.org/en/home

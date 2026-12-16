@@ -1,0 +1,73 @@
+# Supranational, multilateral and development finance institutions.
+- id: bis
+  name: Bank for International Settlements
+  type: supranational
+  country: CH
+  city: Basel
+  website: https://www.bis.org
+- id: international-monetary-fund
+  name: International Monetary Fund
+  type: supranational
+  country: global
+  city: Washington, D.C.
+  website: https://www.imf.org/en/Home
+- id: world-bank
+  name: World Bank
+  type: supranational
+  country: global
+  city: Washington, D.C.
+  website: https://www.worldbank.org/en/home
+- id: ebrd
+  name: European Bank for Reconstruction and Development
+  type: supranational
+  country: GB
+  city: London
+  website: https://www.ebrd.com/home
+- id: eib
+  name: European Investment Bank
+  type: supranational
+  country: LU
+  city: Luxembourg City
+  website: https://www.eib.org/en/index.htm
+- id: asian-development-bank
+  name: Asian Development Bank
+  type: supranational
+  country: PH
+  city: Manila
+  website: https://www.adb.org
+- id: african-development-bank
+  name: African Development Bank
+  type: supranational
+  country: CI
+  city: Abidjan
+  website: https://www.afdb.org
+- id: inter-american-development-bank
+  name: Inter-American Development Bank
+  type: supranational
+  country: US
+  city: Washington, D.C.
+  website: https://www.iadb.org
+- id: aiib
+  name: Asian Infrastructure Investment Bank
+  type: supranational
+  country: CN
+  city: Beijing
+  website: https://www.aiib.org
+- id: ifc
+  name: International Finance Corporation
+  type: supranational
+  country: US
+  city: Washington, D.C.
+  website: https://www.ifc.org
+- id: isdb
+  name: Islamic Development Bank
+  type: supranational
+  country: SA
+  city: Jeddah
+  website: https://www.isdb.org
+- id: ndb
+  name: New Development Bank
+  type: supranational
+  country: CN
+  city: Shanghai
+  website: https://www.ndb.int

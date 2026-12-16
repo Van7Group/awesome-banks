@@ -1,0 +1,451 @@
+# Commercial and universal banks of Asia-Pacific.
+- id: axis-bank
+  name: Axis Bank
+  type: commercial
+  country: IN
+  city: Mumbai
+  website: https://www.axisbank.com
+- id: punjab-national-bank
+  name: Punjab National Bank
+  type: commercial
+  country: IN
+  city: New Delhi
+  website: https://www.pnbindia.in
+- id: canara-bank
+  name: Canara Bank
+  type: commercial
+  country: IN
+  city: Bengaluru
+  website: https://canarabank.com
+- id: idbi-bank
+  name: IDBI Bank
+  type: commercial
+  country: IN
+  city: Mumbai
+  website: https://www.idbibank.in
+- id: idfc-first-bank
+  name: IDFC First Bank
+  type: commercial
+  country: IN
+  city: Mumbai
+  website: https://www.idfcfirstbank.com
+- id: bandhan-bank
+  name: Bandhan Bank
+  type: commercial
+  country: IN
+  city: Kolkata
+  website: https://www.bandhanbank.com
+- id: au-small-finance-bank
+  name: AU Small Finance Bank
+  type: commercial
+  country: IN
+  city: Jaipur
+  website: https://www.aubank.in
+- id: federal-bank
+  name: Federal Bank
+  type: commercial
+  country: IN
+  city: Aluva
+  website: https://www.federalbank.co.in
+- id: habib-bank
+  name: Habib Bank (HBL)
+  type: commercial
+  country: PK
+  city: Karachi
+  website: https://www.hbl.com
+- id: mcb-bank
+  name: MCB Bank
+  type: commercial
+  country: PK
+  city: Lahore
+  website: https://www.mcb.com.pk
+- id: bank-alfalah
+  name: Bank Alfalah
+  type: commercial
+  country: PK
+  city: Karachi
+  website: https://www.bankalfalah.com
+- id: brac-bank
+  name: BRAC Bank
+  type: commercial
+  country: BD
+  city: Dhaka
+  website: https://www.bracbank.com
+- id: dutch-bangla-bank
+  name: Dutch-Bangla Bank
+  type: commercial
+  country: BD
+  city: Dhaka
+  website: https://www.dutchbanglabank.com
+- id: city-bank-bd
+  name: City Bank
+  type: commercial
+  country: BD
+  city: Dhaka
+  website: https://www.thecitybank.com
+- id: commercial-bank-of-ceylon
+  name: Commercial Bank of Ceylon
+  type: commercial
+  country: LK
+  city: Colombo
+  website: https://www.combank.lk
+- id: hatton-national-bank
+  name: Hatton National Bank
+  type: commercial
+  country: LK
+  city: Colombo
+  website: https://www.hnb.lk
+- id: bank-of-ceylon
+  name: Bank of Ceylon
+  type: commercial
+  country: LK
+  city: Colombo
+  website: https://www.boc.lk
+- id: nabil-bank
+  name: Nabil Bank
+  type: commercial
+  country: NP
+  city: Kathmandu
+  website: https://www.nabilbank.com
+- id: rastriya-banijya-bank
+  name: Rastriya Banijya Bank
+  type: commercial
+  country: NP
+  city: Kathmandu
+  website: https://www.rbb.com.np
+- id: bri
+  name: Bank Rakyat Indonesia (BRI)
+  type: commercial
+  country: ID
+  city: Jakarta
+  website: https://www.bri.co.id
+- id: bca
+  name: Bank Central Asia (BCA)
+  type: commercial
+  country: ID
+  city: Jakarta
+  website: https://www.bca.co.id
+- id: bni
+  name: Bank Negara Indonesia (BNI)
+  type: commercial
+  country: ID
+  city: Jakarta
+  website: https://www.bni.co.id
+- id: cimb-niaga
+  name: CIMB Niaga
+  type: commercial
+  country: ID
+  city: Jakarta
+  website: https://www.cimbniaga.co.id
+- id: danamon
+  name: Bank Danamon
+  type: commercial
+  country: ID
+  city: Jakarta
+  website: https://www.danamon.co.id
+- id: btn
+  name: Bank Tabungan Negara (BTN)
+  type: commercial
+  country: ID
+  city: Jakarta
+  website: https://www.btn.co.id
+- id: maybank
+  name: Maybank
+  type: commercial
+  country: MY
+  city: Kuala Lumpur
+  website: https://www.maybank.com
+- id: cimb-group
+  name: CIMB Group
+  type: commercial
+  country: MY
+  city: Kuala Lumpur
+  website: https://www.cimb.com
+- id: public-bank
+  name: Public Bank
+  type: commercial
+  country: MY
+  city: Kuala Lumpur
+  website: https://www.pbebank.com
+- id: rhb-bank
+  name: RHB Bank
+  type: commercial
+  country: MY
+  city: Kuala Lumpur
+  website: https://www.rhbgroup.com
+- id: hong-leong-bank
+  name: Hong Leong Bank
+  type: commercial
+  country: MY
+  city: Kuala Lumpur
+  website: https://www.hlb.com.my
+- id: ambank
+  name: AmBank
+  type: commercial
+  country: MY
+  city: Kuala Lumpur
+  website: https://www.ambank.com.my
+- id: krungthai-bank
+  name: Krungthai Bank
+  type: commercial
+  country: TH
+  city: Bangkok
+  website: https://www.krungthai.com
+- id: ttb
+  name: TMBThanachart Bank (ttb)
+  type: commercial
+  country: TH
+  city: Bangkok
+  website: https://www.ttbbank.com
+- id: krungsri
+  name: Bank of Ayudhya (Krungsri)
+  type: commercial
+  country: TH
+  city: Bangkok
+  website: https://www.krungsri.com
+- id: siam-commercial-bank
+  name: Siam Commercial Bank (SCB)
+  type: commercial
+  country: TH
+  city: Bangkok
+  website: https://www.scb.co.th
+- id: kasikornbank
+  name: Kasikornbank
+  type: commercial
+  country: TH
+  city: Bangkok
+  website: https://www.kasikornbank.com
+- id: bangkok-bank
+  name: Bangkok Bank
+  type: commercial
+  country: TH
+  city: Bangkok
+  website: https://www.bangkokbank.com
+- id: metrobank
+  name: Metrobank
+  type: commercial
+  country: PH
+  city: Manila
+  website: https://www.metrobank.com.ph
+- id: bpi
+  name: Bank of the Philippine Islands (BPI)
+  type: commercial
+  country: PH
+  city: Manila
+  website: https://www.bpi.com.ph
+- id: landbank
+  name: Land Bank of the Philippines
+  type: commercial
+  country: PH
+  city: Manila
+  website: https://www.landbank.com
+- id: security-bank
+  name: Security Bank
+  type: commercial
+  country: PH
+  city: Makati
+  website: https://www.securitybank.com
+- id: bdo-unibank
+  name: BDO Unibank
+  type: commercial
+  country: PH
+  city: Manila
+  website: https://www.bdo.com.ph
+- id: vietcombank
+  name: Vietcombank
+  type: commercial
+  country: VN
+  city: Hanoi
+  website: https://www.vietcombank.com.vn
+- id: vietinbank
+  name: VietinBank
+  type: commercial
+  country: VN
+  city: Hanoi
+  website: https://www.vietinbank.vn
+- id: bidv
+  name: BIDV
+  type: commercial
+  country: VN
+  city: Hanoi
+  website: https://www.bidv.com.vn
+- id: techcombank
+  name: Techcombank
+  type: commercial
+  country: VN
+  city: Hanoi
+  website: https://techcombank.com
+- id: vpbank
+  name: VPBank
+  type: commercial
+  country: VN
+  city: Hanoi
+  website: https://www.vpbank.com.vn
+- id: acb-vietnam
+  name: ACB
+  type: commercial
+  country: VN
+  city: Hanoi
+  website: https://www.acb.com.vn
+- id: sacombank
+  name: Sacombank
+  type: commercial
+  country: VN
+  city: Ho Chi Minh City
+  website: https://www.sacombank.com.vn
+- id: ocbc
+  name: OCBC
+  type: commercial
+  country: SG
+  city: Singapore
+  website: https://www.ocbc.com
+- id: uob
+  name: UOB
+  type: commercial
+  country: SG
+  city: Singapore
+  website: https://www.uobgroup.com
+- id: mega-bank
+  name: Mega Bank
+  type: commercial
+  country: TW
+  city: Taipei
+  website: https://www.megabank.com.tw
+- id: first-commercial-bank
+  name: First Commercial Bank
+  type: commercial
+  country: TW
+  city: Taipei
+  website: https://www.firstbank.com.tw
+- id: esun-bank
+  name: E.SUN Bank
+  type: commercial
+  country: TW
+  city: Taipei
+  website: https://www.esunbank.com
+- id: cathay-united-bank
+  name: Cathay United Bank
+  type: commercial
+  country: TW
+  city: Taipei
+  website: https://www.cathaybk.com.tw
+- id: ctbc-bank
+  name: CTBC Bank
+  type: commercial
+  country: TW
+  city: Taipei
+  website: https://www.ctbcbank.com
+- id: fubon-financial
+  name: Fubon Financial Holding
+  type: commercial
+  country: TW
+  city: Taipei
+  website: https://www.fubon.com
+- id: hang-seng-bank
+  name: Hang Seng Bank
+  type: commercial
+  country: HK
+  city: Hong Kong
+  website: https://www.hangseng.com
+- id: bank-of-east-asia
+  name: Bank of East Asia
+  type: commercial
+  country: HK
+  city: Hong Kong
+  website: https://www.hkbea.com
+- id: japan-post-bank
+  name: Japan Post Bank
+  type: commercial
+  country: JP
+  city: Tokyo
+  website: https://www.jp-bank.japanpost.jp
+- id: seven-bank
+  name: Seven Bank
+  type: commercial
+  country: JP
+  city: Tokyo
+  website: https://www.sevenbank.co.jp
+- id: kb-kookmin-bank
+  name: KB Kookmin Bank
+  type: commercial
+  country: KR
+  city: Seoul
+  website: https://www.kbstar.com
+- id: shinhan-bank
+  name: Shinhan Bank
+  type: commercial
+  country: KR
+  city: Seoul
+  website: https://www.shinhan.com
+- id: hana-bank
+  name: Hana Bank
+  type: commercial
+  country: KR
+  city: Seoul
+  website: https://www.hanabank.com
+- id: nonghyup-bank
+  name: NH NongHyup Bank
+  type: commercial
+  country: KR
+  city: Seoul
+  website: https://www.nonghyup.com
+- id: anz-bank
+  name: ANZ
+  type: commercial
+  country: AU
+  city: Melbourne
+  website: https://www.anz.com
+- id: macquarie-group
+  name: Macquarie Group
+  type: commercial
+  country: AU
+  city: Sydney
+  website: https://www.macquarie.com
+- id: bendigo-bank
+  name: Bendigo and Adelaide Bank
+  type: commercial
+  country: AU
+  city: Bendigo
+  website: https://www.bendigobank.com.au
+- id: suncorp-bank
+  name: Suncorp Bank
+  type: commercial
+  country: AU
+  city: Brisbane
+  website: https://www.suncorpbank.com.au
+- id: ing-australia
+  name: ING Australia
+  type: commercial
+  country: AU
+  city: Sydney
+  website: https://www.ing.com.au
+- id: bankwest
+  name: Bankwest
+  type: commercial
+  country: AU
+  city: Perth
+  website: https://www.bankwest.com.au
+- id: anz-new-zealand
+  name: ANZ New Zealand
+  type: commercial
+  country: NZ
+  city: Auckland
+  website: https://www.anz.co.nz
+- id: asb-bank
+  name: ASB Bank
+  type: commercial
+  country: NZ
+  city: Auckland
+  website: https://www.asb.co.nz
+- id: bnz
+  name: Bank of New Zealand (BNZ)
+  type: commercial
+  country: NZ
+  city: Auckland
+  website: https://www.bnz.co.nz
+- id: tsb-new-zealand
+  name: TSB New Zealand
+  type: commercial
+  country: NZ
+  city: New Plymouth
+  website: https://www.tsb.co.nz
